@@ -62,13 +62,13 @@
   "dividendYield": 0.12,
   "dividendYieldText": "0.12%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "First Trust published 12-month distribution rate as of Oct 30 2026",
+  "dividendYieldKind": "First Trust published 12-month distribution rate as of Nov 30 2026",
   "distributionRate": null,
   "distributionPerShare": null,
-  "secYield": 0.1,
-  "secYieldText": "0.10%",
-  "secYieldKind": "First Trust published 30-day SEC yield as of Oct 30 2026",
-  "unsubsidizedSecYield": 0.1
+  "secYield": 0.35,
+  "secYieldText": "0.35%",
+  "secYieldKind": "First Trust published 30-day SEC yield as of Nov 30 2026",
+  "unsubsidizedSecYield": 0.35
  },
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
@@ -464,7 +464,7 @@
   ],
   "pageSize": 250,
   "totalRows": 58,
-  "asOfDate": "2026-11-27",
+  "asOfDate": "2026-11-30",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -485,5 +485,5 @@
  "distributionCount": 50,
  "netAssets": 436384863,
  "dividendYield": 0.12,
- "secYield": 0.1
+ "secYield": 0.35
 }

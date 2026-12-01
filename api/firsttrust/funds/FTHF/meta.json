@@ -35,39 +35,39 @@
   "asOfDate": "2026-02-02"
  },
  "nav": {
-  "display": "$40.01",
-  "value": 40.01,
-  "asOfDate": "Nov 27 2026"
+  "display": "$41.11",
+  "value": 41.11,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$40.20",
-  "value": 40.2,
-  "asOfDate": "Nov 27 2026"
+  "display": "$41.23",
+  "value": 41.23,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.75%",
-  "value": 0.75,
+  "display": "0.12%",
+  "value": 0.12,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$126.03M",
-  "value": 126034006,
-  "asOfDate": "Nov 27 2026",
+  "display": "$129.48M",
+  "value": 129481806,
+  "asOfDate": "Nov 30 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
   "outstanding": 3150002
  },
  "yields": {
-  "dividendYield": 2.34,
-  "dividendYieldText": "2.34%",
+  "dividendYield": 2.44,
+  "dividendYieldText": "2.44%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "First Trust published 12-month distribution rate as of Oct 30 2026",
+  "dividendYieldKind": "First Trust published 12-month distribution rate as of Nov 30 2026",
   "distributionRate": null,
   "distributionPerShare": null,
-  "secYield": 2.05,
-  "secYieldText": "2.05%",
-  "secYieldKind": "First Trust published 30-day SEC yield as of Oct 30 2026",
+  "secYield": 2.16,
+  "secYieldText": "2.16%",
+  "secYieldKind": "First Trust published 30-day SEC yield as of Nov 30 2026",
   "unsubsidizedSecYield": null
  },
  "returns": {
@@ -212,7 +212,7 @@
   ],
   "pageSize": 250,
   "totalRows": 104,
-  "asOfDate": "2026-11-27",
+  "asOfDate": "2026-11-30",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -220,14 +220,14 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 772,
-  "asOfDate": "2026-11-27",
+  "totalRows": 773,
+  "asOfDate": "2026-11-30",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 104,
- "historyCount": 772,
+ "historyCount": 773,
  "distributionCount": 14,
- "netAssets": 126034006,
- "dividendYield": 2.34,
- "secYield": 2.05
+ "netAssets": 129481806,
+ "dividendYield": 2.44,
+ "secYield": 2.16
 }

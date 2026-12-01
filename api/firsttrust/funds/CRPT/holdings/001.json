@@ -10,29 +10,11 @@
  ],
  "rows": [
   {
-   "Name": "Strategy Incorporated (Class A)",
-   "Ticker": "MSTR",
-   "Identifier": "594972408",
-   "Weight": "22.89",
-   "Market Value": "15455889.68",
-   "Shares Held": "189364",
-   "Asset Category": "Software"
-  },
-  {
-   "Name": "Coinbase Global, Inc. (Class A)",
-   "Ticker": "COIN",
-   "Identifier": "19260Q107",
-   "Weight": "12.06",
-   "Market Value": "8145529.92",
-   "Shares Held": "76098",
-   "Asset Category": "Capital Markets"
-  },
-  {
    "Name": "Metaplanet Inc.",
    "Ticker": "3350.JP",
    "Identifier": "J1357P101",
-   "Weight": "10.81",
-   "Market Value": "7297989.26",
+   "Weight": "10.42",
+   "Market Value": "6895733.72",
    "Shares Held": "6361414",
    "Asset Category": "Capital Markets"
   },
@@ -40,182 +22,227 @@
    "Name": "Robinhood Markets, Inc. (Class A)",
    "Ticker": "HOOD",
    "Identifier": "770700102",
-   "Weight": "8.55",
-   "Market Value": "5771705.76",
+   "Weight": "8.9",
+   "Market Value": "5889825.18",
    "Shares Held": "84978",
-   "Asset Category": "Capital Markets"
-  },
-  {
-   "Name": "Galaxy Digital Inc. (Class A)",
-   "Ticker": "GLXY",
-   "Identifier": "36317J209",
-   "Weight": "6.16",
-   "Market Value": "4159851.43",
-   "Shares Held": "355847",
    "Asset Category": "Capital Markets"
   },
   {
    "Name": "iShares Bitcoin Trust ETF",
    "Ticker": "IBIT",
    "Identifier": "46438F101",
-   "Weight": "5.43",
-   "Market Value": "3668629.42",
+   "Weight": "5.39",
+   "Market Value": "3566783.24",
    "Shares Held": "108347",
    "Asset Category": "Other"
-  },
-  {
-   "Name": "Strive, Inc. (Class A)",
-   "Ticker": "ASST",
-   "Identifier": "862945300",
-   "Weight": "5.01",
-   "Market Value": "3386023.28",
-   "Shares Held": "217192",
-   "Asset Category": "Health Care Equipment & Supplies"
   },
   {
    "Name": "Fidelity Wise Origin Bitcoin Fund",
    "Ticker": "FBTC",
    "Identifier": "315948109",
-   "Weight": "5",
-   "Market Value": "3375892",
+   "Weight": "4.96",
+   "Market Value": "3286301.02",
    "Shares Held": "64921",
    "Asset Category": "Other"
-  },
-  {
-   "Name": "Hyperliquid Strategies Inc",
-   "Ticker": "PURR",
-   "Identifier": "44916Y106",
-   "Weight": "4.69",
-   "Market Value": "3166332",
-   "Shares Held": "405940",
-   "Asset Category": "Biotechnology"
   },
   {
    "Name": "VanEck Bitcoin ETF",
    "Ticker": "HODL",
    "Identifier": "92189K105",
-   "Weight": "4.52",
-   "Market Value": "3054222.79",
+   "Weight": "4.49",
+   "Market Value": "2969433.38",
    "Shares Held": "180403",
-   "Asset Category": "Other"
-  },
-  {
-   "Name": "Bitwise Bitcoin ETF",
-   "Ticker": "BITB",
-   "Identifier": "09174C104",
-   "Weight": "4.5",
-   "Market Value": "3039971.28",
-   "Shares Held": "93624",
    "Asset Category": "Other"
   },
   {
    "Name": "Invesco Galaxy Bitcoin ETF",
    "Ticker": "BTCO",
    "Identifier": "46091J101",
-   "Weight": "4.49",
-   "Market Value": "3029667.98",
+   "Weight": "4.47",
+   "Market Value": "2956094.96",
    "Shares Held": "51064",
    "Asset Category": "Other"
+  },
+  {
+   "Name": "Bitwise Bitcoin ETF",
+   "Ticker": "BITB",
+   "Identifier": "09174C104",
+   "Weight": "4.46",
+   "Market Value": "2954773.44",
+   "Shares Held": "93624",
+   "Asset Category": "Other"
+  },
+  {
+   "Name": "Galaxy Digital Inc. (Class A)",
+   "Ticker": "GLXY",
+   "Identifier": "36317J209",
+   "Weight": "4.32",
+   "Market Value": "2856655.73",
+   "Shares Held": "240257",
+   "Asset Category": "Capital Markets"
+  },
+  {
+   "Name": "Hyperliquid Strategies Inc",
+   "Ticker": "PURR",
+   "Identifier": "44916Y106",
+   "Weight": "4.23",
+   "Market Value": "2799619.92",
+   "Shares Held": "361708",
+   "Asset Category": "Biotechnology"
+  },
+  {
+   "Name": "Strive, Inc. (Class A)",
+   "Ticker": "ASST",
+   "Identifier": "862945300",
+   "Weight": "4.13",
+   "Market Value": "2731083.68",
+   "Shares Held": "183664",
+   "Asset Category": "Health Care Equipment & Supplies"
+  },
+  {
+   "Name": "Coinbase Global, Inc. (Class A)",
+   "Ticker": "COIN",
+   "Identifier": "19260Q107",
+   "Weight": "4.04",
+   "Market Value": "2671318.28",
+   "Shares Held": "25708",
+   "Asset Category": "Capital Markets"
+  },
+  {
+   "Name": "Strategy Incorporated (Class A)",
+   "Ticker": "MSTR",
+   "Identifier": "594972408",
+   "Weight": "3.54",
+   "Market Value": "2341952",
+   "Shares Held": "29440",
+   "Asset Category": "Software"
   },
   {
    "Name": "Bitmine Immersion Technologies, Inc.",
    "Ticker": "BMNR",
    "Identifier": "09175A206",
-   "Weight": "1.26",
-   "Market Value": "848637.08",
-   "Shares Held": "61141",
+   "Weight": "3.52",
+   "Market Value": "2332146.9",
+   "Shares Held": "173265",
    "Asset Category": "Software"
   },
   {
    "Name": "Riot Platforms, Inc.",
    "Ticker": "RIOT",
    "Identifier": "767292105",
-   "Weight": "0.82",
-   "Market Value": "556398.6",
-   "Shares Held": "31524",
+   "Weight": "3.25",
+   "Market Value": "2150480.15",
+   "Shares Held": "114205",
    "Asset Category": "Software"
   },
   {
    "Name": "TeraWulf Inc.",
    "Ticker": "WULF",
    "Identifier": "88080T104",
-   "Weight": "0.65",
-   "Market Value": "440719.17",
-   "Shares Held": "40921",
+   "Weight": "3.14",
+   "Market Value": "2080736.55",
+   "Shares Held": "174705",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Mastercard Incorporated",
+   "Ticker": "MA",
+   "Identifier": "57636Q104",
+   "Weight": "3.06",
+   "Market Value": "2024498.5",
+   "Shares Held": "3050",
+   "Asset Category": "Financial Services"
+  },
+  {
+   "Name": "Visa Inc. (Class A)",
+   "Ticker": "V",
+   "Identifier": "92826C839",
+   "Weight": "3.06",
+   "Market Value": "2023700",
+   "Shares Held": "4720",
+   "Asset Category": "Financial Services"
+  },
+  {
+   "Name": "JPMorgan Chase & Co.",
+   "Ticker": "JPM",
+   "Identifier": "46625H100",
+   "Weight": "3.04",
+   "Market Value": "2011214.4",
+   "Shares Held": "6240",
+   "Asset Category": "Banks"
+  },
+  {
+   "Name": "Cipher Digital Inc.",
+   "Ticker": "CIFR",
+   "Identifier": "17253J106",
+   "Weight": "2.74",
+   "Market Value": "1815887.68",
+   "Shares Held": "287324",
    "Asset Category": "Software"
   },
   {
    "Name": "Circle Internet Group, Inc. (Class A)",
    "Ticker": "CRCL",
    "Identifier": "172573107",
-   "Weight": "0.53",
-   "Market Value": "358091.85",
-   "Shares Held": "7265",
+   "Weight": "2.6",
+   "Market Value": "1720438.05",
+   "Shares Held": "35583",
    "Asset Category": "Financial Services"
-  },
-  {
-   "Name": "Cipher Digital Inc.",
-   "Ticker": "CIFR",
-   "Identifier": "17253J106",
-   "Weight": "0.52",
-   "Market Value": "353046.08",
-   "Shares Held": "62156",
-   "Asset Category": "Software"
-  },
-  {
-   "Name": "CleanSpark, Inc.",
-   "Ticker": "CLSK",
-   "Identifier": "18452B209",
-   "Weight": "0.49",
-   "Market Value": "328209.5",
-   "Shares Held": "63730",
-   "Asset Category": "Software"
   },
   {
    "Name": "IREN Ltd.",
    "Ticker": "IREN",
    "Identifier": "Q4982L109",
-   "Weight": "0.46",
-   "Market Value": "313261.37",
-   "Shares Held": "23017",
+   "Weight": "2.6",
+   "Market Value": "1721298.89",
+   "Shares Held": "115601",
    "Asset Category": "Software"
   },
   {
    "Name": "MARA Holdings, Inc.",
    "Ticker": "MARA",
    "Identifier": "565788106",
-   "Weight": "0.44",
-   "Market Value": "295615.97",
-   "Shares Held": "52883",
+   "Weight": "2.52",
+   "Market Value": "1667201.11",
+   "Shares Held": "288943",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "CleanSpark, Inc.",
+   "Ticker": "CLSK",
+   "Identifier": "18452B209",
+   "Weight": "2.5",
+   "Market Value": "1653996.3",
+   "Shares Held": "324313",
    "Asset Category": "Software"
   },
   {
    "Name": "HIVE Digital Technologies Ltd.",
    "Ticker": "HIVE",
    "Identifier": "433921103",
-   "Weight": "0.34",
-   "Market Value": "226260.93",
-   "Shares Held": "170121",
+   "Weight": "2.46",
+   "Market Value": "1630264.32",
+   "Shares Held": "1132128",
    "Asset Category": "Software"
   },
   {
    "Name": "Bitdeer Technologies Group (Class A)",
    "Ticker": "BTDR",
    "Identifier": "G11448100",
-   "Weight": "0.22",
-   "Market Value": "150703.4",
-   "Shares Held": "48614",
+   "Weight": "2.4",
+   "Market Value": "1586175.5",
+   "Shares Held": "446810",
    "Asset Category": "Software"
   },
   {
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "0.17",
-   "Market Value": "111966.45",
-   "Shares Held": "111966",
+   "Weight": "-0.21",
+   "Market Value": "-135984.97",
+   "Shares Held": "-135985",
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-11-27"
+ "asOfDate": "2026-11-30"
 }

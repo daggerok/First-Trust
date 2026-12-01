@@ -32,42 +32,42 @@
   "value": 0.49,
   "gross": 0.49,
   "net": null,
-  "asOfDate": "2026-02-01"
+  "asOfDate": "2026-12-01"
  },
  "nav": {
-  "display": "$25.76",
-  "value": 25.76,
-  "asOfDate": "Nov 27 2026"
+  "display": "$25.72",
+  "value": 25.72,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$25.75",
-  "value": 25.75,
-  "asOfDate": "Nov 27 2026"
+  "display": "$25.73",
+  "value": 25.73,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.04%",
+  "value": 0.04,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$29.62M",
-  "value": 29621211,
-  "asOfDate": "Nov 27 2026",
+  "display": "$29.58M",
+  "value": 29575033,
+  "asOfDate": "Nov 30 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
   "outstanding": 1150002
  },
  "yields": {
-  "dividendYield": 3.91,
-  "dividendYieldText": "3.91%",
+  "dividendYield": 3.92,
+  "dividendYieldText": "3.92%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "First Trust published 12-month distribution rate as of Oct 30 2026",
-  "distributionRate": 3.97,
+  "dividendYieldKind": "First Trust published 12-month distribution rate as of Nov 30 2026",
+  "distributionRate": 4.01,
   "distributionPerShare": null,
-  "secYield": 4.05,
-  "secYieldText": "4.05%",
-  "secYieldKind": "First Trust published 30-day SEC yield as of Oct 30 2026",
+  "secYield": 3.84,
+  "secYieldText": "3.84%",
+  "secYieldKind": "First Trust published 30-day SEC yield as of Nov 30 2026",
   "unsubsidizedSecYield": null
  },
  "returns": {
@@ -576,7 +576,7 @@
   ],
   "pageSize": 250,
   "totalRows": 85,
-  "asOfDate": "2026-11-27",
+  "asOfDate": "2026-11-30",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -585,14 +585,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1393,
-  "asOfDate": "2026-11-27",
+  "totalRows": 1394,
+  "asOfDate": "2026-11-30",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 85,
- "historyCount": 1393,
+ "historyCount": 1394,
  "distributionCount": 66,
- "netAssets": 29621211,
- "dividendYield": 3.91,
- "secYield": 4.05
+ "netAssets": 29575033,
+ "dividendYield": 3.92,
+ "secYield": 3.84
 }

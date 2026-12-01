@@ -28,11 +28,11 @@
   "exchange": "NYSE Arca"
  },
  "expenseRatio": {
-  "display": "0.64%",
-  "value": 0.64,
-  "gross": 0.64,
-  "net": 0.64,
-  "asOfDate": "2025-12-01"
+  "display": "0.63%",
+  "value": 0.63,
+  "gross": 0.63,
+  "net": 0.63,
+  "asOfDate": "2026-12-01"
  },
  "nav": {
   "display": "$71.58",
@@ -59,16 +59,16 @@
   "outstanding": 4600002
  },
  "yields": {
-  "dividendYield": 1.38,
-  "dividendYieldText": "1.38%",
+  "dividendYield": 1.44,
+  "dividendYieldText": "1.44%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "First Trust published 12-month distribution rate as of Oct 30 2026",
+  "dividendYieldKind": "First Trust published 12-month distribution rate as of Nov 30 2026",
   "distributionRate": null,
   "distributionPerShare": null,
-  "secYield": 1.29,
-  "secYieldText": "1.29%",
-  "secYieldKind": "First Trust published 30-day SEC yield as of Oct 30 2026",
-  "unsubsidizedSecYield": 1.29
+  "secYield": 1.26,
+  "secYieldText": "1.26%",
+  "secYieldKind": "First Trust published 30-day SEC yield as of Nov 30 2026",
+  "unsubsidizedSecYield": 1.26
  },
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
@@ -569,7 +569,7 @@
   ],
   "pageSize": 250,
   "totalRows": 40,
-  "asOfDate": "2026-11-27",
+  "asOfDate": "2026-11-30",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -589,6 +589,6 @@
  "historyCount": 4922,
  "distributionCount": 65,
  "netAssets": 329281566,
- "dividendYield": 1.38,
- "secYield": 1.29
+ "dividendYield": 1.44,
+ "secYield": 1.26
 }
