@@ -10,6 +10,15 @@
  ],
  "rows": [
   {
+   "Name": "US ULTRA BOND CBT Mar27",
+   "Ticker": "WNH7",
+   "Identifier": "-",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "853",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Wells Fargo Commercial Mortgage Trust Series 2017-C41, Class XA, Variable rate, due 11/15/2050",
    "Ticker": "-",
    "Identifier": "95001ABE5",
@@ -25,15 +34,6 @@
    "Weight": "0",
    "Market Value": "",
    "Shares Held": "111153",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-02-19 US 2YR NOTE (CBT) Mar27 C 102.50",
-   "Ticker": "-",
-   "Identifier": "TUH7C 102.5",
-   "Weight": "-0.01",
-   "Market Value": "",
-   "Shares Held": "-383",
    "Asset Category": "-"
   },
   {
@@ -64,21 +64,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 102",
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 104",
    "Ticker": "-",
-   "Identifier": "USH7P 102",
+   "Identifier": "USH7P 104",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-760",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 103",
-   "Ticker": "-",
-   "Identifier": "USH7P 103",
-   "Weight": "-0.01",
-   "Market Value": "",
-   "Shares Held": "-256",
+   "Shares Held": "-118",
    "Asset Category": "-"
   },
   {
@@ -91,15 +82,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 106",
-   "Ticker": "-",
-   "Identifier": "USH7P 106",
-   "Weight": "-0.01",
-   "Market Value": "",
-   "Shares Held": "-208",
-   "Asset Category": "-"
-  },
-  {
    "Name": "2027-12-10 3 MONTH SOFR FUT Dec27 P 95.50",
    "Ticker": "-",
    "Identifier": "SFRZ7P 95.5",
@@ -109,12 +91,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 107",
+   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 C 104.50",
    "Ticker": "-",
-   "Identifier": "TYH7P 107",
+   "Identifier": "FVH7C 104.5",
    "Weight": "-0.02",
    "Market Value": "",
-   "Shares Held": "-370",
+   "Shares Held": "-811",
    "Asset Category": "-"
   },
   {
@@ -124,6 +106,33 @@
    "Weight": "-0.02",
    "Market Value": "",
    "Shares Held": "-418",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 102",
+   "Ticker": "-",
+   "Identifier": "USH7P 102",
+   "Weight": "-0.02",
+   "Market Value": "",
+   "Shares Held": "-760",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 103",
+   "Ticker": "-",
+   "Identifier": "USH7P 103",
+   "Weight": "-0.02",
+   "Market Value": "",
+   "Shares Held": "-516",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 106",
+   "Ticker": "-",
+   "Identifier": "USH7P 106",
+   "Weight": "-0.02",
+   "Market Value": "",
+   "Shares Held": "-208",
    "Asset Category": "-"
   },
   {
@@ -145,12 +154,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 C 104.50",
+   "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 107",
    "Ticker": "-",
-   "Identifier": "FVH7C 104.5",
+   "Identifier": "TYH7P 107",
    "Weight": "-0.03",
    "Market Value": "",
-   "Shares Held": "-811",
+   "Shares Held": "-370",
    "Asset Category": "-"
   },
   {
@@ -159,23 +168,14 @@
    "Identifier": "USH7C 108",
    "Weight": "-0.03",
    "Market Value": "",
-   "Shares Held": "-486",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae or Freddie Mac TBA, 5.50%, due 04/01/2056",
-   "Ticker": "-",
-   "Identifier": "01F052615",
-   "Weight": "-0.13",
-   "Market Value": "",
-   "Shares Held": "-3739000",
+   "Shares Held": "-728",
    "Asset Category": "-"
   },
   {
    "Name": "GNMA TBA, 3%, due 01/01/2052",
    "Ticker": "-",
    "Identifier": "21H030617",
-   "Weight": "-0.22",
+   "Weight": "-0.21",
    "Market Value": "",
    "Shares Held": "-7001000",
    "Asset Category": "-"
@@ -193,7 +193,7 @@
    "Name": "Fannie Mae or Freddie Mac TBA, 4%, due 07/01/2056",
    "Ticker": "-",
    "Identifier": "01F040628",
-   "Weight": "-0.58",
+   "Weight": "-0.57",
    "Market Value": "",
    "Shares Held": "-17849000",
    "Asset Category": "-"
@@ -211,11 +211,11 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "-4.95",
+   "Weight": "-4.55",
    "Market Value": "",
-   "Shares Held": "-137000811",
+   "Shares Held": "-125180287",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-11-30"
+ "asOfDate": "2026-12-01"
 }
