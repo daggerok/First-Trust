@@ -10,9 +10,18 @@
  ],
  "rows": [
   {
-   "Name": "GNMA TBA, 6%, due 05/01/2056",
+   "Name": "U.S. Treasury Bill, 0%, due 12/17/2026",
    "Ticker": "-",
-   "Identifier": "21H0606C0",
+   "Identifier": "912797VH7",
+   "Weight": "6.28",
+   "Market Value": "",
+   "Shares Held": "2000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA TBA, 6%, due 06/01/2056",
+   "Ticker": "-",
+   "Identifier": "21H060614",
    "Weight": "4.67",
    "Market Value": "",
    "Shares Held": "1500000",
@@ -22,7 +31,7 @@
    "Name": "Freddie Mac Series 4639, Class HZ, Variable rate, due 04/15/2053",
    "Ticker": "-",
    "Identifier": "3137BTEH0",
-   "Weight": "4.14",
+   "Weight": "4.15",
    "Market Value": "",
    "Shares Held": "1671215",
    "Asset Category": "-"
@@ -31,7 +40,7 @@
    "Name": "Freddie Mac FR SL1523, 3.50%, due 07/01/2050",
    "Ticker": "-",
    "Identifier": "31427NVR7",
-   "Weight": "3.69",
+   "Weight": "3.7",
    "Market Value": "",
    "Shares Held": "1340166",
    "Asset Category": "-"
@@ -40,7 +49,7 @@
    "Name": "Fannie Mae FN AL9394, 3%, due 11/01/2046",
    "Ticker": "-",
    "Identifier": "3138ERNL0",
-   "Weight": "3.64",
+   "Weight": "3.65",
    "Market Value": "",
    "Shares Held": "1367239",
    "Asset Category": "-"
@@ -49,7 +58,7 @@
    "Name": "Freddie Mac FR SL1390, 4%, due 07/01/2050",
    "Ticker": "-",
    "Identifier": "31427NRL5",
-   "Weight": "3.61",
+   "Weight": "3.62",
    "Market Value": "",
    "Shares Held": "1255287",
    "Asset Category": "-"
@@ -58,7 +67,7 @@
    "Name": "Fannie Mae FN BM4963, 3%, due 05/01/2048",
    "Ticker": "-",
    "Identifier": "3140J9QR5",
-   "Weight": "3.4",
+   "Weight": "3.41",
    "Market Value": "",
    "Shares Held": "1273146",
    "Asset Category": "-"
@@ -67,16 +76,7 @@
    "Name": "PRP Advisors, LLC Series 2025-3, Class A2, Variable rate, due 05/25/2030",
    "Ticker": "-",
    "Identifier": "74449DAB1",
-   "Weight": "3.12",
-   "Market Value": "",
-   "Shares Held": "1000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae or Freddie Mac TBA, 6%, due 06/01/2056",
-   "Ticker": "-",
-   "Identifier": "01F0606C4",
-   "Weight": "3.11",
+   "Weight": "3.13",
    "Market Value": "",
    "Shares Held": "1000000",
    "Asset Category": "-"
@@ -85,6 +85,15 @@
    "Name": "Madison Park Funding Ltd Series 2019-35A, Class D2R2, Variable rate, due 02/13/2039",
    "Ticker": "-",
    "Identifier": "55819MBN5",
+   "Weight": "3.12",
+   "Market Value": "",
+   "Shares Held": "1000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae or Freddie Mac TBA, 6%, due 07/01/2056",
+   "Ticker": "-",
+   "Identifier": "01F060618",
    "Weight": "3.11",
    "Market Value": "",
    "Shares Held": "1000000",
@@ -94,18 +103,9 @@
    "Name": "PRP Advisors, LLC Series 2025-6, Class M1, Variable rate, due 08/25/2030",
    "Ticker": "-",
    "Identifier": "69395KAC7",
-   "Weight": "3.09",
+   "Weight": "3.1",
    "Market Value": "",
    "Shares Held": "1000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Farmer Mac Agricultural Real Estate Trust Series 2025-1, Class B, Variable rate, due 08/01/2055",
-   "Ticker": "-",
-   "Identifier": "30768CAE2",
-   "Weight": "2.76",
-   "Market Value": "",
-   "Shares Held": "1020872",
    "Asset Category": "-"
   },
   {
@@ -157,7 +157,7 @@
    "Name": "GNMA Series 2021-31, Class IO, Variable rate, due 01/16/2061",
    "Ticker": "-",
    "Identifier": "38380RVN7",
-   "Weight": "2.38",
+   "Weight": "2.39",
    "Market Value": "",
    "Shares Held": "11328575",
    "Asset Category": "-"
@@ -166,7 +166,7 @@
    "Name": "Research-Driven Pagaya Motor Asset Trust I Series 2025-6A, Class C, 5.534%, due 08/25/2034",
    "Ticker": "-",
    "Identifier": "76100JAE7",
-   "Weight": "2.38",
+   "Weight": "2.39",
    "Market Value": "",
    "Shares Held": "775000",
    "Asset Category": "-"
@@ -220,7 +220,7 @@
    "Name": "REMIC FUNDING TRUST 98-1 Series 2026-2, Class A, 6.259%, due 11/27/2056",
    "Ticker": "-",
    "Identifier": "75805CAA0",
-   "Weight": "2.05",
+   "Weight": "2.06",
    "Market Value": "",
    "Shares Held": "658713",
    "Asset Category": "-"
@@ -265,7 +265,7 @@
    "Name": "Farmer Mac Agricultural Real Estate Trust Serues 2021-1, Class B, Variable rate, due 07/25/2051",
    "Ticker": "-",
    "Identifier": "30768WAC2",
-   "Weight": "1.69",
+   "Weight": "1.7",
    "Market Value": "",
    "Shares Held": "693517",
    "Asset Category": "-"
@@ -280,10 +280,10 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae or Freddie Mac TBA, 6%, due 07/01/2056",
+   "Name": "Fannie Mae or Freddie Mac TBA, 6%, due 06/01/2056",
    "Ticker": "-",
-   "Identifier": "01F060618",
-   "Weight": "1.55",
+   "Identifier": "01F0606C4",
+   "Weight": "1.56",
    "Market Value": "",
    "Shares Held": "500000",
    "Asset Category": "-"
@@ -292,7 +292,7 @@
    "Name": "FHLMC Multifamily Structured Pass Through Certs. Series K-1510, Class X1, Variable rate, due 01/25/2034",
    "Ticker": "-",
    "Identifier": "3137FL2N3",
-   "Weight": "1.43",
+   "Weight": "1.44",
    "Market Value": "",
    "Shares Held": "19399877",
    "Asset Category": "-"
@@ -301,7 +301,7 @@
    "Name": "BINOM Securitization Trust Series 2021-INV1, Class B1, Variable rate, due 06/25/2056",
    "Ticker": "-",
    "Identifier": "05552UAE4",
-   "Weight": "1.26",
+   "Weight": "1.27",
    "Market Value": "",
    "Shares Held": "522000",
    "Asset Category": "-"
@@ -325,21 +325,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "First Trust AAA CMBS ETF",
-   "Ticker": "CAAA",
-   "Identifier": "33738D762",
-   "Weight": "1.16",
-   "Market Value": "",
-   "Shares Held": "18662",
-   "Asset Category": "-"
-  },
-  {
    "Name": "Research-Driven Pagaya Motor Asset Trust I Series 2025-5A, Class C, 5.473%, due 06/26/2034",
    "Ticker": "-",
    "Identifier": "76089KAE9",
    "Weight": "1.16",
    "Market Value": "",
    "Shares Held": "375000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "First Trust AAA CMBS ETF",
+   "Ticker": "CAAA",
+   "Identifier": "33738D762",
+   "Weight": "1.15",
+   "Market Value": "",
+   "Shares Held": "18515",
    "Asset Category": "-"
   },
   {
@@ -427,18 +427,9 @@
    "Name": "First Trust Structured Credit Income Opportunities ETF",
    "Ticker": "SCIO",
    "Identifier": "33738D770",
-   "Weight": "0.75",
+   "Weight": "0.76",
    "Market Value": "",
    "Shares Held": "12000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "US Dollar",
-   "Ticker": "-",
-   "Identifier": "$USD",
-   "Weight": "0.42",
-   "Market Value": "",
-   "Shares Held": "132716",
    "Asset Category": "-"
   },
   {
@@ -475,15 +466,6 @@
    "Weight": "0.04",
    "Market Value": "",
    "Shares Held": "516221",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae FN FA1348, 4.50%, due 09/01/2052",
-   "Ticker": "-",
-   "Identifier": "3140W1QA4",
-   "Weight": "0.03",
-   "Market Value": "",
-   "Shares Held": "11754",
    "Asset Category": "-"
   },
   {
@@ -541,6 +523,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Farmer Mac Agricultural Real Estate Trust Series 2025-1, Class B, Variable rate, due 08/01/2055",
+   "Ticker": "-",
+   "Identifier": "30768CAE2",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "0",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Freddie Mac - SLST Series 2025-1, Class YF, Variable rate, due 05/25/2035",
    "Ticker": "-",
    "Identifier": "35564CWZ6",
@@ -568,15 +559,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "SMRT Series 2022-MINI, Class XCP, Variable rate, due 01/15/2039",
-   "Ticker": "-",
-   "Identifier": "78457JAC6",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "105000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "US 10YR NOTE (CBT)Mar27",
    "Ticker": "TYH7",
    "Identifier": "-",
@@ -600,7 +582,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "24",
+   "Shares Held": "25",
    "Asset Category": "-"
   },
   {
@@ -609,7 +591,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "38",
+   "Shares Held": "47",
    "Asset Category": "-"
   },
   {
@@ -647,7 +629,16 @@
    "Market Value": "",
    "Shares Held": "4075",
    "Asset Category": "-"
+  },
+  {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "-3.24",
+   "Market Value": "",
+   "Shares Held": "-1028031",
+   "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-01"
+ "asOfDate": "2026-12-02"
 }
