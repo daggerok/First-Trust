@@ -10,47 +10,38 @@
  ],
  "rows": [
   {
-   "Name": "Indian Rupee",
-   "Ticker": "-",
-   "Identifier": "$INR",
-   "Weight": "2.65",
-   "Market Value": "2952806.79",
-   "Shares Held": "274559357",
-   "Asset Category": "Other"
-  },
-  {
    "Name": "Trent Limited",
    "Ticker": "TRENT.IS",
    "Identifier": "Y8969R105",
-   "Weight": "2.4",
-   "Market Value": "2669100.68",
+   "Weight": "2.39",
+   "Market Value": "2665590.75",
    "Shares Held": "71940",
    "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Kotak Mahindra Bank Limited",
-   "Ticker": "KMB.IS",
-   "Identifier": "Y4S3A3127",
-   "Weight": "2.39",
-   "Market Value": "2654737.89",
-   "Shares Held": "475320",
-   "Asset Category": "Financials"
   },
   {
    "Name": "BSE Limited",
    "Ticker": "BSE.IS",
    "Identifier": "Y0R9BJ101",
-   "Weight": "2.31",
-   "Market Value": "2568849.9",
+   "Weight": "2.37",
+   "Market Value": "2639476.02",
    "Shares Held": "60169",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Kotak Mahindra Bank Limited",
+   "Ticker": "KMB.IS",
+   "Identifier": "Y4S3A3127",
+   "Weight": "2.37",
+   "Market Value": "2644870.14",
+   "Shares Held": "475320",
    "Asset Category": "Financials"
   },
   {
    "Name": "ICICI Bank Limited",
    "Ticker": "ICICIBC.IS",
    "Identifier": "Y3860Z132",
-   "Weight": "2.31",
-   "Market Value": "2568153.28",
+   "Weight": "2.3",
+   "Market Value": "2557601.87",
    "Shares Held": "144731",
    "Asset Category": "Financials"
   },
@@ -58,8 +49,8 @@
    "Name": "Tata Consultancy Services Limited",
    "Ticker": "TCS.IS",
    "Identifier": "Y85279100",
-   "Weight": "2.25",
-   "Market Value": "2501834.05",
+   "Weight": "2.23",
+   "Market Value": "2480048.4",
    "Shares Held": "92233",
    "Asset Category": "Information Technology"
   },
@@ -67,17 +58,26 @@
    "Name": "Tech Mahindra Ltd.",
    "Ticker": "TECHM.IS",
    "Identifier": "Y85491127",
-   "Weight": "2.23",
-   "Market Value": "2482350.14",
+   "Weight": "2.2",
+   "Market Value": "2453926.92",
    "Shares Held": "254636",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Dr. Reddy's Laboratories Limited",
+   "Ticker": "DRRD.IS",
+   "Identifier": "Y21089191",
+   "Weight": "2.17",
+   "Market Value": "2416207.11",
+   "Shares Held": "159891",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "HDFC Bank Limited",
    "Ticker": "HDFCB.IS",
    "Identifier": "Y3119P190",
    "Weight": "2.17",
-   "Market Value": "2409150.84",
+   "Market Value": "2420284.64",
    "Shares Held": "261051",
    "Asset Category": "Financials"
   },
@@ -85,8 +85,8 @@
    "Name": "Infosys Limited",
    "Ticker": "INFO.IS",
    "Identifier": "Y4082C133",
-   "Weight": "2.15",
-   "Market Value": "2386777.17",
+   "Weight": "2.14",
+   "Market Value": "2378425.21",
    "Shares Held": "191990",
    "Asset Category": "Information Technology"
   },
@@ -94,18 +94,9 @@
    "Name": "Axis Bank Limited",
    "Ticker": "AXSB.IS",
    "Identifier": "Y0487S137",
-   "Weight": "2.14",
-   "Market Value": "2380010.31",
+   "Weight": "2.13",
+   "Market Value": "2378133.82",
    "Shares Held": "157092",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "State Bank of India",
-   "Ticker": "SBIN.IS",
-   "Identifier": "Y8155P103",
-   "Weight": "2.14",
-   "Market Value": "2381279.45",
-   "Shares Held": "195350",
    "Asset Category": "Financials"
   },
   {
@@ -113,169 +104,187 @@
    "Ticker": "BHARTI.IS",
    "Identifier": "Y0885K108",
    "Weight": "2.13",
-   "Market Value": "2371176.78",
+   "Market Value": "2376007.17",
    "Shares Held": "107556",
    "Asset Category": "Communication Services"
-  },
-  {
-   "Name": "Dr. Reddy's Laboratories Limited",
-   "Ticker": "DRRD.IS",
-   "Identifier": "Y21089191",
-   "Weight": "2.11",
-   "Market Value": "2348478.28",
-   "Shares Held": "159891",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Mahindra & Mahindra Ltd.",
-   "Ticker": "MM.IS",
-   "Identifier": "Y54164150",
-   "Weight": "2.1",
-   "Market Value": "2332632.24",
-   "Shares Held": "63271",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Maruti Suzuki India Limited",
-   "Ticker": "MSIL.IS",
-   "Identifier": "Y7565Y100",
-   "Weight": "2.1",
-   "Market Value": "2334807.16",
-   "Shares Held": "15917",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Tata Consumer Products Limited",
    "Ticker": "TATACONS.IS",
    "Identifier": "Y85484130",
-   "Weight": "2.1",
-   "Market Value": "2335645.46",
+   "Weight": "2.12",
+   "Market Value": "2364948.89",
    "Shares Held": "195311",
    "Asset Category": "Consumer Staples"
   },
   {
-   "Name": "ITC Limited",
-   "Ticker": "ITC.IS",
-   "Identifier": "Y4211T171",
+   "Name": "State Bank of India",
+   "Ticker": "SBIN.IS",
+   "Identifier": "Y8155P103",
+   "Weight": "2.1",
+   "Market Value": "2344830.34",
+   "Shares Held": "195350",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Maruti Suzuki India Limited",
+   "Ticker": "MSIL.IS",
+   "Identifier": "Y7565Y100",
    "Weight": "2.09",
-   "Market Value": "2329966.11",
-   "Shares Held": "713864",
-   "Asset Category": "Consumer Staples"
+   "Market Value": "2326561.25",
+   "Shares Held": "15917",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Eternal Limited",
    "Ticker": "ETERNAL.IS",
    "Identifier": "Y9899X105",
-   "Weight": "2.07",
-   "Market Value": "2303059.43",
+   "Weight": "2.08",
+   "Market Value": "2317857.61",
    "Shares Held": "573222",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "HCL Technologies Limited",
-   "Ticker": "HCLT.IS",
-   "Identifier": "Y3121G147",
+   "Name": "Hindustan Unilever Limited",
+   "Ticker": "HUVR.IS",
+   "Identifier": "Y3222L102",
+   "Weight": "2.07",
+   "Market Value": "2304029.53",
+   "Shares Held": "98836",
+   "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "Mahindra & Mahindra Ltd.",
+   "Ticker": "MM.IS",
+   "Identifier": "Y54164150",
+   "Weight": "2.07",
+   "Market Value": "2307630.65",
+   "Shares Held": "63271",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Eicher Motors Limited",
+   "Ticker": "EIM.IS",
+   "Identifier": "Y2251M148",
    "Weight": "2.06",
-   "Market Value": "2290012.8",
-   "Shares Held": "152647",
-   "Asset Category": "Information Technology"
+   "Market Value": "2293257.86",
+   "Shares Held": "26091",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "InterGlobe Aviation Limited",
    "Ticker": "INDIGO.IS",
    "Identifier": "Y4R97L111",
    "Weight": "2.06",
-   "Market Value": "2286649.71",
+   "Market Value": "2299081.77",
    "Shares Held": "38872",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "UltraTech Cement Limited",
-   "Ticker": "UTCEM.IS",
-   "Identifier": "Y9046E109",
+   "Name": "ITC Limited",
+   "Ticker": "ITC.IS",
+   "Identifier": "Y4211T171",
    "Weight": "2.06",
-   "Market Value": "2295641.89",
-   "Shares Held": "17215",
-   "Asset Category": "Materials"
-  },
-  {
-   "Name": "HDFC Life Insurance Company Limited",
-   "Ticker": "HDFCLIFE.IS",
-   "Identifier": "Y3R1AP109",
-   "Weight": "2.05",
-   "Market Value": "2276869.28",
-   "Shares Held": "361637",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Hindustan Unilever Limited",
-   "Ticker": "HUVR.IS",
-   "Identifier": "Y3222L102",
-   "Weight": "2.05",
-   "Market Value": "2285544.33",
-   "Shares Held": "98836",
+   "Market Value": "2295728.26",
+   "Shares Held": "713864",
    "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Eicher Motors Limited",
-   "Ticker": "EIM.IS",
-   "Identifier": "Y2251M148",
-   "Weight": "2.04",
-   "Market Value": "2272747.4",
-   "Shares Held": "26091",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Reliance Insurance PLC",
-   "Ticker": "RELIANCE.IS",
-   "Identifier": "Y72596102",
-   "Weight": "2.04",
-   "Market Value": "2272465.47",
-   "Shares Held": "156631",
-   "Asset Category": "Energy"
   },
   {
    "Name": "Bajaj Finance Ltd",
    "Ticker": "BAF.IS",
    "Identifier": "Y0547D153",
-   "Weight": "2.02",
-   "Market Value": "2247202.78",
+   "Weight": "2.03",
+   "Market Value": "2260557.34",
    "Shares Held": "192627",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Adani Ports and Special Economic Zone Limited",
-   "Ticker": "ADSEZ.IS",
-   "Identifier": "Y00130107",
-   "Weight": "1.98",
-   "Market Value": "2199088.02",
-   "Shares Held": "107399",
-   "Asset Category": "Industrials"
+   "Name": "HCL Technologies Limited",
+   "Ticker": "HCLT.IS",
+   "Identifier": "Y3121G147",
+   "Weight": "2.03",
+   "Market Value": "2263230.87",
+   "Shares Held": "152647",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Max Healthcare Institute Limited",
+   "Ticker": "MAXHEALT.IS",
+   "Identifier": "Y5S464109",
+   "Weight": "2.03",
+   "Market Value": "2260925.85",
+   "Shares Held": "189378",
+   "Asset Category": "Health Care"
+  },
+  {
+   "Name": "UltraTech Cement Limited",
+   "Ticker": "UTCEM.IS",
+   "Identifier": "Y9046E109",
+   "Weight": "2.03",
+   "Market Value": "2263177.69",
+   "Shares Held": "17215",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "Reliance Insurance PLC",
+   "Ticker": "RELIANCE.IS",
+   "Identifier": "Y72596102",
+   "Weight": "2.02",
+   "Market Value": "2250196.55",
+   "Shares Held": "156631",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "HDFC Life Insurance Company Limited",
+   "Ticker": "HDFCLIFE.IS",
+   "Identifier": "Y3R1AP109",
+   "Weight": "2.01",
+   "Market Value": "2234195.16",
+   "Shares Held": "361637",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Bharat Electronics Ltd.",
    "Ticker": "BHE.IS",
    "Identifier": "Y0881Q141",
-   "Weight": "1.97",
-   "Market Value": "2190782.29",
+   "Weight": "2",
+   "Market Value": "2226239",
    "Shares Held": "487941",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Adani Ports and Special Economic Zone Limited",
+   "Ticker": "ADSEZ.IS",
+   "Identifier": "Y00130107",
+   "Weight": "1.99",
+   "Market Value": "2220060.65",
+   "Shares Held": "107399",
    "Asset Category": "Industrials"
   },
   {
    "Name": "Larsen & Toubro Ltd.",
    "Ticker": "LT.IS",
    "Identifier": "Y5217N159",
-   "Weight": "1.97",
-   "Market Value": "2189686.9",
+   "Weight": "1.98",
+   "Market Value": "2200638.12",
    "Shares Held": "49541",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Apollo Hospitals Enterprise Limited",
+   "Ticker": "APHS.IS",
+   "Identifier": "Y0187F138",
+   "Weight": "1.96",
+   "Market Value": "2180398.51",
+   "Shares Held": "21603",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "Asian Paints Limited",
    "Ticker": "APNT.IS",
    "Identifier": "Y03638114",
    "Weight": "1.96",
-   "Market Value": "2174793.54",
+   "Market Value": "2186072.07",
    "Shares Held": "78572",
    "Asset Category": "Materials"
   },
@@ -284,61 +293,43 @@
    "Ticker": "SBILIFE.IS",
    "Identifier": "Y753N0101",
    "Weight": "1.96",
-   "Market Value": "2184131.86",
+   "Market Value": "2183002.75",
    "Shares Held": "110235",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "JSW Steel Limited",
-   "Ticker": "JSTL.IS",
-   "Identifier": "Y44680158",
-   "Weight": "1.92",
-   "Market Value": "2138698.86",
-   "Shares Held": "150376",
-   "Asset Category": "Materials"
-  },
-  {
-   "Name": "Max Healthcare Institute Limited",
-   "Ticker": "MAXHEALT.IS",
-   "Identifier": "Y5S464109",
-   "Weight": "1.92",
-   "Market Value": "2134352.95",
-   "Shares Held": "189378",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Apollo Hospitals Enterprise Limited",
-   "Ticker": "APHS.IS",
-   "Identifier": "Y0187F138",
-   "Weight": "1.9",
-   "Market Value": "2115984.64",
-   "Shares Held": "21603",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Bajaj Finserv Limited",
-   "Ticker": "BJFIN.IS",
-   "Identifier": "Y0548X125",
-   "Weight": "1.9",
-   "Market Value": "2114086.17",
-   "Shares Held": "108430",
    "Asset Category": "Financials"
   },
   {
    "Name": "Cipla Limited",
    "Ticker": "CIPLA.IS",
    "Identifier": "Y1633P142",
-   "Weight": "1.9",
-   "Market Value": "2114531.62",
+   "Weight": "1.94",
+   "Market Value": "2160264.08",
    "Shares Held": "137193",
    "Asset Category": "Health Care"
+  },
+  {
+   "Name": "JSW Steel Limited",
+   "Ticker": "JSTL.IS",
+   "Identifier": "Y44680158",
+   "Weight": "1.91",
+   "Market Value": "2132193.38",
+   "Shares Held": "150376",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "Bajaj Finserv Limited",
+   "Ticker": "BJFIN.IS",
+   "Identifier": "Y0548X125",
+   "Weight": "1.9",
+   "Market Value": "2120201.6",
+   "Shares Held": "108430",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Sun Pharmaceutical Industries Limited",
    "Ticker": "SUNP.IS",
    "Identifier": "Y8523Y158",
    "Weight": "1.9",
-   "Market Value": "2113379.31",
+   "Market Value": "2119238.92",
    "Shares Held": "103676",
    "Asset Category": "Health Care"
   },
@@ -347,7 +338,7 @@
    "Ticker": "NTPC.IS",
    "Identifier": "Y6421X116",
    "Weight": "1.85",
-   "Market Value": "2054989.09",
+   "Market Value": "2063486.44",
    "Shares Held": "587964",
    "Asset Category": "Utilities"
   },
@@ -355,71 +346,71 @@
    "Name": "Power Grid Corporation of India Limited",
    "Ticker": "PWGR.IS",
    "Identifier": "Y7028N105",
-   "Weight": "1.83",
-   "Market Value": "2038288.74",
+   "Weight": "1.82",
+   "Market Value": "2030899.01",
    "Shares Held": "712539",
    "Asset Category": "Utilities"
-  },
-  {
-   "Name": "Grasim Industries Limited",
-   "Ticker": "GRASIM.IS",
-   "Identifier": "Y2851U102",
-   "Weight": "1.81",
-   "Market Value": "2014002.42",
-   "Shares Held": "60179",
-   "Asset Category": "Materials"
   },
   {
    "Name": "Jio Financial Services Limited",
    "Ticker": "JIOFIN.IS",
    "Identifier": "Y7S377109",
-   "Weight": "1.79",
-   "Market Value": "1995058.68",
+   "Weight": "1.78",
+   "Market Value": "1984408.57",
    "Shares Held": "845944",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Hindalco Industries Limited",
-   "Ticker": "HNDL.IS",
-   "Identifier": "Y3196V185",
-   "Weight": "1.75",
-   "Market Value": "1947586.17",
-   "Shares Held": "196550",
+   "Name": "Grasim Industries Limited",
+   "Ticker": "GRASIM.IS",
+   "Identifier": "Y2851U102",
+   "Weight": "1.77",
+   "Market Value": "1966246.5",
+   "Shares Held": "60179",
    "Asset Category": "Materials"
   },
   {
    "Name": "Nestle India Limited",
    "Ticker": "NEST.IS",
    "Identifier": "Y6268T145",
-   "Weight": "1.75",
-   "Market Value": "1949931.46",
+   "Weight": "1.76",
+   "Market Value": "1955347.25",
    "Shares Held": "140929",
    "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "Oil and Natural Gas Corporation Limited",
+   "Ticker": "ONGC.IS",
+   "Identifier": "Y64606133",
+   "Weight": "1.76",
+   "Market Value": "1956625.44",
+   "Shares Held": "814166",
+   "Asset Category": "Energy"
   },
   {
    "Name": "Titan Company Limited",
    "Ticker": "TTAN.IS",
    "Identifier": "Y88425148",
    "Weight": "1.75",
-   "Market Value": "1945318.69",
+   "Market Value": "1950528.04",
    "Shares Held": "39318",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Oil and Natural Gas Corporation Limited",
-   "Ticker": "ONGC.IS",
-   "Identifier": "Y64606133",
+   "Name": "Hindalco Industries Limited",
+   "Ticker": "HNDL.IS",
+   "Identifier": "Y3196V185",
    "Weight": "1.74",
-   "Market Value": "1934998.62",
-   "Shares Held": "814166",
-   "Asset Category": "Energy"
+   "Market Value": "1932732.86",
+   "Shares Held": "196550",
+   "Asset Category": "Materials"
   },
   {
    "Name": "Shriram Finance Limited",
    "Ticker": "SHFL.IS",
    "Identifier": "Y7758E119",
-   "Weight": "1.72",
-   "Market Value": "1913045.64",
+   "Weight": "1.71",
+   "Market Value": "1903849.57",
    "Shares Held": "193169",
    "Asset Category": "Financials"
   },
@@ -427,8 +418,8 @@
    "Name": "Coal India Limited",
    "Ticker": "COAL.IS",
    "Identifier": "Y1668L107",
-   "Weight": "1.71",
-   "Market Value": "1900325.64",
+   "Weight": "1.7",
+   "Market Value": "1892825.64",
    "Shares Held": "450667",
    "Asset Category": "Energy"
   },
@@ -436,8 +427,8 @@
    "Name": "Bajaj Auto Limited",
    "Ticker": "BJAUT.IS",
    "Identifier": "Y05490100",
-   "Weight": "1.69",
-   "Market Value": "1884314.96",
+   "Weight": "1.67",
+   "Market Value": "1862047.95",
    "Shares Held": "17023",
    "Asset Category": "Consumer Discretionary"
   },
@@ -445,8 +436,8 @@
    "Name": "Tata Motors Passenger Vehicles Ltd.",
    "Ticker": "TMPV.IS",
    "Identifier": "Y85740267",
-   "Weight": "1.68",
-   "Market Value": "1868871.63",
+   "Weight": "1.66",
+   "Market Value": "1849567.69",
    "Shares Held": "661144",
    "Asset Category": "Consumer Discretionary"
   },
@@ -454,8 +445,8 @@
    "Name": "Adani Enterprises Ltd",
    "Ticker": "ADE.IS",
    "Identifier": "Y00106131",
-   "Weight": "1.66",
-   "Market Value": "1848100.34",
+   "Weight": "1.65",
+   "Market Value": "1841975.19",
    "Shares Held": "65843",
    "Asset Category": "Industrials"
   },
@@ -464,7 +455,7 @@
    "Ticker": "TATA.IS",
    "Identifier": "Y8547N220",
    "Weight": "1.59",
-   "Market Value": "1773199.97",
+   "Market Value": "1769043.25",
    "Shares Held": "1021595",
    "Asset Category": "Materials"
   },
@@ -472,11 +463,20 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "-1.83",
-   "Market Value": "-2040931.66",
-   "Shares Held": "-2040932",
+   "Weight": "0.73",
+   "Market Value": "813071.14",
+   "Shares Held": "813071",
+   "Asset Category": "Other"
+  },
+  {
+   "Name": "Indian Rupee",
+   "Ticker": "-",
+   "Identifier": "$INR",
+   "Weight": "0.09",
+   "Market Value": "97900.35",
+   "Shares Held": "9101795",
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-12-02"
+ "asOfDate": "2026-12-03"
 }

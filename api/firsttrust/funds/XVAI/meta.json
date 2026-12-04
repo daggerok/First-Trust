@@ -12,7 +12,7 @@
   "distributionPage": "https://www.ftportfolios.com/Retail/Etf/EtfDividHistory.aspx?Ticker=XVAI",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/XVAI",
   "holdingsSource": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)",
-  "historySource": "history unavailable; nothing has been published yet",
+  "historySource": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)",
   "distributionSource": "First Trust official distribution history (ftportfolios.com EtfDividHistory.aspx, all listed years)",
   "provider": "First Trust Portfolios L.P. / First Trust Advisors L.P. official ftportfolios.com pages + Yahoo Finance chart (history fallback) + SEC EDGAR N-PORT-P (holdings fallback only)"
  },
@@ -35,14 +35,14 @@
   "asOfDate": "2026-12-03"
  },
  "nav": {
-  "display": null,
-  "value": null,
-  "asOfDate": "Dec 02 2026"
+  "display": "$32.08",
+  "value": 32.08,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": null,
-  "value": null,
-  "asOfDate": "Dec 02 2026"
+  "display": "$31.82",
+  "value": 31.82,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
   "display": "—",
@@ -50,13 +50,13 @@
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "—",
-  "value": null,
-  "asOfDate": "Dec 02 2026",
+  "display": "$1.60M",
+  "value": 1604273,
+  "asOfDate": "Dec 03 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
-  "outstanding": null
+  "outstanding": 50002
  },
  "yields": {
   "dividendYield": null,
@@ -113,20 +113,22 @@
   ],
   "pageSize": 250,
   "totalRows": 8,
-  "asOfDate": "2026-12-02",
+  "asOfDate": "2026-12-03",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
-  "pages": [],
+  "pages": [
+   "history/001.json"
+  ],
   "pageSize": 1000,
-  "totalRows": 0,
-  "asOfDate": null,
-  "source": "history unavailable; nothing has been published yet"
+  "totalRows": 1,
+  "asOfDate": "2026-12-03",
+  "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 8,
- "historyCount": 0,
+ "historyCount": 1,
  "distributionCount": 0,
- "netAssets": null,
+ "netAssets": 1604273,
  "dividendYield": null,
  "secYield": null
 }

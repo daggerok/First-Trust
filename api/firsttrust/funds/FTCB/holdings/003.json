@@ -10,15 +10,6 @@
  ],
  "rows": [
   {
-   "Name": "Palmer Square Loan Funding Ltd Series 2023-2A, Class A2R, Variable rate, due 01/25/2032",
-   "Ticker": "-",
-   "Identifier": "69703FAL5",
-   "Weight": "0.06",
-   "Market Value": "",
-   "Shares Held": "1750000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "Preston Ridge Partners Mortgage Trust Series 2024-RCF2, Class A1, Variable rate, due 03/25/2054",
    "Ticker": "-",
    "Identifier": "693987AA7",
@@ -106,6 +97,15 @@
    "Weight": "0.06",
    "Market Value": "",
    "Shares Held": "3600000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Verus Securitization Trust Series 2026-R7, Class A1LC, Variable rate, due 11/26/2068",
+   "Ticker": "-",
+   "Identifier": "92542AAD1",
+   "Weight": "0.06",
+   "Market Value": "",
+   "Shares Held": "1522000",
    "Asset Category": "-"
   },
   {
@@ -618,7 +618,7 @@
    "Identifier": "89177HAA0",
    "Weight": "0.04",
    "Market Value": "",
-   "Shares Held": "1188366",
+   "Shares Held": "1200939",
    "Asset Category": "-"
   },
   {
@@ -970,24 +970,6 @@
    "Weight": "0.02",
    "Market Value": "",
    "Shares Held": "587722",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae or Freddie Mac TBA, 3%, due 01/01/2052",
-   "Ticker": "-",
-   "Identifier": "01F0306C7",
-   "Weight": "0.02",
-   "Market Value": "",
-   "Shares Held": "699000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae or Freddie Mac TBA, 3%, due 12/01/2051",
-   "Ticker": "-",
-   "Identifier": "01F030611",
-   "Weight": "0.02",
-   "Market Value": "",
-   "Shares Held": "700000",
    "Asset Category": "-"
   },
   {
@@ -1545,7 +1527,7 @@
    "Identifier": "33738D762",
    "Weight": "0.01",
    "Market Value": "",
-   "Shares Held": "18514",
+   "Shares Held": "18455",
    "Asset Category": "-"
   },
   {
@@ -1783,12 +1765,30 @@
    "Asset Category": "-"
   },
   {
+   "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 103",
+   "Ticker": "-",
+   "Identifier": "TYH7P 103",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "-51",
+   "Asset Category": "-"
+  },
+  {
    "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 104",
    "Ticker": "-",
    "Identifier": "TYH7P 104",
    "Weight": "0",
    "Market Value": "",
    "Shares Held": "-87",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US 10yr Ultra Fut Mar27 P 104",
+   "Ticker": "-",
+   "Identifier": "UXYH7P 104",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "-51",
    "Asset Category": "-"
   },
   {
@@ -1891,30 +1891,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 P 103.75",
-   "Ticker": "-",
-   "Identifier": "FVH7P 103.75",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "-198",
-   "Asset Category": "-"
-  },
-  {
    "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 109",
    "Ticker": "-",
    "Identifier": "USH7C 109",
    "Weight": "0",
    "Market Value": "",
    "Shares Held": "14",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 110",
-   "Ticker": "-",
-   "Identifier": "USH7C 110",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "-196",
    "Asset Category": "-"
   },
   {
@@ -2256,9 +2238,27 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "-1980",
+   "Shares Held": "-1882",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "US 2YR NOTE (CBT) Mar27",
+   "Ticker": "TUH7",
+   "Identifier": "-",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "1206",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "US 5YR NOTE (CBT) Mar27",
+   "Ticker": "FVH7",
+   "Identifier": "-",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "3235",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-02"
+ "asOfDate": "2026-12-03"
 }
