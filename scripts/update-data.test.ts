@@ -733,6 +733,10 @@ describe('pipeline', () => {
         expect(net.stats.urls.filter((url) => SWING_CHART_URL.test(url)).map((url) => /chart\/([^?]+)/.exec(url)?.[1]).sort()).toEqual(['FTHI', 'QQQ', 'SPY']);
         const swing = (ticker: string) => { const m = index.funds.find((fund: any) => fund.ticker === ticker).metrics; return [m.athBasis, m.athPrice, m.high60d, m.volatility1y]; };
         expect([swing('FTHI'), swing('FDN'), swing('NEWT')]).toEqual([['daily closes since 2025-01-02', 69.9, 69.9, expect.any(Number)], ['daily closes since 2025-01-02', 69.9, 69.9, expect.any(Number)], [null, null, null, null]]);
+        // ranges.json (price-ranges block, tap mode) from the same chart, no extra request: the 300 mocked daily closes cover 1W to 6M, 1Y and longer are null
+        const ranges = JSON.parse(readFileSync(`${root}/ranges.json`, 'utf8'));
+        expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 2 }, ['FDN', 'FTHI']]);
+        expect(ranges.ranges.FTHI).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
         expect(existsSync(`${root}/funds/NEWT`)).toBe(false);
         const after = snapshotTree(root);
         for (const path of Object.keys(before).filter((name) => name.startsWith('funds/FDN/'))) expect(after[path]).toBe(before[path]);
