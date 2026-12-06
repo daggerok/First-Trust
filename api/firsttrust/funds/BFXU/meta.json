@@ -16,16 +16,16 @@
   "distributionSource": "First Trust official distribution history (ftportfolios.com EtfDividHistory.aspx, all listed years)",
   "provider": "First Trust Portfolios L.P. / First Trust Advisors L.P. official ftportfolios.com pages + Yahoo Finance chart (history fallback) + SEC EDGAR N-PORT-P (holdings fallback only)"
  },
- "fundType": null,
+ "fundType": "Target Outcome Strategies",
  "identifiers": {
-  "cusip": null,
-  "isin": null,
+  "cusip": "33744U709",
+  "isin": "US33744U7090",
   "iopv": null,
-  "indexTicker": null
+  "indexTicker": "S&P 500 Index"
  },
  "inception": {
   "fundInceptionDate": "2026-04-07",
-  "exchange": null
+  "exchange": "Cboe BZX"
  },
  "expenseRatio": {
   "display": "0.95%",
@@ -40,8 +40,8 @@
   "asOfDate": "Dec 04 2026"
  },
  "marketPrice": {
-  "display": null,
-  "value": null,
+  "display": "$22.29",
+  "value": 22.29,
   "asOfDate": "Dec 04 2026"
  },
  "premiumDiscount": {
@@ -50,13 +50,13 @@
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$2.26M",
-  "value": 2263734,
+  "display": "$2.23M",
+  "value": 2229856,
   "asOfDate": "Dec 04 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
-  "outstanding": null
+  "outstanding": 100002
  },
  "yields": {
   "dividendYield": null,
@@ -83,8 +83,8 @@
    "sinceInception": null
   },
   "quarterEnd": {
-   "asOfDate": null,
-   "mo3": null,
+   "asOfDate": "2026-09-30",
+   "mo3": 1.94,
    "ytd": null,
    "yr1": null,
    "yr3": null,
@@ -113,7 +113,7 @@
   ],
   "pageSize": 250,
   "totalRows": 5,
-  "asOfDate": "2026-12-03",
+  "asOfDate": "2026-12-04",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -128,7 +128,7 @@
  "holdingsCount": 5,
  "historyCount": 168,
  "distributionCount": 0,
- "netAssets": 2263734,
+ "netAssets": 2229856,
  "dividendYield": null,
  "secYield": null
 }

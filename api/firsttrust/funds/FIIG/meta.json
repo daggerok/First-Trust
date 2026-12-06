@@ -390,12 +390,11 @@
  },
  "holdings": {
   "pages": [
-   "holdings/001.json",
-   "holdings/002.json"
+   "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 256,
-  "asOfDate": "2026-12-03",
+  "totalRows": 250,
+  "asOfDate": "2026-12-04",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -407,7 +406,7 @@
   "asOfDate": "2026-12-04",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
- "holdingsCount": 256,
+ "holdingsCount": 250,
  "historyCount": 839,
  "distributionCount": 40,
  "netAssets": 634489415,
