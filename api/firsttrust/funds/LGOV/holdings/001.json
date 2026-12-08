@@ -22,7 +22,7 @@
    "Name": "GNMA G2 MA7366, 2%, due 05/20/2051",
    "Ticker": "-",
    "Identifier": "36179WFF0",
-   "Weight": "2.99",
+   "Weight": "2.98",
    "Market Value": "",
    "Shares Held": "22546144",
    "Asset Category": "-"
@@ -49,7 +49,7 @@
    "Name": "GNMA Series 2023-164, Class AZ, 3%, due 01/20/2052",
    "Ticker": "-",
    "Identifier": "38384D2N6",
-   "Weight": "2.51",
+   "Weight": "2.49",
    "Market Value": "",
    "Shares Held": "21781231",
    "Asset Category": "-"
@@ -58,7 +58,7 @@
    "Name": "U.S. Treasury Bond, 1.375%, due 08/15/2050",
    "Ticker": "-",
    "Identifier": "912810SP4",
-   "Weight": "2.12",
+   "Weight": "2.13",
    "Market Value": "",
    "Shares Held": "27400000",
    "Asset Category": "-"
@@ -67,7 +67,7 @@
    "Name": "Freddie Mac FR SD7550, 3%, due 02/01/2052",
    "Ticker": "-",
    "Identifier": "3132DVL78",
-   "Weight": "2.1",
+   "Weight": "2.09",
    "Market Value": "",
    "Shares Held": "14542535",
    "Asset Category": "-"
@@ -148,7 +148,7 @@
    "Name": "Fannie Mae FN FM9712, 3.50%, due 11/01/2050",
    "Ticker": "-",
    "Identifier": "3140XDYJ9",
-   "Weight": "1.86",
+   "Weight": "1.85",
    "Market Value": "",
    "Shares Held": "12404104",
    "Asset Category": "-"
@@ -202,7 +202,7 @@
    "Name": "Fannie Mae Series 2024-20, Class ZA, 4%, due 10/25/2045",
    "Ticker": "-",
    "Identifier": "3136BRX93",
-   "Weight": "1.65",
+   "Weight": "1.66",
    "Market Value": "",
    "Shares Held": "11355133",
    "Asset Category": "-"
@@ -328,7 +328,7 @@
    "Name": "Fannie Mae Series 2022-22, Class HZ, 2.50%, due 05/25/2052",
    "Ticker": "-",
    "Identifier": "3136BML30",
-   "Weight": "0.96",
+   "Weight": "0.97",
    "Market Value": "",
    "Shares Held": "8795261",
    "Asset Category": "-"
@@ -676,6 +676,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "GNMA Series 2026-135, Class SV, Variable rate, due 08/20/2056",
+   "Ticker": "-",
+   "Identifier": "38385XB92",
+   "Weight": "0.5",
+   "Market Value": "",
+   "Shares Held": "3309132",
+   "Asset Category": "-"
+  },
+  {
    "Name": "GNMA Series 2026-136, Class SK, Variable rate, due 08/20/2056",
    "Ticker": "-",
    "Identifier": "38385WWM2",
@@ -691,15 +700,6 @@
    "Weight": "0.5",
    "Market Value": "",
    "Shares Held": "3500000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA Series 2026-135, Class SV, Variable rate, due 08/20/2056",
-   "Ticker": "-",
-   "Identifier": "38385XB92",
-   "Weight": "0.49",
-   "Market Value": "",
-   "Shares Held": "3309132",
    "Asset Category": "-"
   },
   {
@@ -784,21 +784,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "GNMA Series 2025-83, Class SB, Variable rate, due 05/20/2055",
+   "Ticker": "-",
+   "Identifier": "38385GPR4",
+   "Weight": "0.4",
+   "Market Value": "",
+   "Shares Held": "2691541",
+   "Asset Category": "-"
+  },
+  {
    "Name": "U.S. Treasury Bond, 0%, due 05/15/2041",
    "Ticker": "-",
    "Identifier": "912834KH0",
    "Weight": "0.4",
    "Market Value": "",
    "Shares Held": "5100000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA Series 2025-83, Class SB, Variable rate, due 05/20/2055",
-   "Ticker": "-",
-   "Identifier": "38385GPR4",
-   "Weight": "0.39",
-   "Market Value": "",
-   "Shares Held": "2691541",
    "Asset Category": "-"
   },
   {
@@ -1302,7 +1302,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "-1458",
+   "Shares Held": "-1468",
    "Asset Category": "-"
   },
   {
@@ -1338,7 +1338,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "835",
+   "Shares Held": "840",
    "Asset Category": "-"
   },
   {
@@ -1513,21 +1513,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "2027-02-19 US 2YR NOTE (CBT) Mar27 P 102.63",
+   "Ticker": "-",
+   "Identifier": "TUH7P 102.63",
+   "Weight": "-0.05",
+   "Market Value": "",
+   "Shares Held": "-175",
+   "Asset Category": "-"
+  },
+  {
    "Name": "2027-12-10 3 MONTH SOFR FUT Dec27 P 96.38",
    "Ticker": "-",
    "Identifier": "SFRZ7P 96.38",
    "Weight": "-0.05",
    "Market Value": "",
    "Shares Held": "-100",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-02-19 US 2YR NOTE (CBT) Mar27 P 102.63",
-   "Ticker": "-",
-   "Identifier": "TUH7P 102.63",
-   "Weight": "-0.06",
-   "Market Value": "",
-   "Shares Held": "-175",
    "Asset Category": "-"
   },
   {
@@ -1561,11 +1561,11 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "-2.66",
+   "Weight": "-2.64",
    "Market Value": "",
-   "Shares Held": "-15725906",
+   "Shares Held": "-15653665",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-04"
+ "asOfDate": "2026-12-07"
 }

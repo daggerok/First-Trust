@@ -10,15 +10,6 @@
  ],
  "rows": [
   {
-   "Name": "US Dollar",
-   "Ticker": "-",
-   "Identifier": "$USD",
-   "Weight": "2.08",
-   "Market Value": "",
-   "Shares Held": "722717",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bill, 0%, due 12/08/2026",
    "Ticker": "-",
    "Identifier": "912797WE3",
@@ -127,6 +118,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "U.S. Treasury Bill, 0%, due 12/24/2026",
+   "Ticker": "-",
+   "Identifier": "912797TC1",
+   "Weight": "1.44",
+   "Market Value": "",
+   "Shares Held": "500000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "NY Commercial Mortgage Trust Series 2025-299P, Class A, Variable rate, due 02/10/2035",
    "Ticker": "-",
    "Identifier": "62957FAA7",
@@ -190,18 +190,18 @@
    "Asset Category": "-"
   },
   {
-   "Name": "CONE Commercial Mortgage Trust Series 2026-DFW3, Class A, Variable rate, due 05/15/2043",
+   "Name": "VRTX Trust Series 2025-HQ, Class A, Variable rate, due 08/05/2042",
    "Ticker": "-",
-   "Identifier": "20681AAA9",
-   "Weight": "1.37",
+   "Identifier": "91835XAA5",
+   "Weight": "1.38",
    "Market Value": "",
    "Shares Held": "500000",
    "Asset Category": "-"
   },
   {
-   "Name": "VRTX Trust Series 2025-HQ, Class A, Variable rate, due 08/05/2042",
+   "Name": "CONE Commercial Mortgage Trust Series 2026-DFW3, Class A, Variable rate, due 05/15/2043",
    "Ticker": "-",
-   "Identifier": "91835XAA5",
+   "Identifier": "20681AAA9",
    "Weight": "1.37",
    "Market Value": "",
    "Shares Held": "500000",
@@ -220,7 +220,7 @@
    "Name": "BX Trust Series 2020-VIV4, Class A, 2.843%, due 03/09/2044",
    "Ticker": "-",
    "Identifier": "05608MAA4",
-   "Weight": "1.28",
+   "Weight": "1.29",
    "Market Value": "",
    "Shares Held": "489000",
    "Asset Category": "-"
@@ -274,7 +274,7 @@
    "Name": "FS Trust Series 2026-ORL, Class A, Variable rate, due 02/15/2041",
    "Ticker": "-",
    "Identifier": "30343YAA6",
-   "Weight": "1.16",
+   "Weight": "1.15",
    "Market Value": "",
    "Shares Held": "400000",
    "Asset Category": "-"
@@ -307,21 +307,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Bank Series 2020-BN30, Class A4, 1.925%, due 12/15/2053",
+   "Ticker": "-",
+   "Identifier": "06541UBW5",
+   "Weight": "1.04",
+   "Market Value": "",
+   "Shares Held": "414000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Arbor Multifamily Mortgage Securities Trust Series 2020-MF1, Class A4, 2.4953%, due 05/15/2053",
    "Ticker": "-",
    "Identifier": "03881BAC7",
    "Weight": "1.03",
    "Market Value": "",
    "Shares Held": "390000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Bank Series 2020-BN30, Class A4, 1.925%, due 12/15/2053",
-   "Ticker": "-",
-   "Identifier": "06541UBW5",
-   "Weight": "1.03",
-   "Market Value": "",
-   "Shares Held": "414000",
    "Asset Category": "-"
   },
   {
@@ -433,6 +433,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Barclays Commercial Mortgage Securities LLC Series 2022-C18, Class A5, Variable rate, due 12/15/2055",
+   "Ticker": "-",
+   "Identifier": "054975AE7",
+   "Weight": "0.87",
+   "Market Value": "",
+   "Shares Held": "300000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "BMO Mortgage Trust Series 2024-C9, Class ASB, 5.7715%, due 07/15/2057",
    "Ticker": "-",
    "Identifier": "05593MAE3",
@@ -455,15 +464,6 @@
    "Ticker": "-",
    "Identifier": "48275LAA8",
    "Weight": "0.87",
-   "Market Value": "",
-   "Shares Held": "300000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Barclays Commercial Mortgage Securities LLC Series 2022-C18, Class A5, Variable rate, due 12/15/2055",
-   "Ticker": "-",
-   "Identifier": "054975AE7",
-   "Weight": "0.86",
    "Market Value": "",
    "Shares Held": "300000",
    "Asset Category": "-"
@@ -514,21 +514,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "SHOPS Trust Series 2026-CSTL, Class A, Variable rate, due 05/15/2039",
+   "Ticker": "-",
+   "Identifier": "82510YAA4",
+   "Weight": "0.84",
+   "Market Value": "",
+   "Shares Held": "300000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "BENCHMARK Mortgage Trust Series 2020-B18, Class A5, 1.925%, due 07/15/2053",
    "Ticker": "-",
    "Identifier": "08163AAE3",
    "Weight": "0.83",
    "Market Value": "",
    "Shares Held": "329000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "SHOPS Trust Series 2026-CSTL, Class A, Variable rate, due 05/15/2039",
-   "Ticker": "-",
-   "Identifier": "82510YAA4",
-   "Weight": "0.83",
-   "Market Value": "",
-   "Shares Held": "300000",
    "Asset Category": "-"
   },
   {
@@ -781,6 +781,15 @@
    "Weight": "0.67",
    "Market Value": "",
    "Shares Held": "3421571",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "0.67",
+   "Market Value": "",
+   "Shares Held": "232702",
    "Asset Category": "-"
   },
   {
@@ -1050,9 +1059,9 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "29",
+   "Shares Held": "28",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-04"
+ "asOfDate": "2026-12-07"
 }

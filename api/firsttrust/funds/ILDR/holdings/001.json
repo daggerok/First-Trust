@@ -10,29 +10,29 @@
  ],
  "rows": [
   {
-   "Name": "NVIDIA Corporation",
-   "Ticker": "NVDA",
-   "Identifier": "67066G104",
-   "Weight": "6.9",
-   "Market Value": "22564675.98",
-   "Shares Held": "162558",
-   "Asset Category": "Semiconductors & Semiconductor Equipment"
-  },
-  {
    "Name": "Amazon.com, Inc.",
    "Ticker": "AMZN",
    "Identifier": "023135106",
-   "Weight": "6.56",
-   "Market Value": "21460362.84",
+   "Weight": "6.73",
+   "Market Value": "21522757.42",
    "Shares Held": "84317",
    "Asset Category": "Broadline Retail"
+  },
+  {
+   "Name": "NVIDIA Corporation",
+   "Ticker": "NVDA",
+   "Identifier": "67066G104",
+   "Weight": "6.65",
+   "Market Value": "21273965.46",
+   "Shares Held": "162558",
+   "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
   {
    "Name": "Advanced Micro Devices, Inc.",
    "Ticker": "AMD",
    "Identifier": "007903107",
-   "Weight": "4.76",
-   "Market Value": "15586435.86",
+   "Weight": "4.63",
+   "Market Value": "14810810.81",
    "Shares Held": "34549",
    "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
@@ -40,8 +40,8 @@
    "Name": "Alphabet Inc. (Class A)",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "4.44",
-   "Market Value": "14521784.76",
+   "Weight": "4.58",
+   "Market Value": "14641871",
    "Shares Held": "50884",
    "Asset Category": "Interactive Media & Services"
   },
@@ -49,8 +49,8 @@
    "Name": "Eli Lilly and Company",
    "Ticker": "LLY",
    "Identifier": "532457108",
-   "Weight": "4.21",
-   "Market Value": "13767908.76",
+   "Weight": "4.32",
+   "Market Value": "13811124.72",
    "Shares Held": "9668",
    "Asset Category": "Pharmaceuticals"
   },
@@ -59,52 +59,43 @@
    "Ticker": "AVGO",
    "Identifier": "11135F101",
    "Weight": "3.57",
-   "Market Value": "11690937.62",
+   "Market Value": "11434398.98",
    "Shares Held": "36859",
-   "Asset Category": "Semiconductors & Semiconductor Equipment"
-  },
-  {
-   "Name": "Micron Technology, Inc.",
-   "Ticker": "MU",
-   "Identifier": "595112103",
-   "Weight": "2.94",
-   "Market Value": "9604726.8",
-   "Shares Held": "13210",
    "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
   {
    "Name": "Microsoft Corporation",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "2.78",
-   "Market Value": "9105750",
+   "Weight": "2.9",
+   "Market Value": "9279163.95",
    "Shares Held": "20235",
    "Asset Category": "Software"
+  },
+  {
+   "Name": "Micron Technology, Inc.",
+   "Ticker": "MU",
+   "Identifier": "595112103",
+   "Weight": "2.8",
+   "Market Value": "8957965.2",
+   "Shares Held": "13210",
+   "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
   {
    "Name": "Arista Networks, Inc.",
    "Ticker": "ANET",
    "Identifier": "040413205",
-   "Weight": "2.73",
-   "Market Value": "8937331.35",
+   "Weight": "2.72",
+   "Market Value": "8716234.4",
    "Shares Held": "45587",
    "Asset Category": "Communications Equipment"
-  },
-  {
-   "Name": "Tesla, Inc.",
-   "Ticker": "TSLA",
-   "Identifier": "88160R101",
-   "Weight": "2.32",
-   "Market Value": "7596614.35",
-   "Shares Held": "18499",
-   "Asset Category": "Automobiles"
   },
   {
    "Name": "Shopify Inc. (Class A)",
    "Ticker": "SHOP",
    "Identifier": "82509L107",
-   "Weight": "2.26",
-   "Market Value": "7382848.71",
+   "Weight": "2.39",
+   "Market Value": "7661653.26",
    "Shares Held": "52113",
    "Asset Category": "IT Services"
   },
@@ -112,8 +103,8 @@
    "Name": "Palantir Technologies Inc. (Class A)",
    "Ticker": "PLTR",
    "Identifier": "69608A108",
-   "Weight": "2.21",
-   "Market Value": "7231558.4",
+   "Weight": "2.26",
+   "Market Value": "7216926.2",
    "Shares Held": "40645",
    "Asset Category": "Software"
   },
@@ -121,27 +112,36 @@
    "Name": "Marvell Technology, Inc.",
    "Ticker": "MRVL",
    "Identifier": "573874104",
-   "Weight": "2.2",
-   "Market Value": "7182608.62",
+   "Weight": "2.17",
+   "Market Value": "6936742.22",
    "Shares Held": "47282",
    "Asset Category": "Semiconductors & Semiconductor Equipment"
+  },
+  {
+   "Name": "Tesla, Inc.",
+   "Ticker": "TSLA",
+   "Identifier": "88160R101",
+   "Weight": "2.13",
+   "Market Value": "6809851.88",
+   "Shares Held": "18499",
+   "Asset Category": "Automobiles"
   },
   {
    "Name": "Space Exploration Technologies Corp. (Class A)",
    "Ticker": "SPCX",
    "Identifier": "84615Q103",
-   "Weight": "2.05",
-   "Market Value": "6707032.07",
+   "Weight": "2.04",
+   "Market Value": "6513457.4",
    "Shares Held": "50807",
    "Asset Category": "Diversified Telecommunication Services"
   },
   {
-   "Name": "Eaton Corporation Plc",
-   "Ticker": "ETN",
-   "Identifier": "G29183103",
-   "Weight": "1.88",
-   "Market Value": "6160099.38",
-   "Shares Held": "17971",
+   "Name": "Schneider Electric SE",
+   "Ticker": "SU.FP",
+   "Identifier": "F86921107",
+   "Weight": "1.89",
+   "Market Value": "6046113.93",
+   "Shares Held": "24387",
    "Asset Category": "Electrical Equipment"
   },
   {
@@ -149,43 +149,43 @@
    "Ticker": "ENR.GR",
    "Identifier": "D6T47E106",
    "Weight": "1.88",
-   "Market Value": "6153168.87",
+   "Market Value": "6013584.89",
    "Shares Held": "43693",
    "Asset Category": "Electrical Equipment"
   },
   {
-   "Name": "Schneider Electric SE",
-   "Ticker": "SU.FP",
-   "Identifier": "F86921107",
-   "Weight": "1.87",
-   "Market Value": "6108632.83",
-   "Shares Held": "24387",
+   "Name": "Eaton Corporation Plc",
+   "Ticker": "ETN",
+   "Identifier": "G29183103",
+   "Weight": "1.84",
+   "Market Value": "5898261.91",
+   "Shares Held": "17971",
    "Asset Category": "Electrical Equipment"
-  },
-  {
-   "Name": "Rubrik, Inc. (Class A)",
-   "Ticker": "RBRK",
-   "Identifier": "781154109",
-   "Weight": "1.68",
-   "Market Value": "5488342.2",
-   "Shares Held": "44748",
-   "Asset Category": "Software"
   },
   {
    "Name": "Neurocrine Biosciences, Inc.",
    "Ticker": "NBIX",
    "Identifier": "64125C109",
-   "Weight": "1.62",
-   "Market Value": "5306869.44",
+   "Weight": "1.57",
+   "Market Value": "5026425.12",
    "Shares Held": "30384",
    "Asset Category": "Biotechnology"
+  },
+  {
+   "Name": "Rubrik, Inc. (Class A)",
+   "Ticker": "RBRK",
+   "Identifier": "781154109",
+   "Weight": "1.54",
+   "Market Value": "4943311.56",
+   "Shares Held": "44748",
+   "Asset Category": "Software"
   },
   {
    "Name": "Palo Alto Networks, Inc.",
    "Ticker": "PANW",
    "Identifier": "697435105",
    "Weight": "1.44",
-   "Market Value": "4725826.08",
+   "Market Value": "4609657.92",
    "Shares Held": "10128",
    "Asset Category": "Software"
   },
@@ -193,8 +193,8 @@
    "Name": "BridgeBio Pharma, Inc.",
    "Ticker": "BBIO",
    "Identifier": "10806X102",
-   "Weight": "1.27",
-   "Market Value": "4170688.5",
+   "Weight": "1.29",
+   "Market Value": "4127028.4",
    "Shares Held": "45958",
    "Asset Category": "Biotechnology"
   },
@@ -202,170 +202,179 @@
    "Name": "Ascendis Pharma A/S",
    "Ticker": "ASND",
    "Identifier": "K08588103",
-   "Weight": "1.25",
-   "Market Value": "4084357.95",
+   "Weight": "1.27",
+   "Market Value": "4057065.99",
    "Shares Held": "14517",
-   "Asset Category": "Biotechnology"
-  },
-  {
-   "Name": "argenx SE",
-   "Ticker": "ARGX.BB",
-   "Identifier": "N0610Q109",
-   "Weight": "1.24",
-   "Market Value": "4067358.72",
-   "Shares Held": "3376",
-   "Asset Category": "Biotechnology"
-  },
-  {
-   "Name": "GE Vernova Inc.",
-   "Ticker": "GEV",
-   "Identifier": "36828A101",
-   "Weight": "1.22",
-   "Market Value": "3989448.77",
-   "Shares Held": "5081",
-   "Asset Category": "Electrical Equipment"
-  },
-  {
-   "Name": "Mirum Pharmaceuticals, Inc.",
-   "Ticker": "MIRM",
-   "Identifier": "604749101",
-   "Weight": "1.21",
-   "Market Value": "3948640.96",
-   "Shares Held": "36256",
    "Asset Category": "Biotechnology"
   },
   {
    "Name": "Meta Platforms, Inc. (Class A)",
    "Ticker": "META",
    "Identifier": "30303M102",
-   "Weight": "1.18",
-   "Market Value": "3872457.3",
+   "Weight": "1.26",
+   "Market Value": "4026563.4",
    "Shares Held": "6189",
    "Asset Category": "Interactive Media & Services"
   },
   {
-   "Name": "Solaris Energy Infrastructure, Inc. (Class A)",
-   "Ticker": "SEI",
-   "Identifier": "83418M103",
-   "Weight": "1.13",
-   "Market Value": "3693958.84",
-   "Shares Held": "50804",
-   "Asset Category": "Energy Equipment & Services"
+   "Name": "argenx SE",
+   "Ticker": "ARGX.BB",
+   "Identifier": "N0610Q109",
+   "Weight": "1.25",
+   "Market Value": "4009698.79",
+   "Shares Held": "3376",
+   "Asset Category": "Biotechnology"
+  },
+  {
+   "Name": "Mirum Pharmaceuticals, Inc.",
+   "Ticker": "MIRM",
+   "Identifier": "604749101",
+   "Weight": "1.23",
+   "Market Value": "3937764.16",
+   "Shares Held": "36256",
+   "Asset Category": "Biotechnology"
+  },
+  {
+   "Name": "GE Vernova Inc.",
+   "Ticker": "GEV",
+   "Identifier": "36828A101",
+   "Weight": "1.16",
+   "Market Value": "3716345.02",
+   "Shares Held": "5081",
+   "Asset Category": "Electrical Equipment"
   },
   {
    "Name": "Toast, Inc. (Class A)",
    "Ticker": "TOST",
    "Identifier": "888787108",
-   "Weight": "1.09",
-   "Market Value": "3558395.09",
+   "Weight": "1.1",
+   "Market Value": "3514888.98",
    "Shares Held": "101177",
    "Asset Category": "Financial Services"
   },
   {
-   "Name": "Zscaler, Inc.",
-   "Ticker": "ZS",
-   "Identifier": "98980G102",
-   "Weight": "1.02",
-   "Market Value": "3335527.02",
-   "Shares Held": "11233",
-   "Asset Category": "Software"
+   "Name": "Solaris Energy Infrastructure, Inc. (Class A)",
+   "Ticker": "SEI",
+   "Identifier": "83418M103",
+   "Weight": "1.04",
+   "Market Value": "3326137.88",
+   "Shares Held": "50804",
+   "Asset Category": "Energy Equipment & Services"
   },
   {
-   "Name": "Dell Technologies Inc. (Class C)",
-   "Ticker": "DELL",
-   "Identifier": "24703L202",
+   "Name": "Figure Technology Solutions, Inc. (Class A)",
+   "Ticker": "FIGR",
+   "Identifier": "349381103",
    "Weight": "1",
-   "Market Value": "3269339.85",
-   "Shares Held": "9205",
-   "Asset Category": "Technology Hardware, Storage & Peripherals"
+   "Market Value": "3208940.91",
+   "Shares Held": "117243",
+   "Asset Category": "Consumer Finance"
   },
   {
    "Name": "Xometry, Inc. (Class A)",
    "Ticker": "XMTR",
    "Identifier": "98423F109",
    "Weight": "1",
-   "Market Value": "3263559.1",
+   "Market Value": "3200962.5",
    "Shares Held": "28453",
    "Asset Category": "Trading Companies & Distributors"
-  },
-  {
-   "Name": "Adyen NV",
-   "Ticker": "ADYEN.NA",
-   "Identifier": "N3501V104",
-   "Weight": "0.95",
-   "Market Value": "3095942.96",
-   "Shares Held": "3388",
-   "Asset Category": "Financial Services"
   },
   {
    "Name": "Spotify Technology S.A.",
    "Ticker": "SPOT",
    "Identifier": "L8681T102",
-   "Weight": "0.95",
-   "Market Value": "3114138.28",
+   "Weight": "0.99",
+   "Market Value": "3158984.4",
    "Shares Held": "4939",
    "Asset Category": "Entertainment"
   },
   {
-   "Name": "Figure Technology Solutions, Inc. (Class A)",
-   "Ticker": "FIGR",
-   "Identifier": "349381103",
-   "Weight": "0.94",
-   "Market Value": "3088180.62",
-   "Shares Held": "117243",
-   "Asset Category": "Consumer Finance"
+   "Name": "Adyen NV",
+   "Ticker": "ADYEN.NA",
+   "Identifier": "N3501V104",
+   "Weight": "0.98",
+   "Market Value": "3123396.64",
+   "Shares Held": "3388",
+   "Asset Category": "Financial Services"
+  },
+  {
+   "Name": "Dell Technologies Inc. (Class C)",
+   "Ticker": "DELL",
+   "Identifier": "24703L202",
+   "Weight": "0.96",
+   "Market Value": "3075758.7",
+   "Shares Held": "9205",
+   "Asset Category": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+   "Name": "Viridian Therapeutics, Inc.",
+   "Ticker": "VRDN",
+   "Identifier": "92790C104",
+   "Weight": "0.96",
+   "Market Value": "3068162.09",
+   "Shares Held": "78691",
+   "Asset Category": "Biotechnology"
+  },
+  {
+   "Name": "Zscaler, Inc.",
+   "Ticker": "ZS",
+   "Identifier": "98980G102",
+   "Weight": "0.96",
+   "Market Value": "3076157.05",
+   "Shares Held": "11233",
+   "Asset Category": "Software"
   },
   {
    "Name": "Madrigal Pharmaceuticals, Inc.",
    "Ticker": "MDGL",
    "Identifier": "558868105",
    "Weight": "0.94",
-   "Market Value": "3064395.2",
+   "Market Value": "2999846.08",
    "Shares Held": "6752",
-   "Asset Category": "Biotechnology"
-  },
-  {
-   "Name": "Viridian Therapeutics, Inc.",
-   "Ticker": "VRDN",
-   "Identifier": "92790C104",
-   "Weight": "0.93",
-   "Market Value": "3033538.05",
-   "Shares Held": "78691",
    "Asset Category": "Biotechnology"
   },
   {
    "Name": "ServiceNow, Inc.",
    "Ticker": "NOW",
    "Identifier": "81762P102",
-   "Weight": "0.87",
-   "Market Value": "2859055.46",
+   "Weight": "0.88",
+   "Market Value": "2826219.99",
    "Shares Held": "33851",
    "Asset Category": "Software"
-  },
-  {
-   "Name": "Cloudflare, Inc. (Class A)",
-   "Ticker": "NET",
-   "Identifier": "18915M107",
-   "Weight": "0.85",
-   "Market Value": "2777928.34",
-   "Shares Held": "7234",
-   "Asset Category": "IT Services"
   },
   {
    "Name": "ASML Holding N.V.",
    "Ticker": "ASML.NA",
    "Identifier": "N07059202",
-   "Weight": "0.83",
-   "Market Value": "2719032.17",
+   "Weight": "0.84",
+   "Market Value": "2702151.17",
    "Shares Held": "2033",
    "Asset Category": "Semiconductors & Semiconductor Equipment"
+  },
+  {
+   "Name": "Cloudflare, Inc. (Class A)",
+   "Ticker": "NET",
+   "Identifier": "18915M107",
+   "Weight": "0.82",
+   "Market Value": "2620878.2",
+   "Shares Held": "7234",
+   "Asset Category": "IT Services"
+  },
+  {
+   "Name": "Block, Inc. (Class A)",
+   "Ticker": "XYZ",
+   "Identifier": "852234103",
+   "Weight": "0.81",
+   "Market Value": "2603427.71",
+   "Shares Held": "33433",
+   "Asset Category": "Financial Services"
   },
   {
    "Name": "Kymera Therapeutics, Inc.",
    "Ticker": "KYMR",
    "Identifier": "501575104",
-   "Weight": "0.83",
-   "Market Value": "2707978.42",
+   "Weight": "0.81",
+   "Market Value": "2595159.08",
    "Shares Held": "15713",
    "Asset Category": "Biotechnology"
   },
@@ -374,52 +383,43 @@
    "Ticker": "ZBRA",
    "Identifier": "989207105",
    "Weight": "0.8",
-   "Market Value": "2620663.5",
+   "Market Value": "2570798.7",
    "Shares Held": "7890",
    "Asset Category": "Electronic Equipment, Instruments & Components"
-  },
-  {
-   "Name": "Block, Inc. (Class A)",
-   "Ticker": "XYZ",
-   "Identifier": "852234103",
-   "Weight": "0.79",
-   "Market Value": "2572335.02",
-   "Shares Held": "33433",
-   "Asset Category": "Financial Services"
-  },
-  {
-   "Name": "CrowdStrike Holdings, Inc. (Class A)",
-   "Ticker": "CRWD",
-   "Identifier": "22788C105",
-   "Weight": "0.79",
-   "Market Value": "2584353.08",
-   "Shares Held": "9668",
-   "Asset Category": "Software"
-  },
-  {
-   "Name": "Everpure, Inc. (Class A)",
-   "Ticker": "P",
-   "Identifier": "74624M102",
-   "Weight": "0.77",
-   "Market Value": "2527651.26",
-   "Shares Held": "22486",
-   "Asset Category": "Technology Hardware, Storage & Peripherals"
   },
   {
    "Name": "Alkermes Plc",
    "Ticker": "ALKS",
    "Identifier": "G01767105",
-   "Weight": "0.75",
-   "Market Value": "2458187.5",
+   "Weight": "0.76",
+   "Market Value": "2422575",
    "Shares Held": "46250",
    "Asset Category": "Biotechnology"
+  },
+  {
+   "Name": "Everpure, Inc. (Class A)",
+   "Ticker": "P",
+   "Identifier": "74624M102",
+   "Weight": "0.76",
+   "Market Value": "2432985.2",
+   "Shares Held": "22486",
+   "Asset Category": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+   "Name": "CrowdStrike Holdings, Inc. (Class A)",
+   "Ticker": "CRWD",
+   "Identifier": "22788C105",
+   "Weight": "0.74",
+   "Market Value": "2373203.96",
+   "Shares Held": "9668",
+   "Asset Category": "Software"
   },
   {
    "Name": "Halozyme Therapeutics, Inc.",
    "Ticker": "HALO",
    "Identifier": "40637H109",
-   "Weight": "0.71",
-   "Market Value": "2326721.28",
+   "Weight": "0.74",
+   "Market Value": "2375811.2",
    "Shares Held": "23488",
    "Asset Category": "Biotechnology"
   },
@@ -427,35 +427,44 @@
    "Name": "Robinhood Markets, Inc. (Class A)",
    "Ticker": "HOOD",
    "Identifier": "770700102",
-   "Weight": "0.71",
-   "Market Value": "2328634.14",
+   "Weight": "0.73",
+   "Market Value": "2329645.71",
    "Shares Held": "33719",
    "Asset Category": "Capital Markets"
-  },
-  {
-   "Name": "HP Inc.",
-   "Ticker": "HPQ",
-   "Identifier": "40434L105",
-   "Weight": "0.7",
-   "Market Value": "2285451",
-   "Shares Held": "72554",
-   "Asset Category": "Technology Hardware, Storage & Peripherals"
   },
   {
    "Name": "Airbnb, Inc. (Class A)",
    "Ticker": "ABNB",
    "Identifier": "009066101",
-   "Weight": "0.68",
-   "Market Value": "2236801.7",
+   "Weight": "0.71",
+   "Market Value": "2282911.1",
    "Shares Held": "12395",
    "Asset Category": "Hotels, Restaurants & Leisure"
+  },
+  {
+   "Name": "HP Inc.",
+   "Ticker": "HPQ",
+   "Identifier": "40434L105",
+   "Weight": "0.71",
+   "Market Value": "2265861.42",
+   "Shares Held": "72554",
+   "Asset Category": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+   "Name": "Modexus Solutions Inc.",
+   "Ticker": "MOD",
+   "Identifier": "607828100",
+   "Weight": "0.7",
+   "Market Value": "2250570.24",
+   "Shares Held": "11904",
+   "Asset Category": "Building Products"
   },
   {
    "Name": "NextEra Energy, Inc.",
    "Ticker": "NEE",
    "Identifier": "65339F101",
-   "Weight": "0.68",
-   "Market Value": "2221150.88",
+   "Weight": "0.69",
+   "Market Value": "2210736.06",
    "Shares Held": "25402",
    "Asset Category": "Electric Utilities"
   },
@@ -463,8 +472,8 @@
    "Name": "BWX Technologies, Inc.",
    "Ticker": "BWXT",
    "Identifier": "05605H100",
-   "Weight": "0.65",
-   "Market Value": "2130285.74",
+   "Weight": "0.66",
+   "Market Value": "2106874.22",
    "Shares Held": "16258",
    "Asset Category": "Aerospace & Defense"
   },
@@ -472,8 +481,8 @@
    "Name": "Rambus Inc.",
    "Ticker": "RMBS",
    "Identifier": "750917106",
-   "Weight": "0.6",
-   "Market Value": "1971703.24",
+   "Weight": "0.62",
+   "Market Value": "1993294.94",
    "Shares Held": "25402",
    "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
@@ -482,7 +491,7 @@
    "Ticker": "CEG",
    "Identifier": "21037T109",
    "Weight": "0.55",
-   "Market Value": "1796378.1",
+   "Market Value": "1761471.66",
    "Shares Held": "7242",
    "Asset Category": "Electric Utilities"
   },
@@ -491,7 +500,7 @@
    "Ticker": "MDB",
    "Identifier": "60937P106",
    "Weight": "0.53",
-   "Market Value": "1719194.9",
+   "Market Value": "1699629.3",
    "Shares Held": "6610",
    "Asset Category": "IT Services"
   },
@@ -499,80 +508,62 @@
    "Name": "Leonardo DRS, Inc.",
    "Ticker": "DRS",
    "Identifier": "52661A108",
-   "Weight": "0.52",
-   "Market Value": "1688356.98",
+   "Weight": "0.51",
+   "Market Value": "1631697.51",
    "Shares Held": "47613",
    "Asset Category": "Aerospace & Defense"
-  },
-  {
-   "Name": "Modexus Solutions Inc.",
-   "Ticker": "MOD",
-   "Identifier": "607828100",
-   "Weight": "0.52",
-   "Market Value": "1697391.36",
-   "Shares Held": "11904",
-   "Asset Category": "Building Products"
-  },
-  {
-   "Name": "AeroVironment, Inc.",
-   "Ticker": "AVAV",
-   "Identifier": "008073108",
-   "Weight": "0.51",
-   "Market Value": "1666937.14",
-   "Shares Held": "16019",
-   "Asset Category": "Aerospace & Defense"
-  },
-  {
-   "Name": "Ouster, Inc.",
-   "Ticker": "OUST",
-   "Identifier": "68989M202",
-   "Weight": "0.51",
-   "Market Value": "1664403.95",
-   "Shares Held": "52855",
-   "Asset Category": "Electronic Equipment, Instruments & Components"
   },
   {
    "Name": "Quantinuum Inc. (Class A)",
    "Ticker": "QNT",
    "Identifier": "74768A104",
    "Weight": "0.51",
-   "Market Value": "1677439.68",
+   "Market Value": "1643252.73",
    "Shares Held": "32559",
    "Asset Category": "IT Services"
   },
   {
-   "Name": "Semtech Corporation",
-   "Ticker": "SMTC",
-   "Identifier": "816850101",
-   "Weight": "0.51",
-   "Market Value": "1659472.13",
-   "Shares Held": "15749",
-   "Asset Category": "Semiconductors & Semiconductor Equipment"
+   "Name": "AeroVironment, Inc.",
+   "Ticker": "AVAV",
+   "Identifier": "008073108",
+   "Weight": "0.5",
+   "Market Value": "1595332.21",
+   "Shares Held": "16019",
+   "Asset Category": "Aerospace & Defense"
   },
   {
    "Name": "IDEAYA Biosciences, Inc.",
    "Ticker": "IDYA",
    "Identifier": "45166A102",
    "Weight": "0.5",
-   "Market Value": "1650723.75",
+   "Market Value": "1603318.35",
    "Shares Held": "56435",
    "Asset Category": "Biotechnology"
   },
   {
-   "Name": "Forgent Power Solutions, Inc. (Class A)",
-   "Ticker": "FPS",
-   "Identifier": "34631F102",
+   "Name": "Semtech Corporation",
+   "Ticker": "SMTC",
+   "Identifier": "816850101",
+   "Weight": "0.5",
+   "Market Value": "1593168.84",
+   "Shares Held": "15749",
+   "Asset Category": "Semiconductors & Semiconductor Equipment"
+  },
+  {
+   "Name": "Ouster, Inc.",
+   "Ticker": "OUST",
+   "Identifier": "68989M202",
    "Weight": "0.49",
-   "Market Value": "1600539.6",
-   "Shares Held": "73084",
-   "Asset Category": "Electrical Equipment"
+   "Market Value": "1566622.2",
+   "Shares Held": "52855",
+   "Asset Category": "Electronic Equipment, Instruments & Components"
   },
   {
    "Name": "Synopsys, Inc.",
    "Ticker": "SNPS",
    "Identifier": "871607107",
    "Weight": "0.49",
-   "Market Value": "1598567.85",
+   "Market Value": "1572806.7",
    "Shares Held": "3933",
    "Asset Category": "Software"
   },
@@ -581,34 +572,43 @@
    "Ticker": "CLBT",
    "Identifier": "M2197Q107",
    "Weight": "0.48",
-   "Market Value": "1566668.8",
+   "Market Value": "1532265.6",
    "Shares Held": "132320",
    "Asset Category": "Software"
   },
   {
-   "Name": "Vertiv Holdings Co (Class A)",
-   "Ticker": "VRT",
-   "Identifier": "92537N108",
-   "Weight": "0.48",
-   "Market Value": "1570053.38",
-   "Shares Held": "8197",
+   "Name": "Forgent Power Solutions, Inc. (Class A)",
+   "Ticker": "FPS",
+   "Identifier": "34631F102",
+   "Weight": "0.46",
+   "Market Value": "1485797.72",
+   "Shares Held": "73084",
    "Asset Category": "Electrical Equipment"
   },
   {
    "Name": "Reddit, Inc. (Class A)",
    "Ticker": "RDDT",
    "Identifier": "75734B100",
-   "Weight": "0.44",
-   "Market Value": "1436697.28",
+   "Weight": "0.45",
+   "Market Value": "1424600.64",
    "Shares Held": "14752",
    "Asset Category": "Interactive Media & Services"
+  },
+  {
+   "Name": "Vertiv Holdings Co (Class A)",
+   "Ticker": "VRT",
+   "Identifier": "92537N108",
+   "Weight": "0.45",
+   "Market Value": "1432589.69",
+   "Shares Held": "8197",
+   "Asset Category": "Electrical Equipment"
   },
   {
    "Name": "Vistra Corp.",
    "Ticker": "VST",
    "Identifier": "92840M102",
-   "Weight": "0.43",
-   "Market Value": "1406128.8",
+   "Weight": "0.44",
+   "Market Value": "1407872.16",
    "Shares Held": "10896",
    "Asset Category": "Independent Power and Renewable Electricity Producers"
   },
@@ -617,7 +617,7 @@
    "Ticker": "MDA.CT",
    "Identifier": "55293N109",
    "Weight": "0.41",
-   "Market Value": "1342731.18",
+   "Market Value": "1306899.17",
    "Shares Held": "42408",
    "Asset Category": "Aerospace & Defense"
   },
@@ -626,16 +626,25 @@
    "Ticker": "RHM.GY",
    "Identifier": "D65111102",
    "Weight": "0.41",
-   "Market Value": "1352731.09",
+   "Market Value": "1320462.86",
    "Shares Held": "1561",
    "Asset Category": "Aerospace & Defense"
+  },
+  {
+   "Name": "IonQ, Inc.",
+   "Ticker": "IONQ",
+   "Identifier": "46222L108",
+   "Weight": "0.4",
+   "Market Value": "1268530.45",
+   "Shares Held": "40645",
+   "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
   {
    "Name": "Carpenter Technology Corporation",
    "Ticker": "CRS",
    "Identifier": "144285103",
-   "Weight": "0.4",
-   "Market Value": "1317409.32",
+   "Weight": "0.39",
+   "Market Value": "1244890.98",
    "Shares Held": "4314",
    "Asset Category": "Aerospace & Defense"
   },
@@ -643,18 +652,9 @@
    "Name": "Intel Corporation",
    "Ticker": "INTC",
    "Identifier": "458140100",
-   "Weight": "0.4",
-   "Market Value": "1315655.86",
+   "Weight": "0.39",
+   "Market Value": "1251121.04",
    "Shares Held": "22486",
-   "Asset Category": "Semiconductors & Semiconductor Equipment"
-  },
-  {
-   "Name": "IonQ, Inc.",
-   "Ticker": "IONQ",
-   "Identifier": "46222L108",
-   "Weight": "0.38",
-   "Market Value": "1259588.55",
-   "Shares Held": "40645",
    "Asset Category": "Semiconductors & Semiconductor Equipment"
   },
   {
@@ -662,7 +662,7 @@
    "Ticker": "NRIX",
    "Identifier": "67080M103",
    "Weight": "0.33",
-   "Market Value": "1074316.75",
+   "Market Value": "1053182.65",
    "Shares Held": "70447",
    "Asset Category": "Biotechnology"
   },
@@ -670,20 +670,20 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "0.3",
-   "Market Value": "981117.82",
-   "Shares Held": "981118",
+   "Weight": "0.31",
+   "Market Value": "992317.26",
+   "Shares Held": "992317",
    "Asset Category": "Other"
   },
   {
    "Name": "Karman Holdings Inc.",
    "Ticker": "KRMN",
    "Identifier": "485924104",
-   "Weight": "0.28",
-   "Market Value": "899951.3",
+   "Weight": "0.27",
+   "Market Value": "854366",
    "Shares Held": "28670",
    "Asset Category": "Aerospace & Defense"
   }
  ],
- "asOfDate": "2026-12-04"
+ "asOfDate": "2026-12-07"
 }
