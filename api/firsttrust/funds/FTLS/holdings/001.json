@@ -13,16 +13,16 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "39.22",
+   "Weight": "39.13",
    "Market Value": "",
-   "Shares Held": "1014132178",
+   "Shares Held": "1013247803",
    "Asset Category": "Other"
   },
   {
    "Name": "Apple Inc.",
    "Ticker": "AAPL",
    "Identifier": "037833100",
-   "Weight": "6.62",
+   "Weight": "6.7",
    "Market Value": "",
    "Shares Held": "489965",
    "Asset Category": "Information Technology"
@@ -31,7 +31,7 @@
    "Name": "NVIDIA Corporation",
    "Ticker": "NVDA",
    "Identifier": "67066G104",
-   "Weight": "3.28",
+   "Weight": "3.25",
    "Market Value": "",
    "Shares Held": "647595",
    "Asset Category": "Information Technology"
@@ -40,7 +40,7 @@
    "Name": "Broadcom Inc.",
    "Ticker": "AVGO",
    "Identifier": "11135F101",
-   "Weight": "2.74",
+   "Weight": "2.75",
    "Market Value": "",
    "Shares Held": "228070",
    "Asset Category": "Information Technology"
@@ -85,7 +85,7 @@
    "Name": "Mastercard Incorporated",
    "Ticker": "MA",
    "Identifier": "57636Q104",
-   "Weight": "1.75",
+   "Weight": "1.76",
    "Market Value": "",
    "Shares Held": "67268",
    "Asset Category": "Financials"
@@ -94,7 +94,7 @@
    "Name": "Chevron Corporation",
    "Ticker": "CVX",
    "Identifier": "166764100",
-   "Weight": "1.7",
+   "Weight": "1.71",
    "Market Value": "",
    "Shares Held": "207828",
    "Asset Category": "Energy"
@@ -112,7 +112,7 @@
    "Name": "The Home Depot, Inc.",
    "Ticker": "HD",
    "Identifier": "437076102",
-   "Weight": "1.42",
+   "Weight": "1.4",
    "Market Value": "",
    "Shares Held": "104007",
    "Asset Category": "Consumer Discretionary"
@@ -130,7 +130,7 @@
    "Name": "Alphabet Inc. (Class A)",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "1.2",
+   "Weight": "1.19",
    "Market Value": "",
    "Shares Held": "107931",
    "Asset Category": "Communication Services"
@@ -139,25 +139,16 @@
    "Name": "Citigroup Inc.",
    "Ticker": "C",
    "Identifier": "172967424",
-   "Weight": "1.11",
+   "Weight": "1.09",
    "Market Value": "",
    "Shares Held": "248642",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Micron Technology, Inc.",
-   "Ticker": "MU",
-   "Identifier": "595112103",
-   "Weight": "1.07",
-   "Market Value": "",
-   "Shares Held": "40843",
-   "Asset Category": "Information Technology"
-  },
-  {
    "Name": "Palantir Technologies Inc. (Class A)",
    "Ticker": "PLTR",
    "Identifier": "69608A108",
-   "Weight": "1.05",
+   "Weight": "1.09",
    "Market Value": "",
    "Shares Held": "153625",
    "Asset Category": "Information Technology"
@@ -166,16 +157,25 @@
    "Name": "Adobe Incorporated",
    "Ticker": "ADBE",
    "Identifier": "00724F101",
-   "Weight": "1.03",
+   "Weight": "1.06",
    "Market Value": "",
    "Shares Held": "124143",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Micron Technology, Inc.",
+   "Ticker": "MU",
+   "Identifier": "595112103",
+   "Weight": "1.05",
+   "Market Value": "",
+   "Shares Held": "40843",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "PepsiCo, Inc.",
    "Ticker": "PEP",
    "Identifier": "713448108",
-   "Weight": "1",
+   "Weight": "0.99",
    "Market Value": "",
    "Shares Held": "187260",
    "Asset Category": "Consumer Staples"
@@ -199,28 +199,37 @@
    "Asset Category": "Financials"
   },
   {
-   "Name": "Gilead Sciences, Inc.",
-   "Ticker": "GILD",
-   "Identifier": "375558103",
-   "Weight": "0.88",
+   "Name": "Fortinet, Inc.",
+   "Ticker": "FTNT",
+   "Identifier": "34959E109",
+   "Weight": "0.92",
    "Market Value": "",
-   "Shares Held": "131781",
-   "Asset Category": "Health Care"
+   "Shares Held": "129692",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Spotify Technology S.A.",
    "Ticker": "SPOT",
    "Identifier": "L8681T102",
-   "Weight": "0.88",
+   "Weight": "0.89",
    "Market Value": "",
    "Shares Held": "35554",
    "Asset Category": "Communication Services"
   },
   {
+   "Name": "Gilead Sciences, Inc.",
+   "Ticker": "GILD",
+   "Identifier": "375558103",
+   "Weight": "0.87",
+   "Market Value": "",
+   "Shares Held": "131781",
+   "Asset Category": "Health Care"
+  },
+  {
    "Name": "T-Mobile US, Inc.",
    "Ticker": "TMUS",
    "Identifier": "872590104",
-   "Weight": "0.88",
+   "Weight": "0.86",
    "Market Value": "",
    "Shares Held": "134155",
    "Asset Category": "Communication Services"
@@ -229,19 +238,10 @@
    "Name": "Tesla, Inc.",
    "Ticker": "TSLA",
    "Identifier": "88160R101",
-   "Weight": "0.86",
+   "Weight": "0.85",
    "Market Value": "",
    "Shares Held": "60255",
    "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Fortinet, Inc.",
-   "Ticker": "FTNT",
-   "Identifier": "34959E109",
-   "Weight": "0.84",
-   "Market Value": "",
-   "Shares Held": "129692",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "Philip Morris International Inc.",
@@ -253,13 +253,31 @@
    "Asset Category": "Consumer Staples"
   },
   {
+   "Name": "Cisco Systems, Inc.",
+   "Ticker": "CSCO",
+   "Identifier": "17275R102",
+   "Weight": "0.81",
+   "Market Value": "",
+   "Shares Held": "178753",
+   "Asset Category": "Information Technology"
+  },
+  {
    "Name": "DoorDash, Inc. (Class A)",
    "Ticker": "DASH",
    "Identifier": "25809K105",
-   "Weight": "0.83",
+   "Weight": "0.8",
    "Market Value": "",
    "Shares Held": "118728",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "The Charles Schwab Corporation",
+   "Ticker": "SCHW",
+   "Identifier": "808513105",
+   "Weight": "0.78",
+   "Market Value": "",
+   "Shares Held": "214925",
+   "Asset Category": "Financials"
   },
   {
    "Name": "CVS Health Corporation",
@@ -280,15 +298,6 @@
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Cisco Systems, Inc.",
-   "Ticker": "CSCO",
-   "Identifier": "17275R102",
-   "Weight": "0.76",
-   "Market Value": "",
-   "Shares Held": "178753",
-   "Asset Category": "Information Technology"
-  },
-  {
    "Name": "Costco Wholesale Corporation",
    "Ticker": "COST",
    "Identifier": "22160K105",
@@ -296,15 +305,6 @@
    "Market Value": "",
    "Shares Held": "18009",
    "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "The Charles Schwab Corporation",
-   "Ticker": "SCHW",
-   "Identifier": "808513105",
-   "Weight": "0.76",
-   "Market Value": "",
-   "Shares Held": "214925",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Lam Research Corporation",
@@ -316,15 +316,6 @@
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "Phillips 66",
-   "Ticker": "PSX",
-   "Identifier": "718546104",
-   "Weight": "0.73",
-   "Market Value": "",
-   "Shares Held": "75769",
-   "Asset Category": "Energy"
-  },
-  {
    "Name": "Starbucks Corporation",
    "Ticker": "SBUX",
    "Identifier": "855244109",
@@ -334,15 +325,6 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Uber Technologies, Inc.",
-   "Ticker": "UBER",
-   "Identifier": "90353T100",
-   "Weight": "0.73",
-   "Market Value": "",
-   "Shares Held": "296230",
-   "Asset Category": "Industrials"
-  },
-  {
    "Name": "McKesson Corporation",
    "Ticker": "MCK",
    "Identifier": "58155Q103",
@@ -350,6 +332,24 @@
    "Market Value": "",
    "Shares Held": "17274",
    "Asset Category": "Health Care"
+  },
+  {
+   "Name": "Phillips 66",
+   "Ticker": "PSX",
+   "Identifier": "718546104",
+   "Weight": "0.72",
+   "Market Value": "",
+   "Shares Held": "75769",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "Uber Technologies, Inc.",
+   "Ticker": "UBER",
+   "Identifier": "90353T100",
+   "Weight": "0.71",
+   "Market Value": "",
+   "Shares Held": "296230",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Airbnb, Inc. (Class A)",
@@ -364,28 +364,37 @@
    "Name": "Bristol-Myers Squibb Company",
    "Ticker": "BMY",
    "Identifier": "110122108",
-   "Weight": "0.69",
+   "Weight": "0.67",
    "Market Value": "",
    "Shares Held": "277383",
    "Asset Category": "Health Care"
   },
   {
+   "Name": "Comcast Corporation (Class A)",
+   "Ticker": "CMCSA",
+   "Identifier": "20030N101",
+   "Weight": "0.66",
+   "Market Value": "",
+   "Shares Held": "630384",
+   "Asset Category": "Communication Services"
+  },
+  {
+   "Name": "Intuit Inc.",
+   "Ticker": "INTU",
+   "Identifier": "461202103",
+   "Weight": "0.65",
+   "Market Value": "",
+   "Shares Held": "59383",
+   "Asset Category": "Information Technology"
+  },
+  {
    "Name": "Lowe's Companies, Inc.",
    "Ticker": "LOW",
    "Identifier": "548661107",
-   "Weight": "0.66",
+   "Weight": "0.65",
    "Market Value": "",
    "Shares Held": "72586",
    "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Comfort Systems USA, Inc.",
-   "Ticker": "FIX",
-   "Identifier": "199908104",
-   "Weight": "0.64",
-   "Market Value": "",
-   "Shares Held": "14430",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "Boston Scientific Corporation",
@@ -397,13 +406,13 @@
    "Asset Category": "Health Care"
   },
   {
-   "Name": "Intuit Inc.",
-   "Ticker": "INTU",
-   "Identifier": "461202103",
+   "Name": "Comfort Systems USA, Inc.",
+   "Ticker": "FIX",
+   "Identifier": "199908104",
    "Weight": "0.63",
    "Market Value": "",
-   "Shares Held": "59383",
-   "Asset Category": "Information Technology"
+   "Shares Held": "14430",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Pfizer Inc.",
@@ -418,19 +427,10 @@
    "Name": "Valero Energy Corporation",
    "Ticker": "VLO",
    "Identifier": "91913Y100",
-   "Weight": "0.62",
+   "Weight": "0.61",
    "Market Value": "",
    "Shares Held": "45717",
    "Asset Category": "Energy"
-  },
-  {
-   "Name": "Comcast Corporation (Class A)",
-   "Ticker": "CMCSA",
-   "Identifier": "20030N101",
-   "Weight": "0.61",
-   "Market Value": "",
-   "Shares Held": "630384",
-   "Asset Category": "Communication Services"
   },
   {
    "Name": "Altria Group, Inc.",
@@ -445,7 +445,7 @@
    "Name": "Cheniere Energy, Inc.",
    "Ticker": "LNG",
    "Identifier": "16411R208",
-   "Weight": "0.58",
+   "Weight": "0.59",
    "Market Value": "",
    "Shares Held": "46787",
    "Asset Category": "Energy"
@@ -454,19 +454,10 @@
    "Name": "General Motors Company",
    "Ticker": "GM",
    "Identifier": "37045V100",
-   "Weight": "0.58",
+   "Weight": "0.57",
    "Market Value": "",
    "Shares Held": "177203",
    "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Fair Isaac Corporation",
-   "Ticker": "FICO",
-   "Identifier": "303250104",
-   "Weight": "0.54",
-   "Market Value": "",
-   "Shares Held": "21347",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "KLA Corporation",
@@ -475,6 +466,15 @@
    "Weight": "0.54",
    "Market Value": "",
    "Shares Held": "99792",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Fair Isaac Corporation",
+   "Ticker": "FICO",
+   "Identifier": "303250104",
+   "Weight": "0.53",
+   "Market Value": "",
+   "Shares Held": "21347",
    "Asset Category": "Information Technology"
   },
   {
@@ -499,19 +499,10 @@
    "Name": "United Parcel Service, Inc. (Class B)",
    "Ticker": "UPS",
    "Identifier": "911312106",
-   "Weight": "0.48",
+   "Weight": "0.47",
    "Market Value": "",
    "Shares Held": "106044",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "The Sherwin-Williams Company",
-   "Ticker": "SHW",
-   "Identifier": "824348106",
-   "Weight": "0.47",
-   "Market Value": "",
-   "Shares Held": "33665",
-   "Asset Category": "Materials"
   },
   {
    "Name": "Capital One Financial Corporation",
@@ -523,6 +514,24 @@
    "Asset Category": "Financials"
   },
   {
+   "Name": "The Sherwin-Williams Company",
+   "Ticker": "SHW",
+   "Identifier": "824348106",
+   "Weight": "0.46",
+   "Market Value": "",
+   "Shares Held": "33665",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "Atlassian Corporation (Class A)",
+   "Ticker": "TEAM",
+   "Identifier": "049468101",
+   "Weight": "0.45",
+   "Market Value": "",
+   "Shares Held": "82853",
+   "Asset Category": "Information Technology"
+  },
+  {
    "Name": "Diamondback Energy, Inc.",
    "Ticker": "FANG",
    "Identifier": "25278X109",
@@ -532,22 +541,22 @@
    "Asset Category": "Energy"
   },
   {
-   "Name": "Atlassian Corporation (Class A)",
-   "Ticker": "TEAM",
-   "Identifier": "049468101",
-   "Weight": "0.43",
-   "Market Value": "",
-   "Shares Held": "82853",
-   "Asset Category": "Information Technology"
-  },
-  {
    "Name": "NetApp, Inc.",
    "Ticker": "NTAP",
    "Identifier": "64110D104",
-   "Weight": "0.43",
+   "Weight": "0.44",
    "Market Value": "",
    "Shares Held": "64286",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Lockheed Martin Corporation",
+   "Ticker": "LMT",
+   "Identifier": "539830109",
+   "Weight": "0.43",
+   "Market Value": "",
+   "Shares Held": "17712",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Ross Stores, Inc.",
@@ -559,37 +568,10 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Keurig Dr Pepper Inc.",
-   "Ticker": "KDP",
-   "Identifier": "49271V100",
-   "Weight": "0.42",
-   "Market Value": "",
-   "Shares Held": "309360",
-   "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Lockheed Martin Corporation",
-   "Ticker": "LMT",
-   "Identifier": "539830109",
-   "Weight": "0.42",
-   "Market Value": "",
-   "Shares Held": "17712",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Monster Beverage Corporation",
-   "Ticker": "MNST",
-   "Identifier": "61174X109",
-   "Weight": "0.42",
-   "Market Value": "",
-   "Shares Held": "240293",
-   "Asset Category": "Consumer Staples"
-  },
-  {
    "Name": "Cencora, Inc.",
    "Ticker": "COR",
    "Identifier": "03073E105",
-   "Weight": "0.41",
+   "Weight": "0.42",
    "Market Value": "",
    "Shares Held": "29664",
    "Asset Category": "Health Care"
@@ -598,7 +580,7 @@
    "Name": "Colgate-Palmolive Company",
    "Ticker": "CL",
    "Identifier": "194162103",
-   "Weight": "0.41",
+   "Weight": "0.42",
    "Market Value": "",
    "Shares Held": "108703",
    "Asset Category": "Consumer Staples"
@@ -607,28 +589,37 @@
    "Name": "QUALCOMM Incorporated",
    "Ticker": "QCOM",
    "Identifier": "747525103",
-   "Weight": "0.41",
+   "Weight": "0.42",
    "Market Value": "",
    "Shares Held": "68651",
    "Asset Category": "Information Technology"
   },
   {
+   "Name": "Keurig Dr Pepper Inc.",
+   "Ticker": "KDP",
+   "Identifier": "49271V100",
+   "Weight": "0.41",
+   "Market Value": "",
+   "Shares Held": "309360",
+   "Asset Category": "Consumer Staples"
+  },
+  {
    "Name": "Keysight Technologies, Inc.",
    "Ticker": "KEYS",
    "Identifier": "49338L103",
-   "Weight": "0.4",
+   "Weight": "0.41",
    "Market Value": "",
    "Shares Held": "35875",
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "D.R. Horton, Inc.",
-   "Ticker": "DHI",
-   "Identifier": "23331A109",
-   "Weight": "0.39",
+   "Name": "Monster Beverage Corporation",
+   "Ticker": "MNST",
+   "Identifier": "61174X109",
+   "Weight": "0.41",
    "Market Value": "",
-   "Shares Held": "68435",
-   "Asset Category": "Consumer Discretionary"
+   "Shares Held": "240293",
+   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "U.S. Bancorp",
@@ -640,15 +631,6 @@
    "Asset Category": "Financials"
   },
   {
-   "Name": "Advanced Micro Devices, Inc.",
-   "Ticker": "AMD",
-   "Identifier": "007903107",
-   "Weight": "0.38",
-   "Market Value": "",
-   "Shares Held": "22851",
-   "Asset Category": "Information Technology"
-  },
-  {
    "Name": "Cardinal Health, Inc.",
    "Ticker": "CAH",
    "Identifier": "14149Y108",
@@ -656,6 +638,15 @@
    "Market Value": "",
    "Shares Held": "36574",
    "Asset Category": "Health Care"
+  },
+  {
+   "Name": "D.R. Horton, Inc.",
+   "Ticker": "DHI",
+   "Identifier": "23331A109",
+   "Weight": "0.38",
+   "Market Value": "",
+   "Shares Held": "68435",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Emerson Electric Co.",
@@ -674,6 +665,15 @@
    "Market Value": "",
    "Shares Held": "196530",
    "Asset Category": "Energy"
+  },
+  {
+   "Name": "Advanced Micro Devices, Inc.",
+   "Ticker": "AMD",
+   "Identifier": "007903107",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "22851",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Cintas Corporation",
@@ -748,15 +748,6 @@
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Crown Castle Inc.",
-   "Ticker": "CCI",
-   "Identifier": "22822V101",
-   "Weight": "0.32",
-   "Market Value": "",
-   "Shares Held": "95562",
-   "Asset Category": "Real Estate"
-  },
-  {
    "Name": "Ferguson Enterprises Inc.",
    "Ticker": "FERG",
    "Identifier": "31488V107",
@@ -782,6 +773,15 @@
    "Market Value": "",
    "Shares Held": "169374",
    "Asset Category": "Energy"
+  },
+  {
+   "Name": "Crown Castle Inc.",
+   "Ticker": "CCI",
+   "Identifier": "22822V101",
+   "Weight": "0.31",
+   "Market Value": "",
+   "Shares Held": "95562",
+   "Asset Category": "Real Estate"
   },
   {
    "Name": "IDEXX Laboratories, Inc.",
@@ -820,13 +820,13 @@
    "Asset Category": "Health Care"
   },
   {
-   "Name": "Tyler Technologies, Inc.",
-   "Ticker": "TYL",
-   "Identifier": "902252105",
-   "Weight": "0.3",
+   "Name": "Applovin Corp. (Class A)",
+   "Ticker": "APP",
+   "Identifier": "03831W108",
+   "Weight": "0.29",
    "Market Value": "",
-   "Shares Held": "17950",
-   "Asset Category": "Information Technology"
+   "Shares Held": "17102",
+   "Asset Category": "Communication Services"
   },
   {
    "Name": "Best Buy Co., Inc.",
@@ -847,13 +847,13 @@
    "Asset Category": "Materials"
   },
   {
-   "Name": "Old Dominion Freight Line, Inc.",
-   "Ticker": "ODFL",
-   "Identifier": "679580100",
+   "Name": "Tyler Technologies, Inc.",
+   "Ticker": "TYL",
+   "Identifier": "902252105",
    "Weight": "0.29",
    "Market Value": "",
-   "Shares Held": "41816",
-   "Asset Category": "Industrials"
+   "Shares Held": "17950",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "EMCOR Group, Inc.",
@@ -862,6 +862,24 @@
    "Weight": "0.28",
    "Market Value": "",
    "Shares Held": "11061",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Mettler-Toledo International Inc.",
+   "Ticker": "MTD",
+   "Identifier": "592688105",
+   "Weight": "0.28",
+   "Market Value": "",
+   "Shares Held": "4168",
+   "Asset Category": "Health Care"
+  },
+  {
+   "Name": "Old Dominion Freight Line, Inc.",
+   "Ticker": "ODFL",
+   "Identifier": "679580100",
+   "Weight": "0.28",
+   "Market Value": "",
+   "Shares Held": "41816",
    "Asset Category": "Industrials"
   },
   {
@@ -883,13 +901,13 @@
    "Asset Category": "Health Care"
   },
   {
-   "Name": "Mettler-Toledo International Inc.",
-   "Ticker": "MTD",
-   "Identifier": "592688105",
+   "Name": "ServiceNow, Inc.",
+   "Ticker": "NOW",
+   "Identifier": "81762P102",
    "Weight": "0.27",
    "Market Value": "",
-   "Shares Held": "4168",
-   "Asset Category": "Health Care"
+   "Shares Held": "79807",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "The Coca-Cola Company",
@@ -910,24 +928,6 @@
    "Asset Category": "Financials"
   },
   {
-   "Name": "Applovin Corp. (Class A)",
-   "Ticker": "APP",
-   "Identifier": "03831W108",
-   "Weight": "0.26",
-   "Market Value": "",
-   "Shares Held": "17102",
-   "Asset Category": "Communication Services"
-  },
-  {
-   "Name": "ServiceNow, Inc.",
-   "Ticker": "NOW",
-   "Identifier": "81762P102",
-   "Weight": "0.26",
-   "Market Value": "",
-   "Shares Held": "79807",
-   "Asset Category": "Information Technology"
-  },
-  {
    "Name": "The Hershey Company",
    "Ticker": "HSY",
    "Identifier": "427866108",
@@ -935,6 +935,15 @@
    "Market Value": "",
    "Shares Held": "36296",
    "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "VeriSign, Inc.",
+   "Ticker": "VRSN",
+   "Identifier": "92343E102",
+   "Weight": "0.26",
+   "Market Value": "",
+   "Shares Held": "20056",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Abercrombie & Fitch Co. (Class A)",
@@ -949,28 +958,10 @@
    "Name": "AngloGold Ashanti plc",
    "Ticker": "AU",
    "Identifier": "G0378L100",
-   "Weight": "0.25",
+   "Weight": "0.24",
    "Market Value": "",
    "Shares Held": "77552",
    "Asset Category": "Materials"
-  },
-  {
-   "Name": "VeriSign, Inc.",
-   "Ticker": "VRSN",
-   "Identifier": "92343E102",
-   "Weight": "0.25",
-   "Market Value": "",
-   "Shares Held": "20056",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Etsy, Inc.",
-   "Ticker": "ETSY",
-   "Identifier": "29786A106",
-   "Weight": "0.24",
-   "Market Value": "",
-   "Shares Held": "75478",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "HP Inc.",
@@ -982,13 +973,13 @@
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "NVR, Inc.",
-   "Ticker": "NVR",
-   "Identifier": "62944T105",
+   "Name": "MongoDB, Inc.",
+   "Ticker": "MDB",
+   "Identifier": "60937P106",
    "Weight": "0.24",
    "Market Value": "",
-   "Shares Held": "1094",
-   "Asset Category": "Consumer Discretionary"
+   "Shares Held": "23560",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "AT&T Inc.",
@@ -1000,6 +991,15 @@
    "Asset Category": "Communication Services"
   },
   {
+   "Name": "Etsy, Inc.",
+   "Ticker": "ETSY",
+   "Identifier": "29786A106",
+   "Weight": "0.23",
+   "Market Value": "",
+   "Shares Held": "75478",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
    "Name": "Illumina, Inc.",
    "Ticker": "ILMN",
    "Identifier": "452327109",
@@ -1009,13 +1009,13 @@
    "Asset Category": "Health Care"
   },
   {
-   "Name": "MongoDB, Inc.",
-   "Ticker": "MDB",
-   "Identifier": "60937P106",
+   "Name": "NVR, Inc.",
+   "Ticker": "NVR",
+   "Identifier": "62944T105",
    "Weight": "0.23",
    "Market Value": "",
-   "Shares Held": "23560",
-   "Asset Category": "Information Technology"
+   "Shares Held": "1094",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "US Foods Holding Corp.",
@@ -1108,21 +1108,21 @@
    "Asset Category": "Materials"
   },
   {
-   "Name": "Wayfair Inc. (Class A)",
-   "Ticker": "W",
-   "Identifier": "94419L101",
-   "Weight": "0.21",
-   "Market Value": "",
-   "Shares Held": "54186",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
    "Name": "Zebra Technologies Corporation",
    "Ticker": "ZBRA",
    "Identifier": "989207105",
    "Weight": "0.21",
    "Market Value": "",
    "Shares Held": "16290",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Elastic N.V.",
+   "Ticker": "ESTC",
+   "Identifier": "N14506104",
+   "Weight": "0.2",
+   "Market Value": "",
+   "Shares Held": "60923",
    "Asset Category": "Information Technology"
   },
   {
@@ -1153,6 +1153,15 @@
    "Asset Category": "Industrials"
   },
   {
+   "Name": "Wayfair Inc. (Class A)",
+   "Ticker": "W",
+   "Identifier": "94419L101",
+   "Weight": "0.2",
+   "Market Value": "",
+   "Shares Held": "54186",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
    "Name": "Western Digital Corporation",
    "Ticker": "WDC",
    "Identifier": "958102105",
@@ -1177,15 +1186,6 @@
    "Weight": "0.19",
    "Market Value": "",
    "Shares Held": "3678",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Elastic N.V.",
-   "Ticker": "ESTC",
-   "Identifier": "N14506104",
-   "Weight": "0.19",
-   "Market Value": "",
-   "Shares Held": "60923",
    "Asset Category": "Information Technology"
   },
   {
@@ -1214,15 +1214,6 @@
    "Market Value": "",
    "Shares Held": "6309",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Glaukos Corporation",
-   "Ticker": "GKOS",
-   "Identifier": "377322102",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "17005",
-   "Asset Category": "Health Care"
   },
   {
    "Name": "GoDaddy Inc. (Class A)",
@@ -1270,21 +1261,21 @@
    "Asset Category": "Health Care"
   },
   {
+   "Name": "Glaukos Corporation",
+   "Ticker": "GKOS",
+   "Identifier": "377322102",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "17005",
+   "Asset Category": "Health Care"
+  },
+  {
    "Name": "Humana Inc.",
    "Ticker": "HUM",
    "Identifier": "444859102",
    "Weight": "0.17",
    "Market Value": "",
    "Shares Held": "10179",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Madrigal Pharmaceuticals, Inc.",
-   "Ticker": "MDGL",
-   "Identifier": "558868105",
-   "Weight": "0.17",
-   "Market Value": "",
-   "Shares Held": "9769",
    "Asset Category": "Health Care"
   },
   {
@@ -1297,6 +1288,15 @@
    "Asset Category": "Industrials"
   },
   {
+   "Name": "The New York Times Company (Class A)",
+   "Ticker": "NYT",
+   "Identifier": "650111107",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "58637",
+   "Asset Category": "Communication Services"
+  },
+  {
    "Name": "Watsco, Inc.",
    "Ticker": "WSO",
    "Identifier": "942622200",
@@ -1304,15 +1304,6 @@
    "Market Value": "",
    "Shares Held": "14125",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "BeOne Medicines Ltd. (ADR)",
-   "Ticker": "ONC",
-   "Identifier": "07725L102",
-   "Weight": "0.16",
-   "Market Value": "",
-   "Shares Held": "8863",
-   "Asset Category": "Health Care"
   },
   {
    "Name": "BJ's Wholesale Club Holdings, Inc.",
@@ -1324,6 +1315,24 @@
    "Asset Category": "Consumer Staples"
   },
   {
+   "Name": "Dropbox, Inc. (Class A)",
+   "Ticker": "DBX",
+   "Identifier": "26210C104",
+   "Weight": "0.16",
+   "Market Value": "",
+   "Shares Held": "103653",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Madrigal Pharmaceuticals, Inc.",
+   "Ticker": "MDGL",
+   "Identifier": "558868105",
+   "Weight": "0.16",
+   "Market Value": "",
+   "Shares Held": "9769",
+   "Asset Category": "Health Care"
+  },
+  {
    "Name": "Manhattan Associates, Inc.",
    "Ticker": "MANH",
    "Identifier": "562750109",
@@ -1333,22 +1342,22 @@
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "The New York Times Company (Class A)",
-   "Ticker": "NYT",
-   "Identifier": "650111107",
+   "Name": "Qualys, Inc.",
+   "Ticker": "QLYS",
+   "Identifier": "74758T303",
    "Weight": "0.16",
    "Market Value": "",
-   "Shares Held": "58637",
-   "Asset Category": "Communication Services"
+   "Shares Held": "16598",
+   "Asset Category": "Information Technology"
   },
   {
-   "Name": "Dropbox, Inc. (Class A)",
-   "Ticker": "DBX",
-   "Identifier": "26210C104",
+   "Name": "BeOne Medicines Ltd. (ADR)",
+   "Ticker": "ONC",
+   "Identifier": "07725L102",
    "Weight": "0.15",
    "Market Value": "",
-   "Shares Held": "103653",
-   "Asset Category": "Information Technology"
+   "Shares Held": "8863",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "EPAM Systems, Inc.",
@@ -1405,13 +1414,13 @@
    "Asset Category": "Health Care"
   },
   {
-   "Name": "Qualys, Inc.",
-   "Ticker": "QLYS",
-   "Identifier": "74758T303",
+   "Name": "Owens Corning",
+   "Ticker": "OC",
+   "Identifier": "690742101",
    "Weight": "0.15",
    "Market Value": "",
-   "Shares Held": "16598",
-   "Asset Category": "Information Technology"
+   "Shares Held": "29207",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Sandisk Corporation",
@@ -1486,13 +1495,13 @@
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Owens Corning",
-   "Ticker": "OC",
-   "Identifier": "690742101",
+   "Name": "Zeta Global Holdings Corp. (Class A)",
+   "Ticker": "ZETA",
+   "Identifier": "98956A105",
    "Weight": "0.14",
    "Market Value": "",
-   "Shares Held": "29207",
-   "Asset Category": "Industrials"
+   "Shares Held": "99529",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "APi Group Corporation",
@@ -1531,15 +1540,6 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Delek US Holdings, Inc.",
-   "Ticker": "DK",
-   "Identifier": "24665A103",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "57719",
-   "Asset Category": "Energy"
-  },
-  {
    "Name": "Dycom Industries, Inc.",
    "Ticker": "DY",
    "Identifier": "267475101",
@@ -1547,15 +1547,6 @@
    "Market Value": "",
    "Shares Held": "19575",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Murphy USA Inc.",
-   "Ticker": "MUSA",
-   "Identifier": "626755102",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "6484",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Pool Corporation",
@@ -1576,15 +1567,6 @@
    "Asset Category": "Financials"
   },
   {
-   "Name": "Zeta Global Holdings Corp. (Class A)",
-   "Ticker": "ZETA",
-   "Identifier": "98956A105",
-   "Weight": "0.13",
-   "Market Value": "",
-   "Shares Held": "99529",
-   "Asset Category": "Information Technology"
-  },
-  {
    "Name": "ConocoPhillips",
    "Ticker": "COP",
    "Identifier": "20825C104",
@@ -1592,6 +1574,24 @@
    "Market Value": "",
    "Shares Held": "23336",
    "Asset Category": "Energy"
+  },
+  {
+   "Name": "Delek US Holdings, Inc.",
+   "Ticker": "DK",
+   "Identifier": "24665A103",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "57719",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "Murphy USA Inc.",
+   "Ticker": "MUSA",
+   "Identifier": "626755102",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "6484",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Nordson Corporation",
@@ -1610,15 +1610,6 @@
    "Market Value": "",
    "Shares Held": "7063",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Centene Corporation",
-   "Ticker": "CNC",
-   "Identifier": "15135B101",
-   "Weight": "0.11",
-   "Market Value": "",
-   "Shares Held": "43808",
-   "Asset Category": "Health Care"
   },
   {
    "Name": "DexCom, Inc.",
@@ -1666,6 +1657,15 @@
    "Asset Category": "Financials"
   },
   {
+   "Name": "Centene Corporation",
+   "Ticker": "CNC",
+   "Identifier": "15135B101",
+   "Weight": "0.1",
+   "Market Value": "",
+   "Shares Held": "43808",
+   "Asset Category": "Health Care"
+  },
+  {
    "Name": "Cognex Corporation",
    "Ticker": "CGNX",
    "Identifier": "192422103",
@@ -1673,6 +1673,24 @@
    "Market Value": "",
    "Shares Held": "54767",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Commvault Systems, Inc.",
+   "Ticker": "CVLT",
+   "Identifier": "204166102",
+   "Weight": "0.1",
+   "Market Value": "",
+   "Shares Held": "13966",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Crescent Energy Company",
+   "Ticker": "CRGY",
+   "Identifier": "44952J104",
+   "Weight": "0.1",
+   "Market Value": "",
+   "Shares Held": "230674",
+   "Asset Category": "Energy"
   },
   {
    "Name": "Crown Holdings, Inc.",
@@ -1783,24 +1801,6 @@
    "Asset Category": "Energy"
   },
   {
-   "Name": "Commvault Systems, Inc.",
-   "Ticker": "CVLT",
-   "Identifier": "204166102",
-   "Weight": "0.09",
-   "Market Value": "",
-   "Shares Held": "13966",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Crescent Energy Company",
-   "Ticker": "CRGY",
-   "Identifier": "44952J104",
-   "Weight": "0.09",
-   "Market Value": "",
-   "Shares Held": "230674",
-   "Asset Category": "Energy"
-  },
-  {
    "Name": "East West Bancorp, Inc.",
    "Ticker": "EWBC",
    "Identifier": "27579R104",
@@ -1817,24 +1817,6 @@
    "Market Value": "",
    "Shares Held": "18273",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Jackson Financial Inc. (Class A)",
-   "Ticker": "JXN",
-   "Identifier": "46817M107",
-   "Weight": "0.09",
-   "Market Value": "",
-   "Shares Held": "18175",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Littelfuse, Inc.",
-   "Ticker": "LFUS",
-   "Identifier": "537008104",
-   "Weight": "0.09",
-   "Market Value": "",
-   "Shares Held": "5800",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "Magnolia Oil & Gas Corporation (Class A)",
@@ -1954,6 +1936,15 @@
    "Asset Category": "Health Care"
   },
   {
+   "Name": "Jackson Financial Inc. (Class A)",
+   "Ticker": "JXN",
+   "Identifier": "46817M107",
+   "Weight": "0.08",
+   "Market Value": "",
+   "Shares Held": "18175",
+   "Asset Category": "Financials"
+  },
+  {
    "Name": "Kinsale Capital Group, Inc.",
    "Ticker": "KNSL",
    "Identifier": "49714P108",
@@ -1970,6 +1961,15 @@
    "Market Value": "",
    "Shares Held": "13676",
    "Asset Category": "Real Estate"
+  },
+  {
+   "Name": "Littelfuse, Inc.",
+   "Ticker": "LFUS",
+   "Identifier": "537008104",
+   "Weight": "0.08",
+   "Market Value": "",
+   "Shares Held": "5800",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Scorpio Tankers Inc.",
@@ -2014,15 +2014,6 @@
    "Weight": "0.08",
    "Market Value": "",
    "Shares Held": "4968",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Watts Water Technologies, Inc.",
-   "Ticker": "WTS",
-   "Identifier": "942749102",
-   "Weight": "0.08",
-   "Market Value": "",
-   "Shares Held": "5335",
    "Asset Category": "Industrials"
   },
   {
@@ -2113,6 +2104,15 @@
    "Weight": "0.07",
    "Market Value": "",
    "Shares Held": "17291",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Watts Water Technologies, Inc.",
+   "Ticker": "WTS",
+   "Identifier": "942749102",
+   "Weight": "0.07",
+   "Market Value": "",
+   "Shares Held": "5335",
    "Asset Category": "Industrials"
   },
   {
@@ -2247,7 +2247,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "-293",
+   "Shares Held": "-289",
    "Asset Category": "Financial - Equity Index"
   },
   {
@@ -2260,5 +2260,5 @@
    "Asset Category": "Information Technology"
   }
  ],
- "asOfDate": "2026-12-07"
+ "asOfDate": "2026-12-08"
 }
