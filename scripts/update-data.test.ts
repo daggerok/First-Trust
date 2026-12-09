@@ -128,7 +128,7 @@ const priceXlsx = zip({
 
 const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 const file = JSON.parse(read('scripts/update-data.config.json'));
-const SEC_UA = 'daggerok ETF feed daggerok@gmail.com';
+const SEC_UA = '';
 
 // Clean, portable environment for every test: no control variables from the shell or the workflow, fixed time zone,
 // and everything a test may replace is restored afterwards.
@@ -190,7 +190,7 @@ describe('controls', () => {
 
   test('scheduled path equals the config defaults; SEC contact default and protected override', () => {
     expect(file.SEC_UA).toBe(SEC_UA);
-    expect(resolveControls(file, {}, {}, { SEC_UA: 'Org Contact (ops@example.org)' }).SEC_UA).toBe('Org Contact (ops@example.org)');
+    expect(resolveControls(file, {}, {}, { SEC_UA: 'Org Contact (test@invalid.test)' }).SEC_UA).toBe('Org Contact (test@invalid.test)');
     expect(readConfig({}).secUa).toBe(SEC_UA);
   });
 
@@ -214,7 +214,7 @@ describe('controls', () => {
 describe('controls 2', () => {
   test('conservative defaults and data filters on published values', () => {
     const config = readConfig({ TICKERS: 'fdn, ftsm;fjan', TER: ':0.6', FIRSTTRUST_PERFORMANCE_1Y: '10:', TOTAL_RETURN_3Y: '30:' });
-    expect(config).toMatchObject({ requestSleep: 1, concurrency: 2, maxRetries: 2, maxFetches: 0, holdingsPageSize: 250, historyPageSize: 1000, historyRange: 'max', edgarFallback: true, skipYahoo: false, secUa: 'daggerok ETF feed daggerok@gmail.com' });
+    expect(config).toMatchObject({ requestSleep: 1, concurrency: 2, maxRetries: 2, maxFetches: 0, holdingsPageSize: 250, historyPageSize: 1000, historyRange: 'max', edgarFallback: true, skipYahoo: false, secUa: '' });
     expect(config.tickers).toEqual(['FDN', 'FTSM', 'FJAN']);
     expect(readConfig({ REQUEST_SLEEP: '', CONCURRENCY: '0', MAX_FETCHES: '0' })).toMatchObject({ requestSleep: 1, concurrency: 2, maxFetches: 0 });
     expect(readConfig({ REQUEST_SLEEP: '0' }).requestSleep).toBe(0);
