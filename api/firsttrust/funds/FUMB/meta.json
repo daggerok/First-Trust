@@ -37,22 +37,22 @@
  "nav": {
   "display": "$20.01",
   "value": 20.01,
-  "asOfDate": "Dec 08 2026"
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$20.00",
-  "value": 20,
-  "asOfDate": "Dec 08 2026"
+  "display": "$20.02",
+  "value": 20.02,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.00%",
+  "value": 0,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$324.16M",
-  "value": 324156001,
-  "asOfDate": "Dec 08 2026",
+  "display": "$324.12M",
+  "value": 324123578,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": 0.61,
-   "ytd": 2.01,
-   "yr1": 2.53,
-   "yr3": 2.99,
-   "yr5": 2.16,
+   "asOfDate": "2026-11-30",
+   "mo3": 0.46,
+   "ytd": 2.08,
+   "yr1": 2.32,
+   "yr3": 2.76,
+   "yr5": 2.17,
    "yr10": null,
-   "sinceInception": 1.85
+   "sinceInception": 1.84
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -786,8 +786,8 @@
    "holdings/002.json"
   ],
   "pageSize": 250,
-  "totalRows": 308,
-  "asOfDate": "2026-12-08",
+  "totalRows": 307,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -797,14 +797,14 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2034,
-  "asOfDate": "2026-12-08",
+  "totalRows": 2035,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
- "holdingsCount": 308,
- "historyCount": 2034,
+ "holdingsCount": 307,
+ "historyCount": 2035,
  "distributionCount": 96,
- "netAssets": 324156001,
+ "netAssets": 324123578,
  "dividendYield": 2.7,
  "secYield": 2.86
 }

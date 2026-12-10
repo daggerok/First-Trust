@@ -35,24 +35,24 @@
   "asOfDate": "2026-12-01"
  },
  "nav": {
-  "display": "$62.64",
-  "value": 62.64,
-  "asOfDate": "Dec 08 2026"
+  "display": "$62.00",
+  "value": 62,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$62.65",
-  "value": 62.65,
-  "asOfDate": "Dec 08 2026"
+  "display": "$62.01",
+  "value": 62.01,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.00%",
+  "value": 0,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$228.65M",
-  "value": 228645990,
-  "asOfDate": "Dec 08 2026",
+  "display": "$226.29M",
+  "value": 226290788,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": -3.73,
-   "ytd": 3.47,
-   "yr1": 2.83,
-   "yr3": 4.24,
-   "yr5": 3.39,
-   "yr10": 4.83,
-   "sinceInception": 7.62
+   "asOfDate": "2026-11-30",
+   "mo3": -3.43,
+   "ytd": 4.47,
+   "yr1": 1.28,
+   "yr3": 3.07,
+   "yr5": 3.66,
+   "yr10": 5.37,
+   "sinceInception": 7.64
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -576,7 +576,7 @@
   ],
   "pageSize": 250,
   "totalRows": 41,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -588,14 +588,14 @@
    "history/005.json"
   ],
   "pageSize": 1000,
-  "totalRows": 4928,
-  "asOfDate": "2026-12-08",
+  "totalRows": 4929,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 41,
- "historyCount": 4928,
+ "historyCount": 4929,
  "distributionCount": 66,
- "netAssets": 228645990,
+ "netAssets": 226290788,
  "dividendYield": 2.02,
  "secYield": 1.89
 }

@@ -35,24 +35,24 @@
   "asOfDate": "2026-02-02"
  },
  "nav": {
-  "display": "$58.26",
-  "value": 58.26,
-  "asOfDate": "Dec 08 2026"
+  "display": "$57.83",
+  "value": 57.83,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$58.13",
-  "value": 58.13,
-  "asOfDate": "Dec 08 2026"
+  "display": "$58.18",
+  "value": 58.18,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.57%",
+  "value": 0.57,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$180.59M",
-  "value": 180591391,
-  "asOfDate": "Dec 08 2026",
+  "display": "$179.28M",
+  "value": 179279974,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": -9.52,
-   "ytd": 5.66,
-   "yr1": 1.91,
-   "yr3": 19.97,
-   "yr5": -0.19,
-   "yr10": 9.62,
-   "sinceInception": 7.28
+   "asOfDate": "2026-11-30",
+   "mo3": -17.01,
+   "ytd": -0.71,
+   "yr1": -1.51,
+   "yr3": 12.84,
+   "yr5": -0.04,
+   "yr10": 9.35,
+   "sinceInception": 6.68
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -386,8 +386,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 59,
-  "asOfDate": "2026-12-08",
+  "totalRows": 57,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -398,14 +398,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3040,
-  "asOfDate": "2026-12-08",
+  "totalRows": 3041,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
- "holdingsCount": 59,
- "historyCount": 3040,
+ "holdingsCount": 57,
+ "historyCount": 3041,
  "distributionCount": 39,
- "netAssets": 180591391,
+ "netAssets": 179279974,
  "dividendYield": 1.19,
  "secYield": 1.65
 }

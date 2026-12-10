@@ -35,24 +35,24 @@
   "asOfDate": "2026-01-02"
  },
  "nav": {
-  "display": "$35.79",
-  "value": 35.79,
-  "asOfDate": "Dec 08 2026"
+  "display": "$36.01",
+  "value": 36.01,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$35.76",
-  "value": 35.76,
-  "asOfDate": "Dec 08 2026"
+  "display": "$35.93",
+  "value": 35.93,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.03%",
+  "value": 0.03,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$35.79M",
-  "value": 35792634,
-  "asOfDate": "Dec 08 2026",
+  "display": "$36.01M",
+  "value": 36014038,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": -2.64,
-   "ytd": 1.86,
-   "yr1": -2.74,
-   "yr3": 22.38,
-   "yr5": 11,
+   "asOfDate": "2026-11-30",
+   "mo3": -10.21,
+   "ytd": -2.02,
+   "yr1": -2.47,
+   "yr3": 16.37,
+   "yr5": 9.62,
    "yr10": null,
-   "sinceInception": 11.95
+   "sinceInception": 10.96
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -226,7 +226,7 @@
   ],
   "pageSize": 250,
   "totalRows": 51,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -235,14 +235,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1378,
-  "asOfDate": "2026-12-08",
+  "totalRows": 1379,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 51,
- "historyCount": 1378,
+ "historyCount": 1379,
  "distributionCount": 16,
- "netAssets": 35792634,
+ "netAssets": 36014038,
  "dividendYield": 0.04,
  "secYield": null
 }

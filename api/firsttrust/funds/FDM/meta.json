@@ -35,24 +35,24 @@
   "asOfDate": "2026-05-01"
  },
  "nav": {
-  "display": "$86.45",
-  "value": 86.45,
-  "asOfDate": "Dec 08 2026"
+  "display": "$86.77",
+  "value": 86.77,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$86.53",
-  "value": 86.53,
-  "asOfDate": "Dec 08 2026"
+  "display": "$86.78",
+  "value": 86.78,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "0.12%",
-  "value": 0.12,
+  "display": "0.15%",
+  "value": 0.15,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$255.46M",
-  "value": 255459401,
-  "asOfDate": "Dec 08 2026",
+  "display": "$256.41M",
+  "value": 256409225,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": -0.61,
-   "ytd": 15.23,
-   "yr1": 24.74,
-   "yr3": 22.02,
-   "yr5": 9.68,
-   "yr10": 11.54,
-   "sinceInception": 8.71
+   "asOfDate": "2026-11-30",
+   "mo3": -3.74,
+   "ytd": 11.98,
+   "yr1": 14.74,
+   "yr3": 18.49,
+   "yr5": 9.5,
+   "yr10": 9.59,
+   "sinceInception": 8.53
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -611,7 +611,7 @@
   ],
   "pageSize": 250,
   "totalRows": 136,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -624,14 +624,14 @@
    "history/006.json"
   ],
   "pageSize": 1000,
-  "totalRows": 5332,
-  "asOfDate": "2026-12-08",
+  "totalRows": 5333,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 136,
- "historyCount": 5332,
+ "historyCount": 5333,
  "distributionCount": 71,
- "netAssets": 255459401,
+ "netAssets": 256409225,
  "dividendYield": 1.55,
  "secYield": 2.12
 }

@@ -35,24 +35,24 @@
   "asOfDate": "2026-02-02"
  },
  "nav": {
-  "display": "$156.80",
-  "value": 156.8,
-  "asOfDate": "Dec 08 2026"
+  "display": "$154.18",
+  "value": 154.18,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$156.76",
-  "value": 156.76,
-  "asOfDate": "Dec 08 2026"
+  "display": "$154.16",
+  "value": 154.16,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.02%",
+  "value": 0.02,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$3.39B",
-  "value": 3386798272,
-  "asOfDate": "Dec 08 2026",
+  "display": "$3.33B",
+  "value": 3330347964,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": 11.85,
-   "ytd": 22.92,
-   "yr1": 12.23,
-   "yr3": 29.8,
-   "yr5": 7.22,
-   "yr10": 16.94,
-   "sinceInception": 14.77
+   "asOfDate": "2026-11-30",
+   "mo3": -10.39,
+   "ytd": 13.87,
+   "yr1": 14.9,
+   "yr3": 21.84,
+   "yr5": 6.63,
+   "yr10": 15.99,
+   "sinceInception": 14.12
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -366,7 +366,7 @@
   ],
   "pageSize": 250,
   "totalRows": 66,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -377,14 +377,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3880,
-  "asOfDate": "2026-12-08",
+  "totalRows": 3881,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 66,
- "historyCount": 3880,
+ "historyCount": 3881,
  "distributionCount": 36,
- "netAssets": 3386798272,
+ "netAssets": 3330347964,
  "dividendYield": null,
  "secYield": null
 }

@@ -35,24 +35,24 @@
   "asOfDate": "2026-01-02"
  },
  "nav": {
-  "display": "$7.59",
-  "value": 7.59,
-  "asOfDate": "Dec 08 2026"
+  "display": "$8.14",
+  "value": 8.14,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$7.55",
-  "value": 7.55,
-  "asOfDate": "Dec 08 2026"
+  "display": "$8.14",
+  "value": 8.14,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.12%",
+  "value": 0.12,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$55.40M",
-  "value": 55397315,
-  "asOfDate": "Dec 08 2026",
+  "display": "$59.44M",
+  "value": 59437416,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": 12.8,
-   "ytd": -16.18,
-   "yr1": -40.37,
-   "yr3": 33.93,
-   "yr5": -9.92,
+   "asOfDate": "2026-11-30",
+   "mo3": -38.53,
+   "ytd": -40.16,
+   "yr1": -46.34,
+   "yr3": 10.03,
+   "yr5": -16.03,
    "yr10": null,
-   "sinceInception": -6.82
+   "sinceInception": -12.58
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -142,7 +142,7 @@
   ],
   "pageSize": 250,
   "totalRows": 23,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -151,14 +151,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1310,
-  "asOfDate": "2026-12-08",
+  "totalRows": 1311,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 23,
- "historyCount": 1310,
+ "historyCount": 1311,
  "distributionCount": 4,
- "netAssets": 55397315,
+ "netAssets": 59437416,
  "dividendYield": 0.69,
  "secYield": null
 }

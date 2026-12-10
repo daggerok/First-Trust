@@ -35,24 +35,24 @@
   "asOfDate": "2026-08-03"
  },
  "nav": {
-  "display": "$36.74",
-  "value": 36.74,
-  "asOfDate": "Dec 08 2026"
+  "display": "$36.77",
+  "value": 36.77,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$36.79",
-  "value": 36.79,
-  "asOfDate": "Dec 08 2026"
+  "display": "$36.82",
+  "value": 36.82,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "0.20%",
-  "value": 0.2,
+  "display": "0.22%",
+  "value": 0.22,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$58.78M",
-  "value": 58779350,
-  "asOfDate": "Dec 08 2026",
+  "display": "$58.84M",
+  "value": 58835146,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": -0.41,
-   "ytd": 4.89,
-   "yr1": 7.79,
-   "yr3": 13.5,
-   "yr5": 6.03,
+   "asOfDate": "2026-11-30",
+   "mo3": -0.84,
+   "ytd": 4.61,
+   "yr1": 4.94,
+   "yr3": 10.27,
+   "yr5": 6.67,
    "yr10": null,
-   "sinceInception": 8.46
+   "sinceInception": 8.35
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -373,7 +373,7 @@
   ],
   "pageSize": 250,
   "totalRows": 101,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -383,14 +383,14 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2380,
-  "asOfDate": "2026-12-08",
+  "totalRows": 2381,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 101,
- "historyCount": 2380,
+ "historyCount": 2381,
  "distributionCount": 37,
- "netAssets": 58779350,
+ "netAssets": 58835146,
  "dividendYield": 1.24,
  "secYield": 1.29
 }

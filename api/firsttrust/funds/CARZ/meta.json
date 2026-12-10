@@ -35,24 +35,24 @@
   "asOfDate": "2026-02-02"
  },
  "nav": {
-  "display": "$84.43",
-  "value": 84.43,
-  "asOfDate": "Dec 08 2026"
+  "display": "$85.10",
+  "value": 85.1,
+  "asOfDate": "Dec 09 2026"
  },
  "marketPrice": {
-  "display": "$84.18",
-  "value": 84.18,
-  "asOfDate": "Dec 08 2026"
+  "display": "$85.15",
+  "value": 85.15,
+  "asOfDate": "Dec 09 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.11%",
+  "value": 0.11,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$37.99M",
-  "value": 37993297,
-  "asOfDate": "Dec 08 2026",
+  "display": "$38.30M",
+  "value": 38296659,
+  "asOfDate": "Dec 09 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -73,14 +73,14 @@
  "returns": {
   "derivedFrom": "First Trust published NAV performance (month-end and quarter-end; average annualized for periods of one year or more)",
   "monthEnd": {
-   "asOfDate": "2026-10-30",
-   "mo3": -7.67,
-   "ytd": 21.82,
-   "yr1": 22.29,
-   "yr3": 27.98,
-   "yr5": 10.11,
-   "yr10": 12.8,
-   "sinceInception": 9.52
+   "asOfDate": "2026-11-30",
+   "mo3": -17.15,
+   "ytd": 12.67,
+   "yr1": 17.13,
+   "yr3": 20.04,
+   "yr5": 9.05,
+   "yr10": 12.18,
+   "sinceInception": 8.92
   },
   "quarterEnd": {
    "asOfDate": "2026-09-30",
@@ -464,7 +464,7 @@
   ],
   "pageSize": 250,
   "totalRows": 105,
-  "asOfDate": "2026-12-08",
+  "asOfDate": "2026-12-09",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -475,14 +475,14 @@
    "history/004.json"
   ],
   "pageSize": 1000,
-  "totalRows": 3919,
-  "asOfDate": "2026-12-08",
+  "totalRows": 3920,
+  "asOfDate": "2026-12-09",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 105,
- "historyCount": 3919,
+ "historyCount": 3920,
  "distributionCount": 50,
- "netAssets": 37993297,
+ "netAssets": 38296659,
  "dividendYield": 1.23,
  "secYield": 0.57
 }
