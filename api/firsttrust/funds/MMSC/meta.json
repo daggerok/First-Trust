@@ -59,10 +59,10 @@
   "outstanding": 1950002
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": null,
-  "dividendYieldBasis": null,
-  "dividendYieldKind": null,
+  "dividendYield": 0.23,
+  "dividendYieldText": "0.23%",
+  "dividendYieldBasis": "indicated",
+  "dividendYieldKind": "Indicated from the latest ordinary distribution per share x inferred payments per year / market price",
   "distributionRate": null,
   "distributionPerShare": null,
   "secYield": null,
@@ -94,9 +94,9 @@
   }
  },
  "distributions": {
-  "frequency": null,
-  "latestAmount": 0.0854,
-  "latestExDate": "2024-12-13",
+  "frequency": "Annually",
+  "latestAmount": 0.06,
+  "latestExDate": "2026-12-11",
   "headers": [
    "Ex-Date",
    "Record Date",
@@ -105,6 +105,27 @@
    "Distribution Type"
   ],
   "rows": [
+   [
+    "2026-12-11",
+    "2026-12-11",
+    "2026-12-31",
+    "0.060000",
+    "Ordinary Distributions"
+   ],
+   [
+    "2026-12-11",
+    "2026-12-11",
+    "2026-12-31",
+    "0.160500",
+    "Short Term Capital Gains"
+   ],
+   [
+    "2026-12-11",
+    "2026-12-11",
+    "2026-12-31",
+    "1.353800",
+    "Long Term Capital Gains"
+   ],
    [
     "2024-12-13",
     "2024-12-13",
@@ -121,7 +142,7 @@
   ],
   "pageSize": 250,
   "totalRows": 193,
-  "asOfDate": "2026-12-09",
+  "asOfDate": "2026-12-10",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -136,8 +157,8 @@
  },
  "holdingsCount": 193,
  "historyCount": 1295,
- "distributionCount": 1,
+ "distributionCount": 4,
  "netAssets": 50261099,
- "dividendYield": null,
+ "dividendYield": 0.23,
  "secYield": null
 }

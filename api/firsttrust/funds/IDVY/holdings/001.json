@@ -13,44 +13,53 @@
    "Name": "MS&AD Insurance Group Holdings, Inc.",
    "Ticker": "8725.JP",
    "Identifier": "J4687C105",
-   "Weight": "1.33",
-   "Market Value": "33211.24",
+   "Weight": "1.35",
+   "Market Value": "32849.26",
    "Shares Held": "1000",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "1.3",
+   "Market Value": "31521.33",
+   "Shares Held": "31521",
+   "Asset Category": "Other"
   },
   {
    "Name": "Japan Airlines Co., Ltd.",
    "Ticker": "9201.JP",
    "Identifier": "J25979121",
-   "Weight": "1.21",
-   "Market Value": "30183.12",
+   "Weight": "1.25",
+   "Market Value": "30262.54",
    "Shares Held": "1400",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Isetan Mitsukoshi Holdings Ltd.",
+   "Ticker": "3099.JP",
+   "Identifier": "J25038100",
+   "Weight": "1.21",
+   "Market Value": "29460.9",
+   "Shares Held": "2600",
    "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Hyundai Glovis Co., Ltd.",
    "Ticker": "086280.KS",
    "Identifier": "Y27294100",
-   "Weight": "1.18",
-   "Market Value": "29270.28",
+   "Weight": "1.17",
+   "Market Value": "28321.81",
    "Shares Held": "174",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Isetan Mitsukoshi Holdings Ltd.",
-   "Ticker": "3099.JP",
-   "Identifier": "J25038100",
-   "Weight": "1.17",
-   "Market Value": "29165.07",
-   "Shares Held": "2600",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Daiichi Life Group, Inc.",
    "Ticker": "8750.JP",
    "Identifier": "J09748112",
-   "Weight": "1.15",
-   "Market Value": "28608.24",
+   "Weight": "1.16",
+   "Market Value": "28151.07",
    "Shares Held": "2600",
    "Asset Category": "Financials"
   },
@@ -58,54 +67,9 @@
    "Name": "Yangzijiang Shipbuilding (Holdings) Ltd.",
    "Ticker": "YZJSGD.SP",
    "Identifier": "Y9728A102",
-   "Weight": "1.15",
-   "Market Value": "28679.6",
+   "Weight": "1.16",
+   "Market Value": "28278.16",
    "Shares Held": "8400",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Andritz AG",
-   "Ticker": "ANDR.AV",
-   "Identifier": "A11123105",
-   "Weight": "1.13",
-   "Market Value": "28191.7",
-   "Shares Held": "306",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Dassault Systemes SE",
-   "Ticker": "DSY.FP",
-   "Identifier": "F24571451",
-   "Weight": "1.13",
-   "Market Value": "28084.2",
-   "Shares Held": "1096",
-   "Asset Category": "Technology"
-  },
-  {
-   "Name": "Muenchener Rueckversicherungs-Gesellschaft AG",
-   "Ticker": "MUV2.GY",
-   "Identifier": "D55535104",
-   "Weight": "1.13",
-   "Market Value": "28030.97",
-   "Shares Held": "44",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "International Consolidated Airlines Group S.A.",
-   "Ticker": "IAG.LN",
-   "Identifier": "E67674106",
-   "Weight": "1.12",
-   "Market Value": "27808.62",
-   "Shares Held": "4666",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Rolls-Royce Holdings Plc",
-   "Ticker": "RR/.LN",
-   "Identifier": "G76225104",
-   "Weight": "1.12",
-   "Market Value": "27895.06",
-   "Shares Held": "1510",
    "Asset Category": "Industrials"
   },
   {
@@ -113,7 +77,7 @@
    "Ticker": "6501.JP",
    "Identifier": "J20454112",
    "Weight": "1.11",
-   "Market Value": "27621.83",
+   "Market Value": "26908.98",
    "Shares Held": "800",
    "Asset Category": "Industrials"
   },
@@ -122,17 +86,62 @@
    "Ticker": "8306.JP",
    "Identifier": "J44497105",
    "Weight": "1.11",
-   "Market Value": "27523.74",
+   "Market Value": "26994.92",
    "Shares Held": "1400",
    "Asset Category": "Financials"
   },
   {
-   "Name": "SAP SE",
-   "Ticker": "SAP.GY",
-   "Identifier": "D66992104",
-   "Weight": "1.08",
-   "Market Value": "26933.41",
-   "Shares Held": "128",
+   "Name": "Muenchener Rueckversicherungs-Gesellschaft AG",
+   "Ticker": "MUV2.GY",
+   "Identifier": "D55535104",
+   "Weight": "1.11",
+   "Market Value": "27037.75",
+   "Shares Held": "43",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Rolls-Royce Holdings Plc",
+   "Ticker": "RR/.LN",
+   "Identifier": "G76225104",
+   "Weight": "1.1",
+   "Market Value": "26631.74",
+   "Shares Held": "1474",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "ANA Holdings Inc.",
+   "Ticker": "9202.JP",
+   "Identifier": "J0156Q112",
+   "Weight": "1.09",
+   "Market Value": "26540.26",
+   "Shares Held": "1300",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Andritz AG",
+   "Ticker": "ANDR.AV",
+   "Identifier": "A11123105",
+   "Weight": "1.09",
+   "Market Value": "26422.78",
+   "Shares Held": "299",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "International Consolidated Airlines Group S.A.",
+   "Ticker": "IAG.LN",
+   "Identifier": "E67674106",
+   "Weight": "1.09",
+   "Market Value": "26452.13",
+   "Shares Held": "4556",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Dassault Systemes SE",
+   "Ticker": "DSY.FP",
+   "Identifier": "F24571451",
+   "Weight": "1.07",
+   "Market Value": "26103.88",
+   "Shares Held": "1070",
    "Asset Category": "Technology"
   },
   {
@@ -140,151 +149,79 @@
    "Ticker": "LDO.IM",
    "Identifier": "T6S996112",
    "Weight": "1.07",
-   "Market Value": "26599.49",
-   "Shares Held": "434",
+   "Market Value": "25965.35",
+   "Shares Held": "423",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Airbus SE",
-   "Ticker": "AIR.FP",
-   "Identifier": "N0280G100",
-   "Weight": "1.06",
-   "Market Value": "26358.25",
-   "Shares Held": "120",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Standard Chartered Plc",
-   "Ticker": "STAN.LN",
-   "Identifier": "G84228157",
-   "Weight": "1.06",
-   "Market Value": "26441.32",
-   "Shares Held": "1032",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Sumitomo Mitsui Financial Group, Inc.",
    "Ticker": "8316.JP",
    "Identifier": "J7771X109",
    "Weight": "1.06",
-   "Market Value": "26428.71",
+   "Market Value": "25865.88",
    "Shares Held": "1400",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "ANA Holdings Inc.",
-   "Ticker": "9202.JP",
-   "Identifier": "J0156Q112",
-   "Weight": "1.05",
-   "Market Value": "26009.67",
-   "Shares Held": "1300",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Tokio Marine Holdings, Inc.",
-   "Ticker": "8766.JP",
-   "Identifier": "J86298106",
-   "Weight": "1.03",
-   "Market Value": "25607.42",
-   "Shares Held": "7000",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "MTU Aero Engines AG",
-   "Ticker": "MTX.GY",
-   "Identifier": "D5565H104",
-   "Weight": "1.02",
-   "Market Value": "25321.3",
-   "Shares Held": "66",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "CaixaBank, S.A.",
-   "Ticker": "CABK.SM",
-   "Identifier": "E2427M123",
-   "Weight": "1.01",
-   "Market Value": "25032.32",
-   "Shares Held": "2036",
    "Asset Category": "Financials"
   },
   {
    "Name": "Obayashi Corporation",
    "Ticker": "1802.JP",
    "Identifier": "J59826107",
-   "Weight": "1.01",
-   "Market Value": "25148.68",
+   "Weight": "1.03",
+   "Market Value": "25055.14",
    "Shares Held": "1200",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "QBE Insurance Group Limited",
-   "Ticker": "QBE.AU",
-   "Identifier": "Q78063114",
-   "Weight": "1.01",
-   "Market Value": "25126.6",
-   "Shares Held": "1322",
+   "Name": "Standard Chartered Plc",
+   "Ticker": "STAN.LN",
+   "Identifier": "G84228157",
+   "Weight": "1.03",
+   "Market Value": "25008.93",
+   "Shares Held": "1007",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Ryanair Holdings Plc (ADR)",
-   "Ticker": "RYAAY",
-   "Identifier": "783513203",
-   "Weight": "1.01",
-   "Market Value": "25052.56",
-   "Shares Held": "442",
-   "Asset Category": "Consumer Discretionary"
+   "Name": "Tokio Marine Holdings, Inc.",
+   "Ticker": "8766.JP",
+   "Identifier": "J86298106",
+   "Weight": "1.03",
+   "Market Value": "25021.01",
+   "Shares Held": "7000",
+   "Asset Category": "Financials"
   },
   {
-   "Name": "Telefonaktiebolaget LM Ericsson (Class B)",
-   "Ticker": "ERICB.SS",
-   "Identifier": "W26049119",
-   "Weight": "1.01",
-   "Market Value": "25194.17",
-   "Shares Held": "2414",
-   "Asset Category": "Telecommunications"
+   "Name": "Airbus SE",
+   "Ticker": "AIR.FP",
+   "Identifier": "N0280G100",
+   "Weight": "1.02",
+   "Market Value": "24858.63",
+   "Shares Held": "116",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "SAP SE",
+   "Ticker": "SAP.GY",
+   "Identifier": "D66992104",
+   "Weight": "1.02",
+   "Market Value": "24810.93",
+   "Shares Held": "124",
+   "Asset Category": "Technology"
   },
   {
    "Name": "Bank Leumi Le-Israel B.M.",
    "Ticker": "LUMI.IT",
    "Identifier": "M16043107",
-   "Weight": "1",
-   "Market Value": "24790.95",
-   "Shares Held": "1108",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Deutsche Bank AG",
-   "Ticker": "DBK.GY",
-   "Identifier": "D18190898",
-   "Weight": "1",
-   "Market Value": "24836.7",
-   "Shares Held": "740",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Safran S.A.",
-   "Ticker": "SAF.FP",
-   "Identifier": "F4035A557",
-   "Weight": "1",
-   "Market Value": "24855.41",
-   "Shares Held": "72",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Compagnie Financiere Richemont S.A.",
-   "Ticker": "CFR.SW",
-   "Identifier": "H25662182",
    "Weight": "0.99",
-   "Market Value": "24623",
-   "Shares Held": "122",
-   "Asset Category": "Consumer Discretionary"
+   "Market Value": "24004.68",
+   "Shares Held": "1081",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Daiichi Sankyo Company, Limited",
    "Ticker": "4568.JP",
    "Identifier": "J11257102",
-   "Weight": "0.98",
-   "Market Value": "24452.17",
+   "Weight": "0.99",
+   "Market Value": "24033.27",
    "Shares Held": "1300",
    "Asset Category": "Health Care"
   },
@@ -292,198 +229,279 @@
    "Name": "DENSO Corporation",
    "Ticker": "6902.JP",
    "Identifier": "J12075107",
-   "Weight": "0.98",
-   "Market Value": "24352.84",
+   "Weight": "0.99",
+   "Market Value": "24091.01",
    "Shares Held": "2000",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Bank Hapoalim B.M.",
-   "Ticker": "POLI.IT",
-   "Identifier": "M1586M115",
-   "Weight": "0.97",
-   "Market Value": "24151.24",
-   "Shares Held": "1080",
+   "Name": "MTU Aero Engines AG",
+   "Ticker": "MTX.GY",
+   "Identifier": "D5565H104",
+   "Weight": "0.99",
+   "Market Value": "23995.44",
+   "Shares Held": "64",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Ryanair Holdings Plc (ADR)",
+   "Ticker": "RYAAY",
+   "Identifier": "783513203",
+   "Weight": "0.99",
+   "Market Value": "23993.77",
+   "Shares Held": "431",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "QBE Insurance Group Limited",
+   "Ticker": "QBE.AU",
+   "Identifier": "Q78063114",
+   "Weight": "0.98",
+   "Market Value": "23932.36",
+   "Shares Held": "1290",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Techtronic Industries Company Ltd.",
-   "Ticker": "669.HK",
-   "Identifier": "Y8563B159",
+   "Name": "Telefonaktiebolaget LM Ericsson (Class B)",
+   "Ticker": "ERICB.SS",
+   "Identifier": "W26049119",
+   "Weight": "0.98",
+   "Market Value": "23739.74",
+   "Shares Held": "2356",
+   "Asset Category": "Telecommunications"
+  },
+  {
+   "Name": "CaixaBank, S.A.",
+   "Ticker": "CABK.SM",
+   "Identifier": "E2427M123",
    "Weight": "0.97",
-   "Market Value": "24029.64",
-   "Shares Held": "1300",
+   "Market Value": "23461.59",
+   "Shares Held": "1987",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Safran S.A.",
+   "Ticker": "SAF.FP",
+   "Identifier": "F4035A557",
+   "Weight": "0.97",
+   "Market Value": "23680.16",
+   "Shares Held": "70",
    "Asset Category": "Industrials"
   },
   {
    "Name": "Suzuki Motor Corporation",
    "Ticker": "7269.JP",
    "Identifier": "J78529138",
-   "Weight": "0.96",
-   "Market Value": "24007.09",
+   "Weight": "0.97",
+   "Market Value": "23513.92",
    "Shares Held": "1800",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "ASML Holding N.V.",
-   "Ticker": "ASML.NA",
-   "Identifier": "N07059202",
-   "Weight": "0.95",
-   "Market Value": "23522.48",
-   "Shares Held": "18",
-   "Asset Category": "Technology"
-  },
-  {
-   "Name": "Astellas Pharma Inc.",
-   "Ticker": "4503.JP",
-   "Identifier": "J03393105",
-   "Weight": "0.94",
-   "Market Value": "23366.73",
-   "Shares Held": "1300",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Barclays Plc",
-   "Ticker": "BARC.LN",
-   "Identifier": "G08036124",
-   "Weight": "0.94",
-   "Market Value": "23399.92",
-   "Shares Held": "4292",
+   "Name": "Bank Hapoalim B.M.",
+   "Ticker": "POLI.IT",
+   "Identifier": "M1586M115",
+   "Weight": "0.96",
+   "Market Value": "23383.82",
+   "Shares Held": "1054",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "Compagnie Financiere Richemont S.A.",
+   "Ticker": "CFR.SW",
+   "Identifier": "H25662182",
+   "Weight": "0.95",
+   "Market Value": "23207",
+   "Shares Held": "119",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Deutsche Bank AG",
+   "Ticker": "DBK.GY",
+   "Identifier": "D18190898",
+   "Weight": "0.95",
+   "Market Value": "23146.02",
+   "Shares Held": "722",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Techtronic Industries Company Ltd.",
+   "Ticker": "669.HK",
+   "Identifier": "Y8563B159",
+   "Weight": "0.95",
+   "Market Value": "23181.55",
+   "Shares Held": "1300",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Niterra Co. Ltd.",
    "Ticker": "5334.JP",
    "Identifier": "J49119100",
    "Weight": "0.94",
-   "Market Value": "23477.56",
+   "Market Value": "22911.62",
    "Shares Held": "1000",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "ASML Holding N.V.",
+   "Ticker": "ASML.NA",
+   "Identifier": "N07059202",
+   "Weight": "0.93",
+   "Market Value": "22516.38",
+   "Shares Held": "18",
+   "Asset Category": "Technology"
   },
   {
    "Name": "Shionogi & Co., Ltd.",
    "Ticker": "4507.JP",
    "Identifier": "J74229105",
-   "Weight": "0.94",
-   "Market Value": "23271.47",
+   "Weight": "0.93",
+   "Market Value": "22488.51",
    "Shares Held": "1100",
    "Asset Category": "Health Care"
-  },
-  {
-   "Name": "SCOR SE",
-   "Ticker": "SCR.FP",
-   "Identifier": "F15561677",
-   "Weight": "0.93",
-   "Market Value": "23030.48",
-   "Shares Held": "558",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Toyota Tsusho Corporation",
    "Ticker": "8015.JP",
    "Identifier": "J92719111",
    "Weight": "0.93",
-   "Market Value": "23070.34",
+   "Market Value": "22482.58",
    "Shares Held": "600",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Astellas Pharma Inc.",
+   "Ticker": "4503.JP",
+   "Identifier": "J03393105",
+   "Weight": "0.92",
+   "Market Value": "22467.63",
+   "Shares Held": "1300",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "Eurobank S.A.",
    "Ticker": "EUROB.GA",
    "Identifier": "X2379U106",
-   "Weight": "0.92",
-   "Market Value": "22841.98",
-   "Shares Held": "4252",
+   "Weight": "0.91",
+   "Market Value": "22207.92",
+   "Shares Held": "4152",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Komatsu Ltd.",
-   "Ticker": "6301.JP",
-   "Identifier": "J35759125",
-   "Weight": "0.91",
-   "Market Value": "22530.26",
-   "Shares Held": "600",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Henkel AG & Co. KGaA (Preference)",
-   "Ticker": "HEN3.GY",
-   "Identifier": "D3207M110",
-   "Weight": "0.89",
-   "Market Value": "22271.88",
-   "Shares Held": "230",
-   "Asset Category": "Basic Materials"
+   "Name": "Barclays Plc",
+   "Ticker": "BARC.LN",
+   "Identifier": "G08036124",
+   "Weight": "0.9",
+   "Market Value": "21847.17",
+   "Shares Held": "4190",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Canon Inc.",
    "Ticker": "7751.JP",
    "Identifier": "J05124144",
-   "Weight": "0.88",
-   "Market Value": "21952.97",
+   "Weight": "0.9",
+   "Market Value": "21797.38",
    "Shares Held": "700",
    "Asset Category": "Technology"
   },
   {
-   "Name": "Allianz SE",
-   "Ticker": "ALV.GY",
-   "Identifier": "D03080112",
-   "Weight": "0.87",
-   "Market Value": "21597.56",
-   "Shares Held": "42",
+   "Name": "Komatsu Ltd.",
+   "Ticker": "6301.JP",
+   "Identifier": "J35759125",
+   "Weight": "0.9",
+   "Market Value": "21825.82",
+   "Shares Held": "600",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "SCOR SE",
+   "Ticker": "SCR.FP",
+   "Identifier": "F15561677",
+   "Weight": "0.9",
+   "Market Value": "21840.52",
+   "Shares Held": "545",
    "Asset Category": "Financials"
   },
   {
    "Name": "Bridgestone Corporation",
    "Ticker": "5108.JP",
    "Identifier": "J04578126",
-   "Weight": "0.87",
-   "Market Value": "21602.83",
+   "Weight": "0.88",
+   "Market Value": "21443.6",
    "Shares Held": "800",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "AIB Group Plc",
-   "Ticker": "AIBG.ID",
-   "Identifier": "G0R4HJ106",
-   "Weight": "0.86",
-   "Market Value": "21366.26",
-   "Shares Held": "1800",
-   "Asset Category": "Financials"
+   "Name": "Henkel AG & Co. KGaA (Preference)",
+   "Ticker": "HEN3.GY",
+   "Identifier": "D3207M110",
+   "Weight": "0.87",
+   "Market Value": "21062.17",
+   "Shares Held": "224",
+   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Nexon Co., Ltd.",
    "Ticker": "3659.JP",
    "Identifier": "J4914X104",
    "Weight": "0.86",
-   "Market Value": "21373.14",
+   "Market Value": "20931.79",
    "Shares Held": "1000",
    "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "RWE AG",
-   "Ticker": "RWE.GY",
-   "Identifier": "D6629K109",
-   "Weight": "0.85",
-   "Market Value": "21166.02",
-   "Shares Held": "326",
-   "Asset Category": "Utilities"
   },
   {
    "Name": "Kajima Corporation",
    "Ticker": "1812.JP",
    "Identifier": "J29223120",
-   "Weight": "0.82",
-   "Market Value": "20471.16",
+   "Weight": "0.84",
+   "Market Value": "20441.97",
    "Shares Held": "700",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "RWE AG",
+   "Ticker": "RWE.GY",
+   "Identifier": "D6629K109",
+   "Weight": "0.84",
+   "Market Value": "20413.6",
+   "Shares Held": "318",
+   "Asset Category": "Utilities"
+  },
+  {
+   "Name": "AIB Group Plc",
+   "Ticker": "AIBG.ID",
+   "Identifier": "G0R4HJ106",
+   "Weight": "0.83",
+   "Market Value": "20106.32",
+   "Shares Held": "1757",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Allianz SE",
+   "Ticker": "ALV.GY",
+   "Identifier": "D03080112",
+   "Weight": "0.83",
+   "Market Value": "20276.64",
+   "Shares Held": "41",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Geely Automobile Holdings Limited",
+   "Ticker": "175.HK",
+   "Identifier": "G3777B103",
+   "Weight": "0.78",
+   "Market Value": "19040.17",
+   "Shares Held": "12000",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Hanwha Aerospace Co., Ltd.",
    "Ticker": "012450.KS",
    "Identifier": "Y7470L102",
-   "Weight": "0.78",
-   "Market Value": "19531.72",
-   "Shares Held": "36",
+   "Weight": "0.77",
+   "Market Value": "18693.24",
+   "Shares Held": "35",
    "Asset Category": "Industrials"
   },
   {
@@ -491,7 +509,7 @@
    "Ticker": "6861.JP",
    "Identifier": "J32491102",
    "Weight": "0.76",
-   "Market Value": "18933.52",
+   "Market Value": "18480.71",
    "Shares Held": "200",
    "Asset Category": "Industrials"
   },
@@ -500,7 +518,7 @@
    "Ticker": "7011.JP",
    "Identifier": "J44002178",
    "Weight": "0.76",
-   "Market Value": "18815.56",
+   "Market Value": "18590.36",
    "Shares Held": "1000",
    "Asset Category": "Industrials"
   },
@@ -509,34 +527,34 @@
    "Ticker": "8411.JP",
    "Identifier": "J4599L102",
    "Weight": "0.76",
-   "Market Value": "19020.42",
+   "Market Value": "18540.9",
    "Shares Held": "400",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Geely Automobile Holdings Limited",
-   "Ticker": "175.HK",
-   "Identifier": "G3777B103",
-   "Weight": "0.75",
-   "Market Value": "18624.85",
-   "Shares Held": "12000",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Deutsche Lufthansa AG",
    "Ticker": "LHA.GY",
    "Identifier": "D1908N106",
-   "Weight": "0.74",
-   "Market Value": "18511.84",
+   "Weight": "0.75",
+   "Market Value": "18269.76",
    "Shares Held": "1926",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Technip Energies N.V.",
+   "Ticker": "TE.FP",
+   "Identifier": "N8486R101",
+   "Weight": "0.73",
+   "Market Value": "17761.3",
+   "Shares Held": "472",
+   "Asset Category": "Energy"
   },
   {
    "Name": "HD Korea Shipbuilding & Offshore Engineering Co., Ltd.",
    "Ticker": "009540.KS",
    "Identifier": "Y3R40X107",
-   "Weight": "0.73",
-   "Market Value": "18163.22",
+   "Weight": "0.72",
+   "Market Value": "17605.74",
    "Shares Held": "94",
    "Asset Category": "Industrials"
   },
@@ -544,35 +562,17 @@
    "Name": "Lloyds Banking Group Plc",
    "Ticker": "LLOY.LN",
    "Identifier": "G5533W248",
-   "Weight": "0.73",
-   "Market Value": "18187.03",
+   "Weight": "0.72",
+   "Market Value": "17475.58",
    "Shares Held": "14636",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Technip Energies N.V.",
-   "Ticker": "TE.FP",
-   "Identifier": "N8486R101",
-   "Weight": "0.73",
-   "Market Value": "18144.54",
-   "Shares Held": "472",
-   "Asset Category": "Energy"
-  },
-  {
-   "Name": "Puig Brands SA (Class B)",
-   "Ticker": "PUIG.SM",
-   "Identifier": "E8S64T107",
-   "Weight": "0.71",
-   "Market Value": "17793.36",
-   "Shares Held": "716",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "SK Hynix Inc.",
    "Ticker": "000660.KS",
    "Identifier": "Y8085F100",
    "Weight": "0.71",
-   "Market Value": "17694.17",
+   "Market Value": "17276.3",
    "Shares Held": "19",
    "Asset Category": "Technology"
   },
@@ -581,25 +581,25 @@
    "Ticker": "HSBA.LN",
    "Identifier": "G4634U169",
    "Weight": "0.7",
-   "Market Value": "17443.78",
+   "Market Value": "16966.17",
    "Shares Held": "1066",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Publicis Groupe",
-   "Ticker": "PUB.FP",
-   "Identifier": "F7607Z165",
+   "Name": "Puig Brands SA (Class B)",
+   "Ticker": "PUIG.SM",
+   "Identifier": "E8S64T107",
    "Weight": "0.7",
-   "Market Value": "17314.52",
-   "Shares Held": "146",
+   "Market Value": "17065.12",
+   "Shares Held": "716",
    "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Galaxy Entertainment Group Limited",
    "Ticker": "27.HK",
    "Identifier": "Y2679D118",
-   "Weight": "0.68",
-   "Market Value": "16933.55",
+   "Weight": "0.69",
+   "Market Value": "16812.56",
    "Shares Held": "4000",
    "Asset Category": "Consumer Discretionary"
   },
@@ -607,62 +607,62 @@
    "Name": "Mizrahi Tefahot Bank Ltd.",
    "Ticker": "MZTF.IT",
    "Identifier": "M7031A135",
-   "Weight": "0.68",
-   "Market Value": "17000.22",
+   "Weight": "0.69",
+   "Market Value": "16798.09",
    "Shares Held": "264",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Vinci S.A.",
-   "Ticker": "DG.FP",
-   "Identifier": "F5879X108",
-   "Weight": "0.68",
-   "Market Value": "16818.57",
-   "Shares Held": "130",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Barrick Mining Corporation",
-   "Ticker": "ABX.CN",
-   "Identifier": "06849F108",
-   "Weight": "0.67",
-   "Market Value": "16619.76",
-   "Shares Held": "452",
-   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Israel Discount Bank",
    "Ticker": "DSCT.IT",
    "Identifier": "465074201",
-   "Weight": "0.67",
-   "Market Value": "16568.95",
+   "Weight": "0.68",
+   "Market Value": "16417.98",
    "Shares Held": "1784",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "Publicis Groupe",
+   "Ticker": "PUB.FP",
+   "Identifier": "F7607Z165",
+   "Weight": "0.68",
+   "Market Value": "16508.15",
+   "Shares Held": "146",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Barrick Mining Corporation",
+   "Ticker": "ABX.CN",
+   "Identifier": "06849F108",
+   "Weight": "0.65",
+   "Market Value": "15777.1",
+   "Shares Held": "452",
+   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Sumitomo Electric Industries, Ltd.",
    "Ticker": "5802.JP",
    "Identifier": "J77411114",
-   "Weight": "0.66",
-   "Market Value": "16308.28",
+   "Weight": "0.65",
+   "Market Value": "15876.12",
    "Shares Held": "1800",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Oversea-Chinese Banking Corporation Limited",
-   "Ticker": "OCBC.SP",
-   "Identifier": "Y64248209",
+   "Name": "Vinci S.A.",
+   "Ticker": "DG.FP",
+   "Identifier": "F5879X108",
    "Weight": "0.65",
-   "Market Value": "16140.6",
-   "Shares Held": "800",
-   "Asset Category": "Financials"
+   "Market Value": "15900.34",
+   "Shares Held": "126",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "ABN AMRO Group N.V.",
    "Ticker": "ABN.NA",
    "Identifier": "N0162C102",
    "Weight": "0.64",
-   "Market Value": "16038.76",
+   "Market Value": "15509.36",
    "Shares Held": "376",
    "Asset Category": "Financials"
   },
@@ -671,25 +671,16 @@
    "Ticker": "CBK.GY",
    "Identifier": "D172W1279",
    "Weight": "0.64",
-   "Market Value": "15861.3",
+   "Market Value": "15643.49",
    "Shares Held": "464",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Siemens Energy AG",
-   "Ticker": "ENR.GR",
-   "Identifier": "D6T47E106",
-   "Weight": "0.64",
-   "Market Value": "15977.64",
-   "Shares Held": "114",
-   "Asset Category": "Energy"
   },
   {
    "Name": "Aristocrat Leisure Limited",
    "Ticker": "ALL.AU",
    "Identifier": "Q0521T108",
    "Weight": "0.63",
-   "Market Value": "15699.85",
+   "Market Value": "15380.93",
    "Shares Held": "350",
    "Asset Category": "Consumer Discretionary"
   },
@@ -698,43 +689,79 @@
    "Ticker": "035420.KS",
    "Identifier": "Y62579100",
    "Weight": "0.63",
-   "Market Value": "15629.46",
+   "Market Value": "15221.2",
    "Shares Held": "126",
    "Asset Category": "Technology"
+  },
+  {
+   "Name": "Oversea-Chinese Banking Corporation Limited",
+   "Ticker": "OCBC.SP",
+   "Identifier": "Y64248209",
+   "Weight": "0.63",
+   "Market Value": "15303.46",
+   "Shares Held": "770",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Fujitsu Limited",
    "Ticker": "6702.JP",
    "Identifier": "J15708159",
-   "Weight": "0.6",
-   "Market Value": "15036.32",
+   "Weight": "0.61",
+   "Market Value": "14711",
    "Shares Held": "600",
    "Asset Category": "Technology"
+  },
+  {
+   "Name": "Siemens Energy AG",
+   "Ticker": "ENR.GR",
+   "Identifier": "D6T47E106",
+   "Weight": "0.59",
+   "Market Value": "14413.64",
+   "Shares Held": "110",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "Taisei Corporation",
+   "Ticker": "1801.JP",
+   "Identifier": "J79561148",
+   "Weight": "0.58",
+   "Market Value": "14031.08",
+   "Shares Held": "200",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "3i Group Plc",
+   "Ticker": "III.LN",
+   "Identifier": "G88473148",
+   "Weight": "0.57",
+   "Market Value": "13746.34",
+   "Shares Held": "408",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Hana Financial Group Inc.",
    "Ticker": "086790.KS",
    "Identifier": "Y29975102",
-   "Weight": "0.58",
-   "Market Value": "14401",
+   "Weight": "0.57",
+   "Market Value": "13950.08",
    "Shares Held": "150",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Logitech International S.A.",
-   "Ticker": "LOGN.SW",
-   "Identifier": "H50430232",
-   "Weight": "0.58",
-   "Market Value": "14530.76",
-   "Shares Held": "144",
-   "Asset Category": "Technology"
+   "Name": "L'Oreal S.A.",
+   "Ticker": "OR.FP",
+   "Identifier": "F58149133",
+   "Weight": "0.57",
+   "Market Value": "13753.98",
+   "Shares Held": "28",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Aegon Ltd.",
    "Ticker": "AGN.NA",
    "Identifier": "G0112X105",
-   "Weight": "0.57",
-   "Market Value": "14121.02",
+   "Weight": "0.56",
+   "Market Value": "13491.53",
    "Shares Held": "1612",
    "Asset Category": "Financials"
   },
@@ -742,71 +769,44 @@
    "Name": "Beiersdorf AG",
    "Ticker": "BEI.GY",
    "Identifier": "D08792109",
-   "Weight": "0.57",
-   "Market Value": "14176.99",
+   "Weight": "0.56",
+   "Market Value": "13725.06",
    "Shares Held": "162",
    "Asset Category": "Consumer Staples"
   },
   {
-   "Name": "L'Oreal S.A.",
-   "Ticker": "OR.FP",
-   "Identifier": "F58149133",
-   "Weight": "0.57",
-   "Market Value": "14162.06",
-   "Shares Held": "28",
-   "Asset Category": "Consumer Discretionary"
+   "Name": "Logitech International S.A.",
+   "Ticker": "LOGN.SW",
+   "Identifier": "H50430232",
+   "Weight": "0.56",
+   "Market Value": "13702.34",
+   "Shares Held": "144",
+   "Asset Category": "Technology"
   },
   {
    "Name": "Roche Holding AG",
    "Ticker": "ROP.SW",
    "Identifier": "H69293266",
-   "Weight": "0.57",
-   "Market Value": "14285.54",
+   "Weight": "0.56",
+   "Market Value": "13640.88",
    "Shares Held": "30",
    "Asset Category": "Health Care"
-  },
-  {
-   "Name": "3i Group Plc",
-   "Ticker": "III.LN",
-   "Identifier": "G88473148",
-   "Weight": "0.56",
-   "Market Value": "14030.4",
-   "Shares Held": "408",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Taisei Corporation",
-   "Ticker": "1801.JP",
-   "Identifier": "J79561148",
-   "Weight": "0.56",
-   "Market Value": "14004.6",
-   "Shares Held": "200",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "Kia Corporation",
    "Ticker": "000270.KS",
    "Identifier": "Y47601102",
    "Weight": "0.55",
-   "Market Value": "13663.72",
+   "Market Value": "13287.68",
    "Shares Held": "184",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Aisin Corporation",
-   "Ticker": "7259.JP",
-   "Identifier": "J00714105",
-   "Weight": "0.54",
-   "Market Value": "13483.14",
-   "Shares Held": "1000",
    "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Sompo Holdings Inc.",
    "Ticker": "8630.JP",
    "Identifier": "J7621A101",
-   "Weight": "0.54",
-   "Market Value": "13492.47",
+   "Weight": "0.55",
+   "Market Value": "13272.93",
    "Shares Held": "300",
    "Asset Category": "Financials"
   },
@@ -815,7 +815,7 @@
    "Ticker": "012330.KS",
    "Identifier": "Y3849A109",
    "Weight": "0.53",
-   "Market Value": "13123.44",
+   "Market Value": "12864.19",
    "Shares Held": "46",
    "Asset Category": "Consumer Discretionary"
   },
@@ -823,44 +823,80 @@
    "Name": "Alfa Laval AB",
    "Ticker": "ALFA.SS",
    "Identifier": "W04008152",
-   "Weight": "0.52",
-   "Market Value": "12854.22",
+   "Weight": "0.51",
+   "Market Value": "12429.86",
    "Shares Held": "238",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "BNP Paribas S.A.",
-   "Ticker": "BNP.FP",
-   "Identifier": "F1058Q238",
+   "Name": "Singapore Airlines Limited",
+   "Ticker": "SIA.SP",
+   "Identifier": "Y7992P128",
    "Weight": "0.51",
-   "Market Value": "12593.65",
-   "Shares Held": "122",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Prudential Plc",
-   "Ticker": "PRU.LN",
-   "Identifier": "G72899100",
-   "Weight": "0.51",
-   "Market Value": "12723.41",
-   "Shares Held": "986",
-   "Asset Category": "Financials"
+   "Market Value": "12352.2",
+   "Shares Held": "2400",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Ackermans & van Haaren NV",
    "Ticker": "ACKB.BB",
    "Identifier": "B01165156",
    "Weight": "0.5",
-   "Market Value": "12477.38",
+   "Market Value": "12109.48",
    "Shares Held": "44",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Aisin Corporation",
+   "Ticker": "7259.JP",
+   "Identifier": "J00714105",
+   "Weight": "0.5",
+   "Market Value": "12166.05",
+   "Shares Held": "900",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "BNP Paribas S.A.",
+   "Ticker": "BNP.FP",
+   "Identifier": "F1058Q238",
+   "Weight": "0.5",
+   "Market Value": "12081.59",
+   "Shares Held": "122",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Natwest Group Plc",
+   "Ticker": "NWG.LN",
+   "Identifier": "G6422B147",
+   "Weight": "0.5",
+   "Market Value": "12130.46",
+   "Shares Held": "1614",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Prudential Plc",
+   "Ticker": "PRU.LN",
+   "Identifier": "G72899100",
+   "Weight": "0.5",
+   "Market Value": "12051.22",
+   "Shares Held": "986",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Shimizu Corporation",
+   "Ticker": "1803.JP",
+   "Identifier": "J72445117",
+   "Weight": "0.5",
+   "Market Value": "12143.89",
+   "Shares Held": "900",
    "Asset Category": "Industrials"
   },
   {
    "Name": "Edenred",
    "Ticker": "EDEN.FP",
    "Identifier": "F3192L109",
-   "Weight": "0.5",
-   "Market Value": "12360.19",
+   "Weight": "0.49",
+   "Market Value": "11838.22",
    "Shares Held": "454",
    "Asset Category": "Industrials"
   },
@@ -868,62 +904,26 @@
    "Name": "KT Corporation (ADR)",
    "Ticker": "KT",
    "Identifier": "48268K101",
-   "Weight": "0.5",
-   "Market Value": "12410.44",
+   "Weight": "0.49",
+   "Market Value": "11935.8",
    "Shares Held": "698",
    "Asset Category": "Telecommunications"
-  },
-  {
-   "Name": "Natwest Group Plc",
-   "Ticker": "NWG.LN",
-   "Identifier": "G6422B147",
-   "Weight": "0.5",
-   "Market Value": "12537.6",
-   "Shares Held": "1614",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Shimizu Corporation",
-   "Ticker": "1803.JP",
-   "Identifier": "J72445117",
-   "Weight": "0.49",
-   "Market Value": "12260.53",
-   "Shares Held": "900",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "United Overseas Bank Limited",
    "Ticker": "UOB.SP",
    "Identifier": "Y9T10P105",
-   "Weight": "0.48",
-   "Market Value": "11984.06",
+   "Weight": "0.49",
+   "Market Value": "11804.45",
    "Shares Held": "440",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Singapore Airlines Limited",
-   "Ticker": "SIA.SP",
-   "Identifier": "Y7992P128",
-   "Weight": "0.47",
-   "Market Value": "11761.71",
-   "Shares Held": "2400",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "China Resources Beer (Holdings) Company Limited",
-   "Ticker": "291.HK",
-   "Identifier": "Y15037107",
-   "Weight": "0.46",
-   "Market Value": "11353.76",
-   "Shares Held": "4000",
-   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "Credit Agricole S.A.",
    "Ticker": "ACA.FP",
    "Identifier": "F22797108",
-   "Weight": "0.46",
-   "Market Value": "11415.81",
+   "Weight": "0.45",
+   "Market Value": "11052.2",
    "Shares Held": "662",
    "Asset Category": "Financials"
   },
@@ -931,17 +931,26 @@
    "Name": "Korea Investment Holdings Co., Ltd.",
    "Ticker": "071050.KS",
    "Identifier": "Y4862P106",
-   "Weight": "0.43",
-   "Market Value": "10719.86",
+   "Weight": "0.44",
+   "Market Value": "10661.27",
    "Shares Held": "94",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "China Resources Beer (Holdings) Company Limited",
+   "Ticker": "291.HK",
+   "Identifier": "Y15037107",
+   "Weight": "0.42",
+   "Market Value": "10208.09",
+   "Shares Held": "3500",
+   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "Endeavour Mining Plc",
    "Ticker": "EDV.LN",
    "Identifier": "G3042J105",
-   "Weight": "0.42",
-   "Market Value": "10568.11",
+   "Weight": "0.41",
+   "Market Value": "10020.32",
    "Shares Held": "215",
    "Asset Category": "Basic Materials"
   },
@@ -949,53 +958,62 @@
    "Name": "NEC Corporation",
    "Ticker": "6701.JP",
    "Identifier": "J48818207",
-   "Weight": "0.42",
-   "Market Value": "10335.84",
+   "Weight": "0.41",
+   "Market Value": "10022.52",
    "Shares Held": "300",
    "Asset Category": "Technology"
   },
   {
-   "Name": "US Dollar",
-   "Ticker": "-",
-   "Identifier": "$USD",
+   "Name": "Nexans S.A.",
+   "Ticker": "NEX.FP",
+   "Identifier": "F65277109",
    "Weight": "0.4",
-   "Market Value": "9937.07",
-   "Shares Held": "9937",
-   "Asset Category": "Other"
-  },
-  {
-   "Name": "AngloGold Ashanti Plc",
-   "Ticker": "ANG.SJ",
-   "Identifier": "G0378L100",
-   "Weight": "0.38",
-   "Market Value": "9521.39",
-   "Shares Held": "114",
-   "Asset Category": "Basic Materials"
+   "Market Value": "9673.48",
+   "Shares Held": "88",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Hermes International",
    "Ticker": "RMS.FP",
    "Identifier": "F48051100",
    "Weight": "0.38",
-   "Market Value": "9505.92",
+   "Market Value": "9242.54",
    "Shares Held": "7",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Nexans S.A.",
-   "Ticker": "NEX.FP",
-   "Identifier": "F65277109",
-   "Weight": "0.38",
-   "Market Value": "9449.07",
-   "Shares Held": "88",
-   "Asset Category": "Industrials"
+   "Name": "Chugai Pharmaceutical Co., Ltd.",
+   "Ticker": "4519.JP",
+   "Identifier": "J06930101",
+   "Weight": "0.37",
+   "Market Value": "8939.34",
+   "Shares Held": "200",
+   "Asset Category": "Health Care"
+  },
+  {
+   "Name": "Panasonic Holdings Corporation",
+   "Ticker": "6752.JP",
+   "Identifier": "J6354Y104",
+   "Weight": "0.37",
+   "Market Value": "9001.48",
+   "Shares Held": "500",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "AngloGold Ashanti Plc",
+   "Ticker": "ANG.SJ",
+   "Identifier": "G0378L100",
+   "Weight": "0.36",
+   "Market Value": "8722.63",
+   "Shares Held": "114",
+   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Pan American Silver Corporation",
    "Ticker": "PAAS.CN",
    "Identifier": "697900108",
-   "Weight": "0.38",
-   "Market Value": "9407.59",
+   "Weight": "0.36",
+   "Market Value": "8864.64",
    "Shares Held": "256",
    "Asset Category": "Basic Materials"
   },
@@ -1003,234 +1021,216 @@
    "Name": "SCREEN Holdings Co., Ltd.",
    "Ticker": "7735.JP",
    "Identifier": "J6988U114",
-   "Weight": "0.38",
-   "Market Value": "9352.54",
+   "Weight": "0.36",
+   "Market Value": "8747.68",
    "Shares Held": "200",
    "Asset Category": "Technology"
-  },
-  {
-   "Name": "Panasonic Holdings Corporation",
-   "Ticker": "6752.JP",
-   "Identifier": "J6354Y104",
-   "Weight": "0.37",
-   "Market Value": "9235.52",
-   "Shares Held": "500",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Chugai Pharmaceutical Co., Ltd.",
-   "Ticker": "4519.JP",
-   "Identifier": "J06930101",
-   "Weight": "0.36",
-   "Market Value": "9083.12",
-   "Shares Held": "200",
-   "Asset Category": "Health Care"
   },
   {
    "Name": "Fresnillo Plc",
    "Ticker": "FRES.LN",
    "Identifier": "G371E2108",
-   "Weight": "0.36",
-   "Market Value": "9034.79",
+   "Weight": "0.35",
+   "Market Value": "8578.75",
    "Shares Held": "282",
    "Asset Category": "Basic Materials"
-  },
-  {
-   "Name": "Moncler SpA",
-   "Ticker": "MONC.IM",
-   "Identifier": "T6730E110",
-   "Weight": "0.36",
-   "Market Value": "8855.78",
-   "Shares Held": "214",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Hiscox Ltd",
    "Ticker": "HSX.LN",
    "Identifier": "G4593F138",
    "Weight": "0.35",
-   "Market Value": "8658.62",
+   "Market Value": "8473.1",
    "Shares Held": "328",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "Moncler SpA",
+   "Ticker": "MONC.IM",
+   "Identifier": "T6730E110",
+   "Weight": "0.35",
+   "Market Value": "8491.82",
+   "Shares Held": "214",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Tenaris S.A.",
    "Ticker": "TEN.IM",
    "Identifier": "L90272136",
    "Weight": "0.35",
-   "Market Value": "8813.1",
+   "Market Value": "8577.16",
    "Shares Held": "288",
    "Asset Category": "Energy"
-  },
-  {
-   "Name": "Sumitomo Mitsui Trust Group, Inc.",
-   "Ticker": "8309.JP",
-   "Identifier": "J7772M102",
-   "Weight": "0.33",
-   "Market Value": "8216.52",
-   "Shares Held": "800",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Trip.com Group Limited",
    "Ticker": "9961.HK",
    "Identifier": "G9066F101",
-   "Weight": "0.33",
-   "Market Value": "8308.38",
+   "Weight": "0.35",
+   "Market Value": "8529.88",
    "Shares Held": "200",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "AIA Group Limited",
-   "Ticker": "1299.HK",
-   "Identifier": "Y002A1105",
-   "Weight": "0.32",
-   "Market Value": "7879.16",
+   "Name": "Sumitomo Mitsui Trust Group, Inc.",
+   "Ticker": "8309.JP",
+   "Identifier": "J7772M102",
+   "Weight": "0.34",
+   "Market Value": "8267.68",
    "Shares Held": "800",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Hexagon AB (Class B)",
-   "Ticker": "HEXAB.SS",
-   "Identifier": "W4R431112",
-   "Weight": "0.32",
-   "Market Value": "7980.88",
-   "Shares Held": "746",
-   "Asset Category": "Technology"
   },
   {
    "Name": "ISS A/S",
    "Ticker": "ISS.DC",
    "Identifier": "K5591Y107",
-   "Weight": "0.32",
-   "Market Value": "8046.8",
+   "Weight": "0.33",
+   "Market Value": "7913",
    "Shares Held": "176",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Shinhan Financial Group Co., Ltd.",
-   "Ticker": "055550.KS",
-   "Identifier": "Y7749X101",
-   "Weight": "0.32",
-   "Market Value": "7867.24",
-   "Shares Held": "112",
-   "Asset Category": "Financials"
   },
   {
    "Name": "CTS Eventim AG & Co. KGaA",
    "Ticker": "EVD.GY",
    "Identifier": "D1648T108",
-   "Weight": "0.31",
-   "Market Value": "7763.72",
+   "Weight": "0.32",
+   "Market Value": "7887.96",
    "Shares Held": "104",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Hexagon AB (Class B)",
+   "Ticker": "HEXAB.SS",
+   "Identifier": "W4R431112",
+   "Weight": "0.31",
+   "Market Value": "7514.84",
+   "Shares Held": "746",
+   "Asset Category": "Technology"
+  },
+  {
+   "Name": "Shinhan Financial Group Co., Ltd.",
+   "Ticker": "055550.KS",
+   "Identifier": "Y7749X101",
+   "Weight": "0.31",
+   "Market Value": "7578.94",
+   "Shares Held": "112",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "AIA Group Limited",
+   "Ticker": "1299.HK",
+   "Identifier": "Y002A1105",
+   "Weight": "0.3",
+   "Market Value": "7388.3",
+   "Shares Held": "800",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Alpha Bank S.A.",
    "Ticker": "ALPHA.GA",
    "Identifier": "X0085P163",
    "Weight": "0.3",
-   "Market Value": "7399.22",
+   "Market Value": "7259.38",
    "Shares Held": "1540",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Fujikura Ltd.",
-   "Ticker": "5803.JP",
-   "Identifier": "J14784128",
-   "Weight": "0.3",
-   "Market Value": "7405.8",
-   "Shares Held": "500",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "Royal Bank of Canada",
    "Ticker": "RY.CN",
    "Identifier": "780087102",
    "Weight": "0.3",
-   "Market Value": "7494.36",
+   "Market Value": "7255.54",
    "Shares Held": "40",
    "Asset Category": "Financials"
   },
   {
-   "Name": "De'Longhi SpA",
-   "Ticker": "DLG.IM",
-   "Identifier": "T3508H102",
+   "Name": "BAE Systems Plc",
+   "Ticker": "BA/.LN",
+   "Identifier": "G06940103",
    "Weight": "0.29",
-   "Market Value": "7183.5",
-   "Shares Held": "138",
-   "Asset Category": "Consumer Discretionary"
+   "Market Value": "6973.58",
+   "Shares Held": "252",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Fujikura Ltd.",
+   "Ticker": "5803.JP",
+   "Identifier": "J14784128",
+   "Weight": "0.29",
+   "Market Value": "6938.45",
+   "Shares Held": "500",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Washington H Soul Pattinson & Co., Ltd.",
    "Ticker": "SOL.AU",
    "Identifier": "Q85717108",
    "Weight": "0.29",
-   "Market Value": "7104.08",
+   "Market Value": "6952.42",
    "Shares Held": "220",
    "Asset Category": "Energy"
   },
   {
-   "Name": "BAE Systems Plc",
-   "Ticker": "BA/.LN",
-   "Identifier": "G06940103",
+   "Name": "De'Longhi SpA",
+   "Ticker": "DLG.IM",
+   "Identifier": "T3508H102",
    "Weight": "0.28",
-   "Market Value": "6997.8",
-   "Shares Held": "252",
-   "Asset Category": "Industrials"
+   "Market Value": "6814.26",
+   "Shares Held": "138",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Hongkong Land Holdings Limited",
    "Ticker": "HKL.SP",
    "Identifier": "G4587L109",
    "Weight": "0.28",
-   "Market Value": "6968",
+   "Market Value": "6853.16",
    "Shares Held": "800",
    "Asset Category": "Real Estate"
-  },
-  {
-   "Name": "Perseus Mining Limited",
-   "Ticker": "PRU.AU",
-   "Identifier": "Q74174105",
-   "Weight": "0.28",
-   "Market Value": "6855.18",
-   "Shares Held": "1512",
-   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Japan Post Insurance Co., Ltd.",
    "Ticker": "7181.JP",
    "Identifier": "J2800E107",
    "Weight": "0.27",
-   "Market Value": "6622.38",
+   "Market Value": "6610.02",
    "Shares Held": "600",
    "Asset Category": "Financials"
   },
   {
-   "Name": "Konecranes OYJ",
-   "Ticker": "KCR.FH",
-   "Identifier": "X4550J108",
+   "Name": "Perseus Mining Limited",
+   "Ticker": "PRU.AU",
+   "Identifier": "Q74174105",
    "Weight": "0.27",
-   "Market Value": "6605.12",
-   "Shares Held": "208",
-   "Asset Category": "Industrials"
+   "Market Value": "6578.34",
+   "Shares Held": "1512",
+   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Repsol, S.A.",
    "Ticker": "REP.SM",
    "Identifier": "E8471S130",
    "Weight": "0.27",
-   "Market Value": "6694.3",
+   "Market Value": "6591.1",
    "Shares Held": "222",
    "Asset Category": "Energy"
   },
   {
-   "Name": "Atlas Copco AB (Class A)",
-   "Ticker": "ATCOA.SS",
-   "Identifier": "W1R924252",
+   "Name": "BOC Hong Kong (Holdings) Limited",
+   "Ticker": "2388.HK",
+   "Identifier": "Y0920U103",
    "Weight": "0.26",
-   "Market Value": "6364.1",
-   "Shares Held": "344",
+   "Market Value": "6222.1",
+   "Shares Held": "1100",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Konecranes OYJ",
+   "Ticker": "KCR.FH",
+   "Identifier": "X4550J108",
+   "Weight": "0.26",
+   "Market Value": "6384.08",
+   "Shares Held": "208",
    "Asset Category": "Industrials"
   },
   {
@@ -1238,43 +1238,25 @@
    "Ticker": "HO.FP",
    "Identifier": "F9156M108",
    "Weight": "0.26",
-   "Market Value": "6377.64",
+   "Market Value": "6416.4",
    "Shares Held": "22",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Agnico Eagle Mines Limited",
-   "Ticker": "AEM.CN",
-   "Identifier": "008474108",
+   "Name": "Atlas Copco AB (Class A)",
+   "Ticker": "ATCOA.SS",
+   "Identifier": "W1R924252",
    "Weight": "0.25",
-   "Market Value": "6300.98",
-   "Shares Held": "34",
-   "Asset Category": "Basic Materials"
-  },
-  {
-   "Name": "Banco Santander S.A.",
-   "Ticker": "SAN.SM",
-   "Identifier": "E19790109",
-   "Weight": "0.25",
-   "Market Value": "6209.23",
-   "Shares Held": "530",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "BOC Hong Kong (Holdings) Limited",
-   "Ticker": "2388.HK",
-   "Identifier": "Y0920U103",
-   "Weight": "0.25",
-   "Market Value": "6303.58",
-   "Shares Held": "1100",
-   "Asset Category": "Financials"
+   "Market Value": "6155.78",
+   "Shares Held": "344",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Compagnie de Saint-Gobain S.A.",
    "Ticker": "SGO.FP",
    "Identifier": "F80343100",
    "Weight": "0.25",
-   "Market Value": "6283.46",
+   "Market Value": "5988.21",
    "Shares Held": "76",
    "Asset Category": "Industrials"
   },
@@ -1283,25 +1265,25 @@
    "Ticker": "BGEO.LN",
    "Identifier": "G0R1NA104",
    "Weight": "0.25",
-   "Market Value": "6285.7",
+   "Market Value": "6191.34",
    "Shares Held": "38",
    "Asset Category": "Financials"
   },
   {
-   "Name": "OceanaGold Corporation",
-   "Ticker": "OGC.CT",
-   "Identifier": "675222400",
+   "Name": "Motor Oil (Hellas) Corinth Refineries S.A.",
+   "Ticker": "MOH.GA",
+   "Identifier": "X55904100",
    "Weight": "0.25",
-   "Market Value": "6247",
-   "Shares Held": "238",
-   "Asset Category": "Basic Materials"
+   "Market Value": "5990.7",
+   "Shares Held": "100",
+   "Asset Category": "Energy"
   },
   {
    "Name": "Public Power Corporation S.A. (PPC)",
    "Ticker": "PPC.GA",
    "Identifier": "X7023M103",
    "Weight": "0.25",
-   "Market Value": "6289.92",
+   "Market Value": "6185.3",
    "Shares Held": "252",
    "Asset Category": "Utilities"
   },
@@ -1310,7 +1292,7 @@
    "Ticker": "SAN.FP",
    "Identifier": "F5548N101",
    "Weight": "0.25",
-   "Market Value": "6246.11",
+   "Market Value": "6076.79",
    "Shares Held": "58",
    "Asset Category": "Health Care"
   },
@@ -1319,16 +1301,43 @@
    "Ticker": "GLE.FP",
    "Identifier": "F8591M517",
    "Weight": "0.25",
-   "Market Value": "6270.7",
+   "Market Value": "6001.86",
    "Shares Held": "84",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "Agnico Eagle Mines Limited",
+   "Ticker": "AEM.CN",
+   "Identifier": "008474108",
+   "Weight": "0.24",
+   "Market Value": "5870.4",
+   "Shares Held": "34",
+   "Asset Category": "Basic Materials"
+  },
+  {
+   "Name": "Banco Santander S.A.",
+   "Ticker": "SAN.SM",
+   "Identifier": "E19790109",
+   "Weight": "0.24",
+   "Market Value": "5951.59",
+   "Shares Held": "530",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "OceanaGold Corporation",
+   "Ticker": "OGC.CT",
+   "Identifier": "675222400",
+   "Weight": "0.24",
+   "Market Value": "5937.4",
+   "Shares Held": "238",
+   "Asset Category": "Basic Materials"
   },
   {
    "Name": "TDK Corporation",
    "Ticker": "6762.JP",
    "Identifier": "J82141136",
-   "Weight": "0.25",
-   "Market Value": "6118.32",
+   "Weight": "0.24",
+   "Market Value": "5810.34",
    "Shares Held": "400",
    "Asset Category": "Industrials"
   },
@@ -1336,53 +1345,44 @@
    "Name": "ABB Ltd",
    "Ticker": "ABBN.SW",
    "Identifier": "H0010V101",
-   "Weight": "0.24",
-   "Market Value": "5871.7",
+   "Weight": "0.23",
+   "Market Value": "5681.6",
    "Shares Held": "72",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Motor Oil (Hellas) Corinth Refineries S.A.",
-   "Ticker": "MOH.GA",
-   "Identifier": "X55904100",
-   "Weight": "0.24",
-   "Market Value": "6049.42",
-   "Shares Held": "100",
-   "Asset Category": "Energy"
   },
   {
    "Name": "BPER Banca SpA",
    "Ticker": "BPE.IM",
    "Identifier": "T1325T119",
    "Weight": "0.23",
-   "Market Value": "5754.16",
+   "Market Value": "5535.6",
    "Shares Held": "424",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Capgemini SE",
-   "Ticker": "CAP.FP",
-   "Identifier": "F4973Q101",
-   "Weight": "0.22",
-   "Market Value": "5383.82",
-   "Shares Held": "38",
-   "Asset Category": "Technology"
   },
   {
    "Name": "China Taiping Insurance Holdings Company Limited",
    "Ticker": "966.HK",
    "Identifier": "Y1456Z151",
    "Weight": "0.22",
-   "Market Value": "5599.73",
+   "Market Value": "5459.18",
    "Shares Held": "2600",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "Capgemini SE",
+   "Ticker": "CAP.FP",
+   "Identifier": "F4973Q101",
+   "Weight": "0.21",
+   "Market Value": "5113.36",
+   "Shares Held": "38",
+   "Asset Category": "Technology"
   },
   {
    "Name": "Sony Group Corp.",
    "Ticker": "6758.JP",
    "Identifier": "J76379106",
    "Weight": "0.21",
-   "Market Value": "5214.48",
+   "Market Value": "5055.5",
    "Shares Held": "200",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1391,7 +1391,7 @@
    "Ticker": "7270.JP",
    "Identifier": "J7676H100",
    "Weight": "0.21",
-   "Market Value": "5114.85",
+   "Market Value": "5029.92",
    "Shares Held": "300",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1400,34 +1400,34 @@
    "Ticker": "8473.JP",
    "Identifier": "J6991H100",
    "Weight": "0.2",
-   "Market Value": "4945.37",
+   "Market Value": "4845.84",
    "Shares Held": "300",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Alibaba Group Holding Limited",
-   "Ticker": "9988.HK",
-   "Identifier": "G01719114",
-   "Weight": "0.18",
-   "Market Value": "4384.12",
-   "Shares Held": "400",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Buzzi Unicem SpA",
    "Ticker": "BZU.IM",
    "Identifier": "T2320M109",
    "Weight": "0.18",
-   "Market Value": "4577.82",
+   "Market Value": "4360.12",
    "Shares Held": "94",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Alibaba Group Holding Limited",
+   "Ticker": "9988.HK",
+   "Identifier": "G01719114",
+   "Weight": "0.17",
+   "Market Value": "4245.52",
+   "Shares Held": "400",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Rockwool A/S (Class B)",
    "Ticker": "ROCKB.DC",
    "Identifier": "K8254S250",
    "Weight": "0.17",
-   "Market Value": "4355.49",
+   "Market Value": "4209.64",
    "Shares Held": "172",
    "Asset Category": "Industrials"
   },
@@ -1436,7 +1436,7 @@
    "Ticker": "5016.JP",
    "Identifier": "J2969E104",
    "Weight": "0.15",
-   "Market Value": "3701.34",
+   "Market Value": "3561.78",
    "Shares Held": "300",
    "Asset Category": "Basic Materials"
   },
@@ -1444,9 +1444,18 @@
    "Name": "Japanese Yen",
    "Ticker": "-",
    "Identifier": "$JPY",
-   "Weight": "0.11",
-   "Market Value": "2816.01",
-   "Shares Held": "453519",
+   "Weight": "0.07",
+   "Market Value": "1704.83",
+   "Shares Held": "275568",
+   "Asset Category": "Other"
+  },
+  {
+   "Name": "South Korean Won",
+   "Ticker": "-",
+   "Identifier": "$KRW",
+   "Weight": "0.03",
+   "Market Value": "778.96",
+   "Shares Held": "1037495",
    "Asset Category": "Other"
   },
   {
@@ -1454,7 +1463,7 @@
    "Ticker": "-",
    "Identifier": "$ILS",
    "Weight": "0.01",
-   "Market Value": "328.75",
+   "Market Value": "323.46",
    "Shares Held": "1075",
    "Asset Category": "Other"
   },
@@ -1463,7 +1472,7 @@
    "Ticker": "-",
    "Identifier": "$GBP",
    "Weight": "0.01",
-   "Market Value": "272.66",
+   "Market Value": "269.65",
    "Shares Held": "209",
    "Asset Category": "Other"
   },
@@ -1472,17 +1481,8 @@
    "Ticker": "-",
    "Identifier": "$SGD",
    "Weight": "0.01",
-   "Market Value": "130.05",
+   "Market Value": "129.46",
    "Shares Held": "168",
-   "Asset Category": "Other"
-  },
-  {
-   "Name": "South Korean Won",
-   "Ticker": "-",
-   "Identifier": "$KRW",
-   "Weight": "0.01",
-   "Market Value": "240.6",
-   "Shares Held": "317300",
    "Asset Category": "Other"
   },
   {
@@ -1495,5 +1495,5 @@
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-12-09"
+ "asOfDate": "2026-12-10"
 }

@@ -59,10 +59,10 @@
   "outstanding": 100002
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": null,
-  "dividendYieldBasis": null,
-  "dividendYieldKind": null,
+  "dividendYield": 0.8,
+  "dividendYieldText": "0.80%",
+  "dividendYieldBasis": "indicated",
+  "dividendYieldKind": "Indicated from the latest ordinary distribution per share x inferred payments per year / market price",
   "distributionRate": null,
   "distributionPerShare": null,
   "secYield": 0.89,
@@ -94,9 +94,9 @@
   }
  },
  "distributions": {
-  "frequency": null,
-  "latestAmount": null,
-  "latestExDate": null,
+  "frequency": "Annually",
+  "latestAmount": 0.1685,
+  "latestExDate": "2026-12-11",
   "headers": [
    "Ex-Date",
    "Record Date",
@@ -104,7 +104,15 @@
    "Distribution Amount",
    "Distribution Type"
   ],
-  "rows": [],
+  "rows": [
+   [
+    "2026-12-11",
+    "2026-12-11",
+    "2026-12-31",
+    "0.168500",
+    "Ordinary Distributions"
+   ]
+  ],
   "source": "First Trust official distribution history (ftportfolios.com EtfDividHistory.aspx, all listed years)"
  },
  "holdings": {
@@ -112,8 +120,8 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 77,
-  "asOfDate": "2026-12-09",
+  "totalRows": 81,
+  "asOfDate": "2026-12-10",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -125,10 +133,10 @@
   "asOfDate": "2026-12-10",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
- "holdingsCount": 77,
+ "holdingsCount": 81,
  "historyCount": 99,
- "distributionCount": 0,
+ "distributionCount": 1,
  "netAssets": 2099830,
- "dividendYield": null,
+ "dividendYield": 0.8,
  "secYield": 0.89
 }

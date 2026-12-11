@@ -95,8 +95,8 @@
  },
  "distributions": {
   "frequency": "Quarterly",
-  "latestAmount": 0.6729,
-  "latestExDate": "2026-09-24",
+  "latestAmount": 0.9105,
+  "latestExDate": "2026-12-11",
   "headers": [
    "Ex-Date",
    "Record Date",
@@ -105,6 +105,13 @@
    "Distribution Type"
   ],
   "rows": [
+   [
+    "2026-12-11",
+    "2026-12-11",
+    "2026-12-31",
+    "0.910500",
+    "Ordinary Distributions"
+   ],
    [
     "2026-09-24",
     "2026-09-24",
@@ -380,7 +387,7 @@
   ],
   "pageSize": 250,
   "totalRows": 147,
-  "asOfDate": "2026-12-09",
+  "asOfDate": "2026-12-10",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -396,7 +403,7 @@
  },
  "holdingsCount": 147,
  "historyCount": 2638,
- "distributionCount": 38,
+ "distributionCount": 39,
  "netAssets": 76130433,
  "dividendYield": 2.83,
  "secYield": 1.84
