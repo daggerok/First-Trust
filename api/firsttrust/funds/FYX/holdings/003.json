@@ -10,11 +10,29 @@
  ],
  "rows": [
   {
+   "Name": "CleanSpark, Inc.",
+   "Ticker": "CLSK",
+   "Identifier": "18452B209",
+   "Weight": "0.05",
+   "Market Value": "599571.36",
+   "Shares Held": "130768",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Corsair Gaming, Inc.",
+   "Ticker": "CRSR",
+   "Identifier": "22041X102",
+   "Weight": "0.05",
+   "Market Value": "692440.2",
+   "Shares Held": "62382",
+   "Asset Category": "Information Technology"
+  },
+  {
    "Name": "Dana Incorporated",
    "Ticker": "DAN",
    "Identifier": "235825205",
    "Weight": "0.05",
-   "Market Value": "598257.2",
+   "Market Value": "620460.56",
    "Shares Held": "30838",
    "Asset Category": "Consumer Discretionary"
   },
@@ -23,7 +41,7 @@
    "Ticker": "DIOD",
    "Identifier": "254543101",
    "Weight": "0.05",
-   "Market Value": "657012.51",
+   "Market Value": "677546.87",
    "Shares Held": "8701",
    "Asset Category": "Information Technology"
   },
@@ -32,7 +50,7 @@
    "Ticker": "IMNM",
    "Identifier": "45257U108",
    "Weight": "0.05",
-   "Market Value": "682793.44",
+   "Market Value": "642467.91",
    "Shares Held": "39151",
    "Asset Category": "Health Care"
   },
@@ -41,7 +59,7 @@
    "Ticker": "MBC",
    "Identifier": "57638P104",
    "Weight": "0.05",
-   "Market Value": "708608.23",
+   "Market Value": "703795.95",
    "Shares Held": "120307",
    "Asset Category": "Industrials"
   },
@@ -50,34 +68,16 @@
    "Ticker": "NEOG",
    "Identifier": "640491106",
    "Weight": "0.05",
-   "Market Value": "694774.08",
+   "Market Value": "669772.74",
    "Shares Held": "65793",
    "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Newmark Group, Inc. (Class A)",
-   "Ticker": "NMRK",
-   "Identifier": "65158N102",
-   "Weight": "0.05",
-   "Market Value": "710951.85",
-   "Shares Held": "68691",
-   "Asset Category": "Real Estate"
-  },
-  {
-   "Name": "Primoris Services Corporation",
-   "Ticker": "PRIM",
-   "Identifier": "74164F103",
-   "Weight": "0.05",
-   "Market Value": "714562.23",
-   "Shares Held": "11301",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "Rogers Corporation",
    "Ticker": "ROG",
    "Identifier": "775133101",
    "Weight": "0.05",
-   "Market Value": "631528.96",
+   "Market Value": "653544.96",
    "Shares Held": "5504",
    "Asset Category": "Information Technology"
   },
@@ -86,7 +86,7 @@
    "Ticker": "SHOO",
    "Identifier": "556269108",
    "Weight": "0.05",
-   "Market Value": "631639.8",
+   "Market Value": "609444",
    "Shares Held": "18810",
    "Asset Category": "Consumer Discretionary"
   },
@@ -95,34 +95,34 @@
    "Ticker": "TFIN",
    "Identifier": "89679E300",
    "Weight": "0.05",
-   "Market Value": "689406.18",
+   "Market Value": "693898.34",
    "Shares Held": "14038",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Ultra Clean Holdings, Inc.",
-   "Ticker": "UCTT",
-   "Identifier": "90385V107",
-   "Weight": "0.05",
-   "Market Value": "683771.07",
-   "Shares Held": "20777",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "Voyager Technologies, Inc. (Class A)",
    "Ticker": "VOYG",
    "Identifier": "92892B103",
    "Weight": "0.05",
-   "Market Value": "591321.6",
+   "Market Value": "594384",
    "Shares Held": "27840",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Zenas BioPharma, Inc.",
+   "Ticker": "ZBIO",
+   "Identifier": "98937L105",
+   "Weight": "0.05",
+   "Market Value": "710391.5",
+   "Shares Held": "31226",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "Ambiq Micro, Inc.",
    "Ticker": "AMBQ",
    "Identifier": "023193105",
    "Weight": "0.04",
-   "Market Value": "519238.62",
+   "Market Value": "516520.74",
    "Shares Held": "12354",
    "Asset Category": "Information Technology"
   },
@@ -131,7 +131,7 @@
    "Ticker": "CMPR",
    "Identifier": "G2143T103",
    "Weight": "0.04",
-   "Market Value": "548402.4",
+   "Market Value": "551023.2",
    "Shares Held": "10920",
    "Asset Category": "Industrials"
   },
@@ -140,7 +140,7 @@
    "Ticker": "HLIO",
    "Identifier": "42328H109",
    "Weight": "0.04",
-   "Market Value": "564200",
+   "Market Value": "578336",
    "Shares Held": "12400",
    "Asset Category": "Industrials"
   },
@@ -149,7 +149,7 @@
    "Ticker": "QUBT",
    "Identifier": "74766W108",
    "Weight": "0.04",
-   "Market Value": "550139.76",
+   "Market Value": "544159.98",
    "Shares Held": "99663",
    "Asset Category": "Information Technology"
   },
@@ -158,25 +158,16 @@
    "Ticker": "RXRX",
    "Identifier": "75629V104",
    "Weight": "0.04",
-   "Market Value": "578087.7",
+   "Market Value": "568911.69",
    "Shares Held": "203911",
    "Asset Category": "Health Care"
-  },
-  {
-   "Name": "RH",
-   "Ticker": "RH",
-   "Identifier": "74967X103",
-   "Weight": "0.04",
-   "Market Value": "576116.93",
-   "Shares Held": "6917",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "T1 Energy Inc.",
    "Ticker": "TE",
    "Identifier": "35834F104",
    "Weight": "0.04",
-   "Market Value": "488709.76",
+   "Market Value": "462528.88",
    "Shares Held": "436348",
    "Asset Category": "Information Technology"
   },
@@ -185,7 +176,7 @@
    "Ticker": "AMBA",
    "Identifier": "G037AX101",
    "Weight": "0.03",
-   "Market Value": "373505.45",
+   "Market Value": "375322.7",
    "Shares Held": "12115",
    "Asset Category": "Information Technology"
   },
@@ -194,7 +185,7 @@
    "Ticker": "FCEL",
    "Identifier": "35952H700",
    "Weight": "0.03",
-   "Market Value": "434930.72",
+   "Market Value": "409799.11",
    "Shares Held": "51289",
    "Asset Category": "Industrials"
   },
@@ -203,16 +194,25 @@
    "Ticker": "ICHR",
    "Identifier": "G4740B105",
    "Weight": "0.03",
-   "Market Value": "335288.19",
+   "Market Value": "351896.05",
    "Shares Held": "13613",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "RH",
+   "Ticker": "RH",
+   "Identifier": "74967X103",
+   "Weight": "0.03",
+   "Market Value": "445869.82",
+   "Shares Held": "6917",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "RUM Group Inc. (Class A)",
    "Ticker": "RUM",
    "Identifier": "78137L105",
    "Weight": "0.03",
-   "Market Value": "444466.05",
+   "Market Value": "447250.93",
    "Shares Held": "111395",
    "Asset Category": "Communication Services"
   },
@@ -221,7 +221,7 @@
    "Ticker": "SNDX",
    "Identifier": "87164F105",
    "Weight": "0.03",
-   "Market Value": "408297.34",
+   "Market Value": "406729.52",
    "Shares Held": "44794",
    "Asset Category": "Health Care"
   },
@@ -230,7 +230,7 @@
    "Ticker": "ASST",
    "Identifier": "862945300",
    "Weight": "0.02",
-   "Market Value": "267603.42",
+   "Market Value": "245696.88",
    "Shares Held": "28636",
    "Asset Category": "Health Care"
   },
@@ -239,10 +239,10 @@
    "Ticker": "DJT",
    "Identifier": "25400Q105",
    "Weight": "0.02",
-   "Market Value": "294661.01",
+   "Market Value": "295590.54",
    "Shares Held": "92953",
    "Asset Category": "Communication Services"
   }
  ],
- "asOfDate": "2026-12-10"
+ "asOfDate": "2026-12-11"
 }
