@@ -13,7 +13,7 @@
    "Name": "GNMA G2 788850, 6%, due 09/20/2066",
    "Ticker": "-",
    "Identifier": "3622AEWK8",
-   "Weight": "2.91",
+   "Weight": "2.9",
    "Market Value": "",
    "Shares Held": "192848047",
    "Asset Category": "-"
@@ -40,9 +40,9 @@
    "Name": "GNMA G2 788893, 5.50%, due 10/20/2066",
    "Ticker": "-",
    "Identifier": "3622AEXW1",
-   "Weight": "1.3",
+   "Weight": "1.28",
    "Market Value": "",
-   "Shares Held": "87981045",
+   "Shares Held": "86454692",
    "Asset Category": "-"
   },
   {
@@ -190,19 +190,19 @@
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Bill, 0%, due 02/11/2027",
+   "Name": "U.S. Treasury Note, 4.125%, due 11/15/2027",
    "Ticker": "-",
-   "Identifier": "912797WB9",
+   "Identifier": "91282CLX7",
    "Weight": "0.75",
    "Market Value": "",
    "Shares Held": "50000000",
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Note, 4.125%, due 11/15/2027",
+   "Name": "U.S. Treasury Bill, 0%, due 02/11/2027",
    "Ticker": "-",
-   "Identifier": "91282CLX7",
-   "Weight": "0.75",
+   "Identifier": "912797WB9",
+   "Weight": "0.74",
    "Market Value": "",
    "Shares Held": "50000000",
    "Asset Category": "-"
@@ -226,6 +226,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "U.S. Treasury Bond, 5%, due 05/15/2045",
+   "Ticker": "-",
+   "Identifier": "912810UL0",
+   "Weight": "0.73",
+   "Market Value": "",
+   "Shares Held": "50000000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "U.S. Treasury Bill, 0%, due 11/26/2027",
    "Ticker": "-",
    "Identifier": "912797XC6",
@@ -235,19 +244,10 @@
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Bond, 5%, due 05/15/2045",
-   "Ticker": "-",
-   "Identifier": "912810UL0",
-   "Weight": "0.72",
-   "Market Value": "",
-   "Shares Held": "50000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bond, 5%, due 05/15/2046",
    "Ticker": "-",
    "Identifier": "912810UV8",
-   "Weight": "0.71",
+   "Weight": "0.72",
    "Market Value": "",
    "Shares Held": "49500000",
    "Asset Category": "-"
@@ -307,15 +307,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Bill, 0%, due 02/23/2027",
-   "Ticker": "-",
-   "Identifier": "912797XA0",
-   "Weight": "0.6",
-   "Market Value": "",
-   "Shares Held": "40000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bill, 0%, due 12/15/2026",
    "Ticker": "-",
    "Identifier": "912797WF0",
@@ -334,21 +325,30 @@
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Bill, 0%, due 03/18/2027",
+   "Name": "Fannie Mae FN AL9394, 3%, due 11/01/2046",
    "Ticker": "-",
-   "Identifier": "912797UD7",
+   "Identifier": "3138ERNL0",
+   "Weight": "0.59",
+   "Market Value": "",
+   "Shares Held": "45374849",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "U.S. Treasury Bill, 0%, due 02/23/2027",
+   "Ticker": "-",
+   "Identifier": "912797XA0",
    "Weight": "0.59",
    "Market Value": "",
    "Shares Held": "40000000",
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae FN AL9394, 3%, due 11/01/2046",
+   "Name": "U.S. Treasury Bill, 0%, due 03/18/2027",
    "Ticker": "-",
-   "Identifier": "3138ERNL0",
-   "Weight": "0.58",
+   "Identifier": "912797UD7",
+   "Weight": "0.59",
    "Market Value": "",
-   "Shares Held": "45374849",
+   "Shares Held": "40000000",
    "Asset Category": "-"
   },
   {
@@ -361,21 +361,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Fannie Mae FN FA1024, 2.50%, due 05/01/2051",
+   "Ticker": "-",
+   "Identifier": "3140W1D67",
+   "Weight": "0.55",
+   "Market Value": "",
+   "Shares Held": "44824031",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Fannie Mae FN FS8780, 3%, due 07/01/2050",
    "Ticker": "-",
    "Identifier": "3140XQXJ1",
    "Weight": "0.55",
    "Market Value": "",
    "Shares Held": "42447729",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae FN FA1024, 2.50%, due 05/01/2051",
-   "Ticker": "-",
-   "Identifier": "3140W1D67",
-   "Weight": "0.54",
-   "Market Value": "",
-   "Shares Held": "44824031",
    "Asset Category": "-"
   },
   {
@@ -418,9 +418,18 @@
    "Name": "Freddie Mac Series 5221, Class YC, 4%, due 05/25/2052",
    "Ticker": "-",
    "Identifier": "3137H7EX7",
-   "Weight": "0.45",
+   "Weight": "0.46",
    "Market Value": "",
    "Shares Held": "33673000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae Series 2022-66, Class CF, Variable rate, due 10/25/2052",
+   "Ticker": "-",
+   "Identifier": "3136BN6P6",
+   "Weight": "0.45",
+   "Market Value": "",
+   "Shares Held": "30589547",
    "Asset Category": "-"
   },
   {
@@ -460,15 +469,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae Series 2022-66, Class CF, Variable rate, due 10/25/2052",
-   "Ticker": "-",
-   "Identifier": "3136BN6P6",
-   "Weight": "0.44",
-   "Market Value": "",
-   "Shares Held": "30589547",
-   "Asset Category": "-"
-  },
-  {
    "Name": "GNMA Series 2022-63, Class AZ, 3%, due 08/20/2051",
    "Ticker": "-",
    "Identifier": "38383RAN7",
@@ -484,6 +484,15 @@
    "Weight": "0.43",
    "Market Value": "",
    "Shares Held": "30000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae FN 310242, 3%, due 12/01/2046",
+   "Ticker": "-",
+   "Identifier": "31374CS72",
+   "Weight": "0.42",
+   "Market Value": "",
+   "Shares Held": "31596129",
    "Asset Category": "-"
   },
   {
@@ -511,15 +520,6 @@
    "Weight": "0.42",
    "Market Value": "",
    "Shares Held": "59000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae FN 310242, 3%, due 12/01/2046",
-   "Ticker": "-",
-   "Identifier": "31374CS72",
-   "Weight": "0.41",
-   "Market Value": "",
-   "Shares Held": "31596129",
    "Asset Category": "-"
   },
   {
@@ -613,12 +613,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA Series MES-3575, Class FA05, Variable rate, due 06/01/2066",
+   "Name": "GNMA Series 2025-131, Class ST, Variable rate, due 08/20/2055",
    "Ticker": "-",
-   "Identifier": "BCCJMMPZ2",
+   "Identifier": "38381QSW2",
    "Weight": "0.38",
    "Market Value": "",
-   "Shares Held": "25000000",
+   "Shares Held": "29774298",
    "Asset Category": "-"
   },
   {
@@ -628,6 +628,15 @@
    "Weight": "0.37",
    "Market Value": "",
    "Shares Held": "24564000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae or Freddie Mac TBA, 6%, due 07/01/2056",
+   "Ticker": "-",
+   "Identifier": "01F060626",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "25000000",
    "Asset Category": "-"
   },
   {
@@ -658,21 +667,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA Series 2025-131, Class ST, Variable rate, due 08/20/2055",
-   "Ticker": "-",
-   "Identifier": "38381QSW2",
-   "Weight": "0.37",
-   "Market Value": "",
-   "Shares Held": "29774298",
-   "Asset Category": "-"
-  },
-  {
    "Name": "GNMA Series 2026-2, Class AF, Variable rate, due 01/20/2056",
    "Ticker": "-",
    "Identifier": "38385LKF4",
    "Weight": "0.37",
    "Market Value": "",
    "Shares Held": "25568396",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA Series MES-3575, Class FA05, Variable rate, due 06/01/2066",
+   "Ticker": "-",
+   "Identifier": "BCCJMMPZ2",
+   "Weight": "0.37",
+   "Market Value": "",
+   "Shares Held": "25000000",
    "Asset Category": "-"
   },
   {
@@ -910,15 +919,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Bill, 0%, due 01/21/2027",
-   "Ticker": "-",
-   "Identifier": "912797TM9",
-   "Weight": "0.3",
-   "Market Value": "",
-   "Shares Held": "20000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bill, 0%, due 01/26/2027",
    "Ticker": "-",
    "Identifier": "912797WR4",
@@ -1054,12 +1054,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA Series 2023-65, Class YF, Variable rate, due 05/20/2053",
+   "Name": "Freddie Mac Series 5251, Class PO, 0%, due 08/25/2052",
    "Ticker": "-",
-   "Identifier": "38384AE74",
+   "Identifier": "3137H8JY8",
    "Weight": "0.26",
    "Market Value": "",
-   "Shares Held": "17182875",
+   "Shares Held": "24358196",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA GN DO5687, 5.72%, due 06/15/2053",
+   "Ticker": "-",
+   "Identifier": "3618V2J81",
+   "Weight": "0.26",
+   "Market Value": "",
+   "Shares Held": "17071169",
    "Asset Category": "-"
   },
   {
@@ -1108,15 +1117,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Freddie Mac Series 5251, Class PO, 0%, due 08/25/2052",
-   "Ticker": "-",
-   "Identifier": "3137H8JY8",
-   "Weight": "0.25",
-   "Market Value": "",
-   "Shares Held": "24358196",
-   "Asset Category": "-"
-  },
-  {
    "Name": "Freddie Mac Series 5508, Class FE, Variable rate, due 02/25/2055",
    "Ticker": "-",
    "Identifier": "3137HJGG6",
@@ -1126,21 +1126,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Freddie Mac Series 5644, Class FE, Variable rate, due 04/25/2056",
+   "Name": "GNMA Series 2023-65, Class YF, Variable rate, due 05/20/2053",
    "Ticker": "-",
-   "Identifier": "3137HR6F1",
+   "Identifier": "38384AE74",
    "Weight": "0.25",
    "Market Value": "",
-   "Shares Held": "16561169",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA GN DO5687, 5.72%, due 06/15/2053",
-   "Ticker": "-",
-   "Identifier": "3618V2J81",
-   "Weight": "0.25",
-   "Market Value": "",
-   "Shares Held": "16713043",
+   "Shares Held": "17182875",
    "Asset Category": "-"
   },
   {
@@ -1150,6 +1141,15 @@
    "Weight": "0.25",
    "Market Value": "",
    "Shares Held": "19196261",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "U.S. Treasury Bond, 0%, due 05/15/2034",
+   "Ticker": "-",
+   "Identifier": "9128337V6",
+   "Weight": "0.25",
+   "Market Value": "",
+   "Shares Held": "23400000",
    "Asset Category": "-"
   },
   {
@@ -1180,6 +1180,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Freddie Mac Series 5644, Class FE, Variable rate, due 04/25/2056",
+   "Ticker": "-",
+   "Identifier": "3137HR6F1",
+   "Weight": "0.24",
+   "Market Value": "",
+   "Shares Held": "16561169",
+   "Asset Category": "-"
+  },
+  {
    "Name": "GNMA G2 788185, 5.50%, due 09/20/2055",
    "Ticker": "-",
    "Identifier": "3622AD6W3",
@@ -1195,6 +1204,15 @@
    "Weight": "0.24",
    "Market Value": "",
    "Shares Held": "18377902",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA Series 2026-197, Class SK, Variable rate, due 11/20/2056",
+   "Ticker": "-",
+   "Identifier": "38386BTK5",
+   "Weight": "0.24",
+   "Market Value": "",
+   "Shares Held": "19000000",
    "Asset Category": "-"
   },
   {
@@ -1222,15 +1240,6 @@
    "Weight": "0.24",
    "Market Value": "",
    "Shares Held": "16300000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "U.S. Treasury Bond, 0%, due 05/15/2034",
-   "Ticker": "-",
-   "Identifier": "9128337V6",
-   "Weight": "0.24",
-   "Market Value": "",
-   "Shares Held": "23400000",
    "Asset Category": "-"
   },
   {
@@ -1285,15 +1294,6 @@
    "Weight": "0.23",
    "Market Value": "",
    "Shares Held": "17289566",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA Series 2026-197, Class SK, Variable rate, due 11/20/2056",
-   "Ticker": "-",
-   "Identifier": "38386BTK5",
-   "Weight": "0.23",
-   "Market Value": "",
-   "Shares Held": "19000000",
    "Asset Category": "-"
   },
   {
@@ -1639,6 +1639,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "U.S. Treasury Bond, 0%, due 02/15/2041",
+   "Ticker": "-",
+   "Identifier": "912834JP4",
+   "Weight": "0.19",
+   "Market Value": "",
+   "Shares Held": "25825000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Fannie Mae FN BM7079, 4%, due 10/01/2048",
    "Ticker": "-",
    "Identifier": "3140JB2M7",
@@ -1720,6 +1729,24 @@
    "Asset Category": "-"
   },
   {
+   "Name": "GNMA Series 2022-68, Class Z, 3.50%, due 04/20/2052",
+   "Ticker": "-",
+   "Identifier": "38383PN49",
+   "Weight": "0.18",
+   "Market Value": "",
+   "Shares Held": "14745518",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA Series 2022-90, Class KZ, 3%, due 04/20/2051",
+   "Ticker": "-",
+   "Identifier": "38383RC96",
+   "Weight": "0.18",
+   "Market Value": "",
+   "Shares Held": "15852597",
+   "Asset Category": "-"
+  },
+  {
    "Name": "GNMA TBA, 4%, due 07/01/2055",
    "Ticker": "-",
    "Identifier": "21H040616",
@@ -1744,15 +1771,6 @@
    "Weight": "0.18",
    "Market Value": "",
    "Shares Held": "12278140",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "U.S. Treasury Bond, 0%, due 02/15/2041",
-   "Ticker": "-",
-   "Identifier": "912834JP4",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "25825000",
    "Asset Category": "-"
   },
   {
@@ -1882,30 +1900,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA Series 2022-68, Class Z, 3.50%, due 04/20/2052",
-   "Ticker": "-",
-   "Identifier": "38383PN49",
-   "Weight": "0.17",
-   "Market Value": "",
-   "Shares Held": "14745518",
-   "Asset Category": "-"
-  },
-  {
    "Name": "GNMA Series 2022-69, Class QL, 3%, due 04/20/2052",
    "Ticker": "-",
    "Identifier": "38383P4G3",
    "Weight": "0.17",
    "Market Value": "",
    "Shares Held": "12991946",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA Series 2022-90, Class KZ, 3%, due 04/20/2051",
-   "Ticker": "-",
-   "Identifier": "38383RC96",
-   "Weight": "0.17",
-   "Market Value": "",
-   "Shares Held": "15852597",
    "Asset Category": "-"
   },
   {
@@ -1999,15 +1999,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Freddie Mac Multiclass Certificates Series 2020-RR06, Class BX, Variable rate, due 05/27/2033",
-   "Ticker": "-",
-   "Identifier": "3137FRV99",
-   "Weight": "0.16",
-   "Market Value": "",
-   "Shares Held": "150334000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "Freddie Mac Series 5225, Class HZ, 4%, due 08/25/2051",
    "Ticker": "-",
    "Identifier": "3137H7KJ1",
@@ -2098,6 +2089,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Freddie Mac Multiclass Certificates Series 2020-RR06, Class BX, Variable rate, due 05/27/2033",
+   "Ticker": "-",
+   "Identifier": "3137FRV99",
+   "Weight": "0.15",
+   "Market Value": "",
+   "Shares Held": "150334000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Freddie Mac Series 4798, Class GZ, 4%, due 06/15/2048",
    "Ticker": "-",
    "Identifier": "3137F5MU0",
@@ -2167,15 +2167,6 @@
    "Weight": "0.14",
    "Market Value": "",
    "Shares Held": "9913193",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "FannieMae Grantor Trust Series 2002-T8, Class A, Variable rate, due 07/25/2032",
-   "Ticker": "-",
-   "Identifier": "31392DSE3",
-   "Weight": "0.14",
-   "Market Value": "",
-   "Shares Held": "8836953",
    "Asset Category": "-"
   },
   {
@@ -2258,7 +2249,16 @@
    "Market Value": "",
    "Shares Held": "13500000",
    "Asset Category": "-"
+  },
+  {
+   "Name": "U.S. Treasury Bond, 0%, due 11/15/2041",
+   "Ticker": "-",
+   "Identifier": "912834KV9",
+   "Weight": "0.14",
+   "Market Value": "",
+   "Shares Held": "20000000",
+   "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-11"
+ "asOfDate": "2026-12-14"
 }
