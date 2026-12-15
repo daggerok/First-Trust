@@ -17,6 +17,7 @@ import {
   resolveYieldBasis, yieldBasisFromKind,
   CONTROL_NAMES, resolveControls, runtimeControls, isCertError, installSystemCa,
   type Fund, type YieldBasis,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // Fixtures below are trimmed verbatim fragments of the official ftportfolios.com pages (captured 2026-09-28).
@@ -209,6 +210,7 @@ describe('controls', () => {
     expect(() => resolveControls({}, [])).toThrow();
     expect(() => JSON.parse('{bad json')).toThrow();
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
