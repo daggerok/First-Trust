@@ -10,56 +10,56 @@
  ],
  "rows": [
   {
-   "Name": "International Business Machines Corporation",
-   "Ticker": "IBM",
-   "Identifier": "459200101",
-   "Weight": "4.53",
-   "Market Value": "132402977.25",
-   "Shares Held": "489023",
-   "Asset Category": "IT Services"
-  },
-  {
    "Name": "Everpure, Inc. (Class A)",
    "Ticker": "P",
    "Identifier": "74624M102",
-   "Weight": "4.51",
-   "Market Value": "131925525.18",
+   "Weight": "4.52",
+   "Market Value": "133242073.51",
    "Shares Held": "1230419",
    "Asset Category": "Technology Hardware, Storage & Peripherals"
+  },
+  {
+   "Name": "International Business Machines Corporation",
+   "Ticker": "IBM",
+   "Identifier": "459200101",
+   "Weight": "4.41",
+   "Market Value": "129904069.72",
+   "Shares Held": "489023",
+   "Asset Category": "IT Services"
   },
   {
    "Name": "Netskope, Inc. (Class A)",
    "Ticker": "NTSK",
    "Identifier": "64119N608",
-   "Weight": "4.19",
-   "Market Value": "122547285.79",
+   "Weight": "4.31",
+   "Market Value": "127178758.95",
    "Shares Held": "3735059",
    "Asset Category": "Software"
-  },
-  {
-   "Name": "Amazon.com, Inc.",
-   "Ticker": "AMZN",
-   "Identifier": "023135106",
-   "Weight": "3.81",
-   "Market Value": "111510319.2",
-   "Shares Held": "440265",
-   "Asset Category": "Broadline Retail"
   },
   {
    "Name": "Arista Networks, Inc.",
    "Ticker": "ANET",
    "Identifier": "040413205",
    "Weight": "3.78",
-   "Market Value": "110591878.13",
+   "Market Value": "111322416.88",
    "Shares Held": "584431",
    "Asset Category": "Communications Equipment"
+  },
+  {
+   "Name": "Amazon.com, Inc.",
+   "Ticker": "AMZN",
+   "Identifier": "023135106",
+   "Weight": "3.75",
+   "Market Value": "110449280.55",
+   "Shares Held": "440265",
+   "Asset Category": "Broadline Retail"
   },
   {
    "Name": "Microsoft Corporation",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "3.3",
-   "Market Value": "96534150.93",
+   "Weight": "3.23",
+   "Market Value": "95201759.16",
    "Shares Held": "225447",
    "Asset Category": "Software"
   },
@@ -67,17 +67,44 @@
    "Name": "Alphabet Inc. (Class A)",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "3.07",
-   "Market Value": "89846161.8",
+   "Weight": "3",
+   "Market Value": "88491341.4",
    "Shares Held": "337020",
    "Asset Category": "Interactive Media & Services"
+  },
+  {
+   "Name": "Cloudflare, Inc. (Class A)",
+   "Ticker": "NET",
+   "Identifier": "18915M107",
+   "Weight": "2.91",
+   "Market Value": "85847897.68",
+   "Shares Held": "249892",
+   "Asset Category": "IT Services"
+  },
+  {
+   "Name": "Oracle Corporation",
+   "Ticker": "ORCL",
+   "Identifier": "68389X105",
+   "Weight": "2.82",
+   "Market Value": "83075915.68",
+   "Shares Held": "766949",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "SentinelOne, Inc. (Class A)",
+   "Ticker": "S",
+   "Identifier": "81730H109",
+   "Weight": "2.79",
+   "Market Value": "82360061.34",
+   "Shares Held": "2587498",
+   "Asset Category": "Software"
   },
   {
    "Name": "Cisco Systems, Inc.",
    "Ticker": "CSCO",
    "Identifier": "17275R102",
-   "Weight": "2.81",
-   "Market Value": "82124159.61",
+   "Weight": "2.77",
+   "Market Value": "81730824.84",
    "Shares Held": "690061",
    "Asset Category": "Communications Equipment"
   },
@@ -85,98 +112,71 @@
    "Name": "Applovin Corp. (Class A)",
    "Ticker": "APP",
    "Identifier": "03831W108",
-   "Weight": "2.71",
-   "Market Value": "79149012.85",
+   "Weight": "2.69",
+   "Market Value": "79260792.3",
    "Shares Held": "183245",
    "Asset Category": "Media"
-  },
-  {
-   "Name": "SentinelOne, Inc. (Class A)",
-   "Ticker": "S",
-   "Identifier": "81730H109",
-   "Weight": "2.68",
-   "Market Value": "78478814.34",
-   "Shares Held": "2587498",
-   "Asset Category": "Software"
   },
   {
    "Name": "DigitalOcean Holdings, Inc.",
    "Ticker": "DOCN",
    "Identifier": "25402D102",
-   "Weight": "2.67",
-   "Market Value": "78060073.2",
+   "Weight": "2.6",
+   "Market Value": "76592895.12",
    "Shares Held": "1033224",
    "Asset Category": "IT Services"
-  },
-  {
-   "Name": "Cloudflare, Inc. (Class A)",
-   "Ticker": "NET",
-   "Identifier": "18915M107",
-   "Weight": "2.66",
-   "Market Value": "77851353.68",
-   "Shares Held": "249892",
-   "Asset Category": "IT Services"
-  },
-  {
-   "Name": "Akamai Technologies, Inc.",
-   "Ticker": "AKAM",
-   "Identifier": "00971T101",
-   "Weight": "2.61",
-   "Market Value": "76315242.96",
-   "Shares Held": "701943",
-   "Asset Category": "IT Services"
-  },
-  {
-   "Name": "Oracle Corporation",
-   "Ticker": "ORCL",
-   "Identifier": "68389X105",
-   "Weight": "2.59",
-   "Market Value": "75621171.4",
-   "Shares Held": "766949",
-   "Asset Category": "Software"
   },
   {
    "Name": "Nutanix, Inc. (Class A)",
    "Ticker": "NTNX",
    "Identifier": "67059N108",
-   "Weight": "2.54",
-   "Market Value": "74254640.88",
+   "Weight": "2.6",
+   "Market Value": "76756481.88",
    "Shares Held": "1667894",
    "Asset Category": "Software"
+  },
+  {
+   "Name": "Akamai Technologies, Inc.",
+   "Ticker": "AKAM",
+   "Identifier": "00971T101",
+   "Weight": "2.59",
+   "Market Value": "76462650.99",
+   "Shares Held": "701943",
+   "Asset Category": "IT Services"
   },
   {
    "Name": "Lumen Technologies, Inc.",
    "Ticker": "LUMN",
    "Identifier": "550241103",
-   "Weight": "2.28",
-   "Market Value": "66790615.62",
+   "Weight": "2.25",
+   "Market Value": "66409390.75",
    "Shares Held": "15248999",
    "Asset Category": "Diversified Telecommunication Services"
-  },
-  {
-   "Name": "Shopify Inc. (Class A)",
-   "Ticker": "SHOP",
-   "Identifier": "82509L107",
-   "Weight": "2.18",
-   "Market Value": "63726002.67",
-   "Shares Held": "388029",
-   "Asset Category": "IT Services"
   },
   {
    "Name": "Rubrik, Inc. (Class A)",
    "Ticker": "RBRK",
    "Identifier": "781154109",
-   "Weight": "2.09",
-   "Market Value": "61184823.7",
+   "Weight": "2.23",
+   "Market Value": "65628482.92",
    "Shares Held": "614614",
    "Asset Category": "Software"
+  },
+  {
+   "Name": "Shopify Inc. (Class A)",
+   "Ticker": "SHOP",
+   "Identifier": "82509L107",
+   "Weight": "2.22",
+   "Market Value": "65390647.08",
+   "Shares Held": "388029",
+   "Asset Category": "IT Services"
   },
   {
    "Name": "GitLab Inc. (Class A)",
    "Ticker": "GTLB",
    "Identifier": "37637K108",
-   "Weight": "1.99",
-   "Market Value": "58252809.23",
+   "Weight": "2.01",
+   "Market Value": "59162049.45",
    "Shares Held": "1228703",
    "Asset Category": "Software"
   },
@@ -184,8 +184,8 @@
    "Name": "RingCentral, Inc. (Class A)",
    "Ticker": "RNG",
    "Identifier": "76680R206",
-   "Weight": "1.9",
-   "Market Value": "55688886",
+   "Weight": "1.88",
+   "Market Value": "55524612",
    "Shares Held": "821370",
    "Asset Category": "Software"
   },
@@ -194,7 +194,7 @@
    "Ticker": "MDB",
    "Identifier": "60937P106",
    "Weight": "1.85",
-   "Market Value": "54103549.29",
+   "Market Value": "54416772.62",
    "Shares Held": "210217",
    "Asset Category": "IT Services"
   },
@@ -202,26 +202,26 @@
    "Name": "NetApp, Inc.",
    "Ticker": "NTAP",
    "Identifier": "64110D104",
-   "Weight": "1.74",
-   "Market Value": "50894029.47",
+   "Weight": "1.78",
+   "Market Value": "52369218.73",
    "Shares Held": "308617",
    "Asset Category": "Technology Hardware, Storage & Peripherals"
   },
   {
-   "Name": "Workiva Inc.",
-   "Ticker": "WK",
-   "Identifier": "98139A105",
-   "Weight": "1.56",
-   "Market Value": "45754155.97",
-   "Shares Held": "714797",
-   "Asset Category": "Software"
+   "Name": "Fastly, Inc. (Class A)",
+   "Ticker": "FSLY",
+   "Identifier": "31188V100",
+   "Weight": "1.6",
+   "Market Value": "47197280.79",
+   "Shares Held": "2509159",
+   "Asset Category": "IT Services"
   },
   {
    "Name": "Hewlett Packard Enterprise Company",
    "Ticker": "HPE",
    "Identifier": "42824C109",
-   "Weight": "1.55",
-   "Market Value": "45372620.75",
+   "Weight": "1.58",
+   "Market Value": "46675236.4",
    "Shares Held": "1094635",
    "Asset Category": "Technology Hardware, Storage & Peripherals"
   },
@@ -229,89 +229,89 @@
    "Name": "CoreWeave, Inc. (Class A)",
    "Ticker": "CRWV",
    "Identifier": "21873S108",
-   "Weight": "1.52",
-   "Market Value": "44402864.1",
+   "Weight": "1.57",
+   "Market Value": "46300230.48",
    "Shares Held": "1122702",
    "Asset Category": "IT Services"
   },
   {
-   "Name": "Fastly, Inc. (Class A)",
-   "Ticker": "FSLY",
-   "Identifier": "31188V100",
-   "Weight": "1.49",
-   "Market Value": "43433542.29",
-   "Shares Held": "2509159",
-   "Asset Category": "IT Services"
-  },
-  {
-   "Name": "ServiceTitan, Inc. (Class A)",
-   "Ticker": "TTAN",
-   "Identifier": "81764X103",
-   "Weight": "1.45",
-   "Market Value": "42257839.05",
-   "Shares Held": "583269",
+   "Name": "Workiva Inc.",
+   "Ticker": "WK",
+   "Identifier": "98139A105",
+   "Weight": "1.51",
+   "Market Value": "44488965.28",
+   "Shares Held": "714797",
    "Asset Category": "Software"
   },
   {
    "Name": "Twilio Inc. (Class A)",
    "Ticker": "TWLO",
    "Identifier": "90138F102",
-   "Weight": "1.41",
-   "Market Value": "41103389.08",
+   "Weight": "1.45",
+   "Market Value": "42872555.44",
    "Shares Held": "242684",
    "Asset Category": "IT Services"
   },
   {
-   "Name": "Adobe Incorporated",
-   "Ticker": "ADBE",
-   "Identifier": "00724F101",
-   "Weight": "1.37",
-   "Market Value": "40024058.58",
-   "Shares Held": "195306",
+   "Name": "ServiceTitan, Inc. (Class A)",
+   "Ticker": "TTAN",
+   "Identifier": "81764X103",
+   "Weight": "1.41",
+   "Market Value": "41604577.77",
+   "Shares Held": "583269",
    "Asset Category": "Software"
   },
   {
    "Name": "Appian Corporation",
    "Ticker": "APPN",
    "Identifier": "03782L101",
-   "Weight": "1.36",
-   "Market Value": "39756088.58",
+   "Weight": "1.32",
+   "Market Value": "39027928.94",
    "Shares Held": "713882",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Adobe Incorporated",
+   "Ticker": "ADBE",
+   "Identifier": "00724F101",
+   "Weight": "1.31",
+   "Market Value": "38694024.72",
+   "Shares Held": "195306",
    "Asset Category": "Software"
   },
   {
    "Name": "Dell Technologies Inc. (Class C)",
    "Ticker": "DELL",
    "Identifier": "24703L202",
-   "Weight": "1.28",
-   "Market Value": "37445694",
+   "Weight": "1.27",
+   "Market Value": "37406820",
    "Shares Held": "125400",
    "Asset Category": "Technology Hardware, Storage & Peripherals"
-  },
-  {
-   "Name": "HubSpot, Inc.",
-   "Ticker": "HUBS",
-   "Identifier": "443573100",
-   "Weight": "1.28",
-   "Market Value": "37512231.3",
-   "Shares Held": "218794",
-   "Asset Category": "Software"
   },
   {
    "Name": "Atlassian Corporation (Class A)",
    "Ticker": "TEAM",
    "Identifier": "049468101",
-   "Weight": "1.25",
-   "Market Value": "36553588.24",
+   "Weight": "1.23",
+   "Market Value": "36388667.12",
    "Shares Held": "294502",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "HubSpot, Inc.",
+   "Ticker": "HUBS",
+   "Identifier": "443573100",
+   "Weight": "1.21",
+   "Market Value": "35645918.48",
+   "Shares Held": "218794",
    "Asset Category": "Software"
   },
   {
    "Name": "Salesforce, Inc.",
    "Ticker": "CRM",
    "Identifier": "79466L302",
-   "Weight": "1.25",
-   "Market Value": "36525415.5",
+   "Weight": "1.21",
+   "Market Value": "35770482.9",
    "Shares Held": "222039",
    "Asset Category": "Software"
   },
@@ -319,8 +319,8 @@
    "Name": "Five9, Inc.",
    "Ticker": "FIVN",
    "Identifier": "338307101",
-   "Weight": "1.2",
-   "Market Value": "35044128.72",
+   "Weight": "1.19",
+   "Market Value": "35157816.08",
    "Shares Held": "1421092",
    "Asset Category": "Software"
   },
@@ -328,8 +328,8 @@
    "Name": "SAP SE (ADR)",
    "Ticker": "SAP",
    "Identifier": "803054204",
-   "Weight": "1.16",
-   "Market Value": "33835681.35",
+   "Weight": "1.14",
+   "Market Value": "33709692.84",
    "Shares Held": "172587",
    "Asset Category": "Software"
   },
@@ -337,35 +337,35 @@
    "Name": "ServiceNow, Inc.",
    "Ticker": "NOW",
    "Identifier": "81762P102",
-   "Weight": "1.03",
-   "Market Value": "30135569.97",
+   "Weight": "1.01",
+   "Market Value": "29857359.81",
    "Shares Held": "386403",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Zscaler, Inc.",
+   "Ticker": "ZS",
+   "Identifier": "98980G102",
+   "Weight": "0.89",
+   "Market Value": "26153523.36",
+   "Shares Held": "101182",
    "Asset Category": "Software"
   },
   {
    "Name": "Wix.com Ltd.",
    "Ticker": "WIX",
    "Identifier": "M98068105",
-   "Weight": "0.94",
-   "Market Value": "27586370.52",
+   "Weight": "0.87",
+   "Market Value": "25785005.58",
    "Shares Held": "431982",
    "Asset Category": "IT Services"
-  },
-  {
-   "Name": "Zscaler, Inc.",
-   "Ticker": "ZS",
-   "Identifier": "98980G102",
-   "Weight": "0.88",
-   "Market Value": "25670885.22",
-   "Shares Held": "101182",
-   "Asset Category": "Software"
   },
   {
    "Name": "Box, Inc. (Class A)",
    "Ticker": "BOX",
    "Identifier": "10316T104",
-   "Weight": "0.83",
-   "Market Value": "24170186.95",
+   "Weight": "0.81",
+   "Market Value": "23877182.7",
    "Shares Held": "532735",
    "Asset Category": "Software"
   },
@@ -374,7 +374,7 @@
    "Ticker": "QLYS",
    "Identifier": "74758T303",
    "Weight": "0.81",
-   "Market Value": "23802320.88",
+   "Market Value": "23742927.72",
    "Shares Held": "102402",
    "Asset Category": "Software"
   },
@@ -382,8 +382,8 @@
    "Name": "DocuSign, Inc.",
    "Ticker": "DOCU",
    "Identifier": "256163106",
-   "Weight": "0.79",
-   "Market Value": "23211821.7",
+   "Weight": "0.77",
+   "Market Value": "22745859.48",
    "Shares Held": "287631",
    "Asset Category": "Software"
   },
@@ -391,8 +391,8 @@
    "Name": "Palo Alto Networks, Inc.",
    "Ticker": "PANW",
    "Identifier": "697435105",
-   "Weight": "0.73",
-   "Market Value": "21455744.66",
+   "Weight": "0.74",
+   "Market Value": "21930122.48",
    "Shares Held": "49882",
    "Asset Category": "Software"
   },
@@ -400,8 +400,8 @@
    "Name": "Paylocity Holding Corporation",
    "Ticker": "PCTY",
    "Identifier": "70438V106",
-   "Weight": "0.72",
-   "Market Value": "20940923.38",
+   "Weight": "0.69",
+   "Market Value": "20363923.73",
    "Shares Held": "118969",
    "Asset Category": "Professional Services"
   },
@@ -409,8 +409,8 @@
    "Name": "The Trade Desk, Inc. (Class A)",
    "Ticker": "TTD",
    "Identifier": "88339J105",
-   "Weight": "0.69",
-   "Market Value": "20297731.44",
+   "Weight": "0.67",
+   "Market Value": "19658651.6",
    "Shares Held": "1389304",
    "Asset Category": "Media"
   },
@@ -418,17 +418,26 @@
    "Name": "Dropbox, Inc. (Class A)",
    "Ticker": "DBX",
    "Identifier": "26210C104",
-   "Weight": "0.68",
-   "Market Value": "19857548.88",
+   "Weight": "0.66",
+   "Market Value": "19554214.8",
    "Shares Held": "541668",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "CrowdStrike Holdings, Inc. (Class A)",
+   "Ticker": "CRWD",
+   "Identifier": "22788C105",
+   "Weight": "0.65",
+   "Market Value": "19123314.75",
+   "Shares Held": "82517",
    "Asset Category": "Software"
   },
   {
    "Name": "Blackbaud, Inc.",
    "Ticker": "BLKB",
    "Identifier": "09227Q100",
-   "Weight": "0.67",
-   "Market Value": "19675921.32",
+   "Weight": "0.64",
+   "Market Value": "18739917",
    "Shares Held": "396612",
    "Asset Category": "Software"
   },
@@ -436,71 +445,62 @@
    "Name": "Paycom Software, Inc.",
    "Ticker": "PAYC",
    "Identifier": "70432V102",
-   "Weight": "0.65",
-   "Market Value": "19053558",
+   "Weight": "0.64",
+   "Market Value": "19006522.02",
    "Shares Held": "79722",
    "Asset Category": "Professional Services"
-  },
-  {
-   "Name": "CrowdStrike Holdings, Inc. (Class A)",
-   "Ticker": "CRWD",
-   "Identifier": "22788C105",
-   "Weight": "0.64",
-   "Market Value": "18759414.78",
-   "Shares Held": "82517",
-   "Asset Category": "Software"
-  },
-  {
-   "Name": "Klaviyo, Inc. (Class A)",
-   "Ticker": "KVYO",
-   "Identifier": "49845K101",
-   "Weight": "0.62",
-   "Market Value": "18097987.08",
-   "Shares Held": "926202",
-   "Asset Category": "Software"
-  },
-  {
-   "Name": "Toast, Inc. (Class A)",
-   "Ticker": "TOST",
-   "Identifier": "888787108",
-   "Weight": "0.62",
-   "Market Value": "18144255.25",
-   "Shares Held": "559145",
-   "Asset Category": "Financial Services"
   },
   {
    "Name": "Veeva Systems Inc. (Class A)",
    "Ticker": "VEEV",
    "Identifier": "922475108",
-   "Weight": "0.61",
-   "Market Value": "17693476.8",
+   "Weight": "0.6",
+   "Market Value": "17546692.8",
    "Shares Held": "66720",
    "Asset Category": "Health Care Technology"
   },
   {
-   "Name": "Q2 Holdings, Inc.",
-   "Ticker": "QTWO",
-   "Identifier": "74736L109",
+   "Name": "Toast, Inc. (Class A)",
+   "Ticker": "TOST",
+   "Identifier": "888787108",
    "Weight": "0.59",
-   "Market Value": "17112357.3",
-   "Shares Held": "293070",
-   "Asset Category": "Software"
+   "Market Value": "17367043.7",
+   "Shares Held": "559145",
+   "Asset Category": "Financial Services"
   },
   {
    "Name": "Zoom Communications, Inc. (Class A)",
    "Ticker": "ZM",
    "Identifier": "98980L101",
    "Weight": "0.59",
-   "Market Value": "17121287.56",
+   "Market Value": "17491946.48",
    "Shares Held": "197159",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Klaviyo, Inc. (Class A)",
+   "Ticker": "KVYO",
+   "Identifier": "49845K101",
+   "Weight": "0.57",
+   "Market Value": "16764256.2",
+   "Shares Held": "926202",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Q2 Holdings, Inc.",
+   "Ticker": "QTWO",
+   "Identifier": "74736L109",
+   "Weight": "0.57",
+   "Market Value": "16716712.8",
+   "Shares Held": "293070",
    "Asset Category": "Software"
   },
   {
    "Name": "AppFolio, Inc. (Class A)",
    "Ticker": "APPF",
    "Identifier": "03783C100",
-   "Weight": "0.57",
-   "Market Value": "16563068.37",
+   "Weight": "0.55",
+   "Market Value": "16141483.71",
    "Shares Held": "81387",
    "Asset Category": "Software"
   },
@@ -509,26 +509,35 @@
    "Ticker": "SNOW",
    "Identifier": "833445109",
    "Weight": "0.55",
-   "Market Value": "15994087.2",
+   "Market Value": "16214358.16",
    "Shares Held": "57512",
    "Asset Category": "IT Services"
-  },
-  {
-   "Name": "Workday, Inc. (Class A)",
-   "Ticker": "WDAY",
-   "Identifier": "98138H101",
-   "Weight": "0.54",
-   "Market Value": "15749209.32",
-   "Shares Held": "96538",
-   "Asset Category": "Software"
   },
   {
    "Name": "Open Text Corporation",
    "Ticker": "OTEX",
    "Identifier": "683715106",
    "Weight": "0.53",
-   "Market Value": "15574718.67",
+   "Market Value": "15528843.21",
    "Shares Held": "764591",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Workday, Inc. (Class A)",
+   "Ticker": "WDAY",
+   "Identifier": "98138H101",
+   "Weight": "0.53",
+   "Market Value": "15563856.36",
+   "Shares Held": "96538",
+   "Asset Category": "Software"
+  },
+  {
+   "Name": "Datadog, Inc. (Class A)",
+   "Ticker": "DDOG",
+   "Identifier": "23804L103",
+   "Weight": "0.51",
+   "Market Value": "15039830.42",
+   "Shares Held": "80414",
    "Asset Category": "Software"
   },
   {
@@ -536,7 +545,7 @@
    "Ticker": "ESTC",
    "Identifier": "N14506104",
    "Weight": "0.51",
-   "Market Value": "14936376",
+   "Market Value": "15059478",
    "Shares Held": "195400",
    "Asset Category": "Software"
   },
@@ -544,8 +553,8 @@
    "Name": "Intuit Inc.",
    "Ticker": "INTU",
    "Identifier": "461202103",
-   "Weight": "0.5",
-   "Market Value": "14645259.06",
+   "Weight": "0.49",
+   "Market Value": "14482923",
    "Shares Held": "53051",
    "Asset Category": "Software"
   },
@@ -553,8 +562,8 @@
    "Name": "Asana, Inc. (Class A)",
    "Ticker": "ASAN",
    "Identifier": "04342Y104",
-   "Weight": "0.49",
-   "Market Value": "14230924.18",
+   "Weight": "0.47",
+   "Market Value": "13747890.2",
    "Shares Held": "1857823",
    "Asset Category": "Software"
   },
@@ -562,26 +571,17 @@
    "Name": "BlackLine, Inc.",
    "Ticker": "BL",
    "Identifier": "09239B109",
-   "Weight": "0.49",
-   "Market Value": "14189801.97",
+   "Weight": "0.46",
+   "Market Value": "13636095.79",
    "Shares Held": "573789",
-   "Asset Category": "Software"
-  },
-  {
-   "Name": "Datadog, Inc. (Class A)",
-   "Ticker": "DDOG",
-   "Identifier": "23804L103",
-   "Weight": "0.48",
-   "Market Value": "14152864",
-   "Shares Held": "80414",
    "Asset Category": "Software"
   },
   {
    "Name": "Figma, Inc. (Class A)",
    "Ticker": "FIG",
    "Identifier": "316841105",
-   "Weight": "0.36",
-   "Market Value": "10428555.52",
+   "Weight": "0.34",
+   "Market Value": "10123464.8",
    "Shares Held": "693388",
    "Asset Category": "Software"
   },
@@ -590,7 +590,7 @@
    "Ticker": "RXT",
    "Identifier": "750102105",
    "Weight": "0.16",
-   "Market Value": "4662261.6",
+   "Market Value": "4838196",
    "Shares Held": "2932240",
    "Asset Category": "IT Services"
   },
@@ -599,10 +599,10 @@
    "Ticker": "-",
    "Identifier": "$USD",
    "Weight": "0.1",
-   "Market Value": "2874066.18",
-   "Shares Held": "2874066",
+   "Market Value": "2874100.7",
+   "Shares Held": "2874101",
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-12-14"
+ "asOfDate": "2026-12-15"
 }

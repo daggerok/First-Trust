@@ -10,6 +10,15 @@
  ],
  "rows": [
   {
+   "Name": "GNMA TBA, 6.50%, due 04/01/2056",
+   "Ticker": "-",
+   "Identifier": "21H062628",
+   "Weight": "1.89",
+   "Market Value": "",
+   "Shares Held": "51741000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "GNMA G2 MA7366, 2%, due 05/20/2051",
    "Ticker": "-",
    "Identifier": "36179WFF0",
@@ -22,18 +31,9 @@
    "Name": "GNMA G2 788850, 6%, due 09/20/2066",
    "Ticker": "-",
    "Identifier": "3622AEWK8",
-   "Weight": "1.68",
+   "Weight": "1.67",
    "Market Value": "",
    "Shares Held": "46274978",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA TBA, 6.50%, due 04/01/2056",
-   "Ticker": "-",
-   "Identifier": "21H062628",
-   "Weight": "1.56",
-   "Market Value": "",
-   "Shares Held": "42850000",
    "Asset Category": "-"
   },
   {
@@ -46,12 +46,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA TBA, 6.50%, due 02/01/2056",
+   "Name": "U.S. Treasury Bill, 0%, due 12/24/2026",
    "Ticker": "-",
-   "Identifier": "21H062610",
-   "Weight": "1.22",
+   "Identifier": "912797TC1",
+   "Weight": "1.08",
    "Market Value": "",
-   "Shares Held": "33435000",
+   "Shares Held": "30000000",
    "Asset Category": "-"
   },
   {
@@ -70,6 +70,15 @@
    "Weight": "0.97",
    "Market Value": "",
    "Shares Held": "27300000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA TBA, 6.50%, due 02/01/2056",
+   "Ticker": "-",
+   "Identifier": "21H062610",
+   "Weight": "0.9",
+   "Market Value": "",
+   "Shares Held": "24544000",
    "Asset Category": "-"
   },
   {
@@ -100,15 +109,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "U.S. Treasury Bill, 0%, due 12/24/2026",
-   "Ticker": "-",
-   "Identifier": "912797TC1",
-   "Weight": "0.72",
-   "Market Value": "",
-   "Shares Held": "20000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bond, 5.125%, due 08/15/2056",
    "Ticker": "-",
    "Identifier": "912810UW6",
@@ -130,7 +130,7 @@
    "Name": "U.S. Treasury Bond, 0%, due 11/15/2041",
    "Ticker": "-",
    "Identifier": "912834KV9",
-   "Weight": "0.69",
+   "Weight": "0.68",
    "Market Value": "",
    "Shares Held": "41500000",
    "Asset Category": "-"
@@ -199,15 +199,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae Series 2024-98, Class FG, Variable rate, due 11/25/2054",
-   "Ticker": "-",
-   "Identifier": "3136BUDS6",
-   "Weight": "0.56",
-   "Market Value": "",
-   "Shares Held": "15447603",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bond, 0%, due 05/15/2038",
    "Ticker": "-",
    "Identifier": "912834AE8",
@@ -223,6 +214,15 @@
    "Weight": "0.55",
    "Market Value": "",
    "Shares Held": "17477000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae Series 2024-98, Class FG, Variable rate, due 11/25/2054",
+   "Ticker": "-",
+   "Identifier": "3136BUDS6",
+   "Weight": "0.55",
+   "Market Value": "",
+   "Shares Held": "15447603",
    "Asset Category": "-"
   },
   {
@@ -343,21 +343,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "VISTRA OPERATIONS CO LLC 5.70%, due 12/30/2034",
-   "Ticker": "-",
-   "Identifier": "92840VAU6",
-   "Weight": "0.48",
-   "Market Value": "",
-   "Shares Held": "13500000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "U.S. Treasury Bond, 0%, due 02/15/2040",
    "Ticker": "-",
    "Identifier": "912834FB9",
    "Weight": "0.47",
    "Market Value": "",
    "Shares Held": "25700000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "VISTRA OPERATIONS CO LLC 5.70%, due 12/30/2034",
+   "Ticker": "-",
+   "Identifier": "92840VAU6",
+   "Weight": "0.47",
+   "Market Value": "",
+   "Shares Held": "13500000",
    "Asset Category": "-"
   },
   {
@@ -379,21 +379,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae Series 2022-66, Class CF, Variable rate, due 10/25/2052",
-   "Ticker": "-",
-   "Identifier": "3136BN6P6",
-   "Weight": "0.44",
-   "Market Value": "",
-   "Shares Held": "12429107",
-   "Asset Category": "-"
-  },
-  {
    "Name": "BAXTER INTERNATIONAL INC 5.65%, due 12/15/2035",
    "Ticker": "-",
    "Identifier": "071813DE6",
    "Weight": "0.43",
    "Market Value": "",
    "Shares Held": "12252000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae Series 2022-66, Class CF, Variable rate, due 10/25/2052",
+   "Ticker": "-",
+   "Identifier": "3136BN6P6",
+   "Weight": "0.43",
+   "Market Value": "",
+   "Shares Held": "12429107",
    "Asset Category": "-"
   },
   {
@@ -439,6 +439,15 @@
    "Weight": "0.4",
    "Market Value": "",
    "Shares Held": "11202299",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "HUNTINGTON BANCSHARES Variable rate, due 02/02/2035",
+   "Ticker": "-",
+   "Identifier": "446150BD5",
+   "Weight": "0.4",
+   "Market Value": "",
+   "Shares Held": "11500000",
    "Asset Category": "-"
   },
   {
@@ -550,27 +559,9 @@
    "Asset Category": "-"
   },
   {
-   "Name": "UNITED RENTALS (NORTH AMERICA) 6.20%, due 10/15/2036",
-   "Ticker": "-",
-   "Identifier": "911365BV5",
-   "Weight": "0.36",
-   "Market Value": "",
-   "Shares Held": "10000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "ABC SUPPLY CO INC 4%, due 01/15/2028",
    "Ticker": "-",
    "Identifier": "024747AF4",
-   "Weight": "0.35",
-   "Market Value": "",
-   "Shares Held": "10000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "U.S. Treasury Bill, 0%, due 11/26/2027",
-   "Ticker": "-",
-   "Identifier": "912797XC6",
    "Weight": "0.35",
    "Market Value": "",
    "Shares Held": "10000000",
@@ -592,6 +583,15 @@
    "Weight": "0.34",
    "Market Value": "",
    "Shares Held": "9140000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "U.S. Treasury Bill, 0%, due 11/26/2027",
+   "Ticker": "-",
+   "Identifier": "912797XC6",
+   "Weight": "0.34",
+   "Market Value": "",
+   "Shares Held": "10000000",
    "Asset Category": "-"
   },
   {
@@ -640,24 +640,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Freddie Mac - SCRT Series 2018-4, Class MA, 3.50%, due 03/25/2058",
-   "Ticker": "-",
-   "Identifier": "35563PHF9",
-   "Weight": "0.31",
-   "Market Value": "",
-   "Shares Held": "8972322",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GCAT Series 2025-INV5, Class A28, Variable rate, due 12/25/2055",
-   "Ticker": "-",
-   "Identifier": "36173VBA3",
-   "Weight": "0.31",
-   "Market Value": "",
-   "Shares Held": "8536517",
-   "Asset Category": "-"
-  },
-  {
    "Name": "CEMEX SAB DE CV 3.875%, due 07/11/2031",
    "Ticker": "-",
    "Identifier": "151290BZ5",
@@ -676,12 +658,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "NRG ENERGY INC 4.734%, due 10/15/2030",
+   "Name": "Freddie Mac - SCRT Series 2018-4, Class MA, 3.50%, due 03/25/2058",
    "Ticker": "-",
-   "Identifier": "629377DA7",
+   "Identifier": "35563PHF9",
    "Weight": "0.3",
    "Market Value": "",
-   "Shares Held": "8500000",
+   "Shares Held": "8972322",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GCAT Series 2025-INV5, Class A28, Variable rate, due 12/25/2055",
+   "Ticker": "-",
+   "Identifier": "36173VBA3",
+   "Weight": "0.3",
+   "Market Value": "",
+   "Shares Held": "8536517",
    "Asset Category": "-"
   },
   {
@@ -709,6 +700,15 @@
    "Weight": "0.29",
    "Market Value": "",
    "Shares Held": "8000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "NRG ENERGY INC 4.734%, due 10/15/2030",
+   "Ticker": "-",
+   "Identifier": "629377DA7",
+   "Weight": "0.29",
+   "Market Value": "",
+   "Shares Held": "8500000",
    "Asset Category": "-"
   },
   {
@@ -910,6 +910,24 @@
    "Asset Category": "-"
   },
   {
+   "Name": "GNMA Series 2026-197, Class SK, Variable rate, due 11/20/2056",
+   "Ticker": "-",
+   "Identifier": "38386BTK5",
+   "Weight": "0.26",
+   "Market Value": "",
+   "Shares Held": "8000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA Series 2026-197, Class SQ, Variable rate, due 11/20/2056",
+   "Ticker": "-",
+   "Identifier": "38386BTM1",
+   "Weight": "0.26",
+   "Market Value": "",
+   "Shares Held": "8125000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "HEICO CORP 5.40%, due 08/01/2036",
    "Ticker": "-",
    "Identifier": "422806AD1",
@@ -1027,6 +1045,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "GNMA Series 2026-198, Class NS, Variable rate, due 11/20/2056",
+   "Ticker": "-",
+   "Identifier": "38386CEE3",
+   "Weight": "0.25",
+   "Market Value": "",
+   "Shares Held": "7850000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "JP Morgan Mortgage Trust Series 2026-LTV1, Class A1, Variable rate, due 09/25/2056",
    "Ticker": "-",
    "Identifier": "46660YAC3",
@@ -1117,33 +1144,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA Series 2026-197, Class SK, Variable rate, due 11/20/2056",
-   "Ticker": "-",
-   "Identifier": "38386BTK5",
-   "Weight": "0.24",
-   "Market Value": "",
-   "Shares Held": "8000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA Series 2026-197, Class SQ, Variable rate, due 11/20/2056",
-   "Ticker": "-",
-   "Identifier": "38386BTM1",
-   "Weight": "0.24",
-   "Market Value": "",
-   "Shares Held": "8125000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA Series 2026-198, Class NS, Variable rate, due 11/20/2056",
-   "Ticker": "-",
-   "Identifier": "38386CEE3",
-   "Weight": "0.24",
-   "Market Value": "",
-   "Shares Held": "7850000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "GOLDMAN SACHS GROUP INC Variable rate, due 04/20/2034",
    "Ticker": "-",
    "Identifier": "38141GF25",
@@ -1231,15 +1231,6 @@
    "Weight": "0.23",
    "Market Value": "",
    "Shares Held": "9000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "HUNTINGTON BANCSHARES Variable rate, due 02/02/2035",
-   "Ticker": "-",
-   "Identifier": "446150BD5",
-   "Weight": "0.23",
-   "Market Value": "",
-   "Shares Held": "6500000",
    "Asset Category": "-"
   },
   {
@@ -1339,15 +1330,6 @@
    "Weight": "0.22",
    "Market Value": "",
    "Shares Held": "7267102",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "ICON INVESTMENTS SIX DAC 5.995%, due 08/13/2036",
-   "Ticker": "-",
-   "Identifier": "45115AAH7",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "6000000",
    "Asset Category": "-"
   },
   {
@@ -1459,6 +1441,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "ICON INVESTMENTS SIX DAC 5.995%, due 08/13/2036",
+   "Ticker": "-",
+   "Identifier": "45115AAH7",
+   "Weight": "0.21",
+   "Market Value": "",
+   "Shares Held": "6000000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "NEW JERSEY ST TRANSPRTN TRUST FUND AUTH 5%, due 06/15/2050",
    "Ticker": "-",
    "Identifier": "64613CHQ4",
@@ -1510,15 +1501,6 @@
    "Weight": "0.2",
    "Market Value": "",
    "Shares Held": "6000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "MIDAMERICAN ENERGY CO 5.50%, due 11/15/2056",
-   "Ticker": "-",
-   "Identifier": "595620BA2",
-   "Weight": "0.2",
-   "Market Value": "",
-   "Shares Held": "5963000",
    "Asset Category": "-"
   },
   {
@@ -1594,6 +1576,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "MIDAMERICAN ENERGY CO 5.50%, due 11/15/2056",
+   "Ticker": "-",
+   "Identifier": "595620BA2",
+   "Weight": "0.19",
+   "Market Value": "",
+   "Shares Held": "5963000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "Preston Ridge Partners Mortgage Trust Series 2026-NQM1, Class A1, Variable rate, due 02/25/2071",
    "Ticker": "-",
    "Identifier": "74391DAC7",
@@ -1645,15 +1636,6 @@
    "Weight": "0.18",
    "Market Value": "",
    "Shares Held": "5223279",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae Series 2025-101, Class CZ, 3%, due 07/25/2051",
-   "Ticker": "-",
-   "Identifier": "3136BYBN1",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "8139019",
    "Asset Category": "-"
   },
   {
@@ -1774,6 +1756,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "UNITED RENTALS (NORTH AMERICA) 6.20%, due 10/15/2036",
+   "Ticker": "-",
+   "Identifier": "911365BV5",
+   "Weight": "0.18",
+   "Market Value": "",
+   "Shares Held": "5000000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "BROWN & BROWN INC 6.25%, due 06/23/2055",
    "Ticker": "-",
    "Identifier": "115236AN1",
@@ -1807,6 +1798,15 @@
    "Weight": "0.17",
    "Market Value": "",
    "Shares Held": "6349496",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae Series 2025-101, Class CZ, 3%, due 07/25/2051",
+   "Ticker": "-",
+   "Identifier": "3136BYBN1",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "8139019",
    "Asset Category": "-"
   },
   {
@@ -1999,15 +1999,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Gracie Point International Funding Series 2025-1A, Class A, Variable rate, due 08/15/2028",
-   "Ticker": "-",
-   "Identifier": "38411WAA0",
-   "Weight": "0.16",
-   "Market Value": "",
-   "Shares Held": "4296000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "HUNTINGTON INGALLS INDUSTRIES 5.749%, due 01/15/2035",
    "Ticker": "-",
    "Identifier": "446413BB1",
@@ -2130,7 +2121,7 @@
    "Identifier": "37441HAA9",
    "Weight": "0.15",
    "Market Value": "",
-   "Shares Held": "4231479",
+   "Shares Held": "4227791",
    "Asset Category": "-"
   },
   {
@@ -2140,6 +2131,15 @@
    "Weight": "0.15",
    "Market Value": "",
    "Shares Held": "4596330",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Gracie Point International Funding Series 2025-1A, Class A, Variable rate, due 08/15/2028",
+   "Ticker": "-",
+   "Identifier": "38411WAA0",
+   "Weight": "0.15",
+   "Market Value": "",
+   "Shares Held": "4296000",
    "Asset Category": "-"
   },
   {
@@ -2260,5 +2260,5 @@
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-14"
+ "asOfDate": "2026-12-15"
 }
