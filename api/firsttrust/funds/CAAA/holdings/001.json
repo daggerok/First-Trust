@@ -10,12 +10,12 @@
  ],
  "rows": [
   {
-   "Name": "US Dollar",
+   "Name": "U.S. Treasury Bill, 0%, due 01/12/2027",
    "Ticker": "-",
-   "Identifier": "$USD",
-   "Weight": "2.94",
+   "Identifier": "912797WP8",
+   "Weight": "2.88",
    "Market Value": "",
-   "Shares Held": "1020606",
+   "Shares Held": "1000000",
    "Asset Category": "-"
   },
   {
@@ -67,7 +67,7 @@
    "Name": "SWCH Commercial Mortgage Trust Series 2025-DATA, Class A, Variable rate, due 02/15/2042",
    "Ticker": "-",
    "Identifier": "78489CAA7",
-   "Weight": "1.55",
+   "Weight": "1.56",
    "Market Value": "",
    "Shares Held": "555000",
    "Asset Category": "-"
@@ -100,18 +100,18 @@
    "Asset Category": "-"
   },
   {
-   "Name": "NY Commercial Mortgage Trust Series 2025-299P, Class A, Variable rate, due 02/10/2035",
+   "Name": "JP Morgan Chase Commercial Mortgage Sec Trust Series 2025-PHNY, Class A, Variable rate, due 01/15/2041",
    "Ticker": "-",
-   "Identifier": "62957FAA7",
-   "Weight": "1.45",
+   "Identifier": "46592UAA8",
+   "Weight": "1.44",
    "Market Value": "",
    "Shares Held": "500000",
    "Asset Category": "-"
   },
   {
-   "Name": "JP Morgan Chase Commercial Mortgage Sec Trust Series 2025-PHNY, Class A, Variable rate, due 01/15/2041",
+   "Name": "NY Commercial Mortgage Trust Series 2025-299P, Class A, Variable rate, due 02/10/2035",
    "Ticker": "-",
-   "Identifier": "46592UAA8",
+   "Identifier": "62957FAA7",
    "Weight": "1.44",
    "Market Value": "",
    "Shares Held": "500000",
@@ -265,7 +265,7 @@
    "Name": "BWAY Mortgage Trust Series 2025-1535, Class A, Variable rate, due 05/05/2030",
    "Ticker": "-",
    "Identifier": "12430BAA8",
-   "Weight": "1.18",
+   "Weight": "1.19",
    "Market Value": "",
    "Shares Held": "415000",
    "Asset Category": "-"
@@ -280,21 +280,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "BX Trust Series 2026-VLT10, Class A, Variable rate, due 06/13/2058",
-   "Ticker": "-",
-   "Identifier": "05620TAA3",
-   "Weight": "1.08",
-   "Market Value": "",
-   "Shares Held": "405000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "NYO Commercial Mortgage Trust Series 2021-1290, Class A, Variable rate, due 11/15/2038",
    "Ticker": "-",
    "Identifier": "62955HAA5",
    "Weight": "1.08",
    "Market Value": "",
    "Shares Held": "375000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "BX Trust Series 2026-VLT10, Class A, Variable rate, due 06/13/2058",
+   "Ticker": "-",
+   "Identifier": "05620TAA3",
+   "Weight": "1.07",
+   "Market Value": "",
+   "Shares Held": "405000",
    "Asset Category": "-"
   },
   {
@@ -514,21 +514,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "One New York Plaza Trust 2020-1NYP Series 2020-1NYP, Class A, Variable rate, due 01/15/2036",
-   "Ticker": "-",
-   "Identifier": "68249DAA7",
-   "Weight": "0.84",
-   "Market Value": "",
-   "Shares Held": "311490",
-   "Asset Category": "-"
-  },
-  {
    "Name": "SHOPS Trust Series 2026-CSTL, Class A, Variable rate, due 05/15/2039",
    "Ticker": "-",
    "Identifier": "82510YAA4",
    "Weight": "0.84",
    "Market Value": "",
    "Shares Held": "300000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "One New York Plaza Trust 2020-1NYP Series 2020-1NYP, Class A, Variable rate, due 01/15/2036",
+   "Ticker": "-",
+   "Identifier": "68249DAA7",
+   "Weight": "0.83",
+   "Market Value": "",
+   "Shares Held": "311490",
    "Asset Category": "-"
   },
   {
@@ -733,7 +733,7 @@
    "Name": "GNMA Series 2024-47, Class AI, 0.75%, due 06/16/2064",
    "Ticker": "-",
    "Identifier": "38381LAV4",
-   "Weight": "0.71",
+   "Weight": "0.7",
    "Market Value": "",
    "Shares Held": "4733084",
    "Asset Category": "-"
@@ -1000,6 +1000,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "0.01",
+   "Market Value": "",
+   "Shares Held": "3685",
+   "Asset Category": "-"
+  },
+  {
    "Name": "CFCRE Commercial Mortgage Trust Series 2017-C8, Class XA, Variable rate, due 06/15/2050",
    "Ticker": "-",
    "Identifier": "12532CBE4",
@@ -1014,7 +1023,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "20",
+   "Shares Held": "22",
    "Asset Category": "-"
   },
   {
@@ -1023,7 +1032,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "8",
+   "Shares Held": "9",
    "Asset Category": "-"
   },
   {
@@ -1045,5 +1054,5 @@
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-15"
+ "asOfDate": "2026-12-16"
 }
