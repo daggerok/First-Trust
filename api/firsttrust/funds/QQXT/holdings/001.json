@@ -10,11 +10,20 @@
  ],
  "rows": [
   {
+   "Name": "Moderna, Inc.",
+   "Ticker": "MRNA",
+   "Identifier": "60770K107",
+   "Weight": "2.56",
+   "Market Value": "3324314.7",
+   "Shares Held": "13734",
+   "Asset Category": "Health Care"
+  },
+  {
    "Name": "Regeneron Pharmaceuticals, Inc.",
    "Ticker": "REGN",
    "Identifier": "75886F107",
-   "Weight": "2.45",
-   "Market Value": "3119708.52",
+   "Weight": "2.41",
+   "Market Value": "3123369.72",
    "Shares Held": "3051",
    "Asset Category": "Health Care"
   },
@@ -22,26 +31,17 @@
    "Name": "IDEXX Laboratories, Inc.",
    "Ticker": "IDXX",
    "Identifier": "45168D104",
-   "Weight": "2.4",
-   "Market Value": "3061926.6",
+   "Weight": "2.39",
+   "Market Value": "3096222",
    "Shares Held": "4380",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Moderna, Inc.",
-   "Ticker": "MRNA",
-   "Identifier": "60770K107",
-   "Weight": "2.38",
-   "Market Value": "3032879.22",
-   "Shares Held": "13734",
    "Asset Category": "Health Care"
   },
   {
    "Name": "Marriott International, Inc.",
    "Ticker": "MAR",
    "Identifier": "571903202",
-   "Weight": "2.22",
-   "Market Value": "2823423.18",
+   "Weight": "2.19",
+   "Market Value": "2840901.48",
    "Shares Held": "7134",
    "Asset Category": "Consumer Discretionary"
   },
@@ -49,17 +49,35 @@
    "Name": "Walmart Inc.",
    "Ticker": "WMT",
    "Identifier": "931142103",
-   "Weight": "2.18",
-   "Market Value": "2776508.64",
+   "Weight": "2.15",
+   "Market Value": "2792549.76",
    "Shares Held": "23248",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Cisco Systems, Inc.",
+   "Ticker": "CSCO",
+   "Identifier": "17275R102",
+   "Weight": "2.13",
+   "Market Value": "2763104.52",
+   "Shares Held": "22066",
+   "Asset Category": "Telecommunications"
+  },
+  {
+   "Name": "Cintas Corporation",
+   "Ticker": "CTAS",
+   "Identifier": "172908105",
+   "Weight": "2.1",
+   "Market Value": "2723161.98",
+   "Shares Held": "12082",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Costco Wholesale Corporation",
    "Ticker": "COST",
    "Identifier": "22160K105",
-   "Weight": "2.11",
-   "Market Value": "2691882.56",
+   "Weight": "2.09",
+   "Market Value": "2708323.2",
    "Shares Held": "2656",
    "Asset Category": "Consumer Discretionary"
   },
@@ -67,26 +85,26 @@
    "Name": "Amgen Inc.",
    "Ticker": "AMGN",
    "Identifier": "031162100",
-   "Weight": "2.08",
-   "Market Value": "2647846.61",
+   "Weight": "2.06",
+   "Market Value": "2676428.45",
    "Shares Held": "5671",
    "Asset Category": "Health Care"
   },
   {
-   "Name": "Cisco Systems, Inc.",
-   "Ticker": "CSCO",
-   "Identifier": "17275R102",
-   "Weight": "2.08",
-   "Market Value": "2651229.9",
-   "Shares Held": "22066",
-   "Asset Category": "Telecommunications"
+   "Name": "Intuitive Surgical, Inc.",
+   "Ticker": "ISRG",
+   "Identifier": "46120E602",
+   "Weight": "2.05",
+   "Market Value": "2653713.18",
+   "Shares Held": "6469",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "Coca-Cola European Partners Plc",
    "Ticker": "CCEP",
    "Identifier": "G25839104",
-   "Weight": "2.08",
-   "Market Value": "2647235.3",
+   "Weight": "2.03",
+   "Market Value": "2637530.2",
    "Shares Held": "22570",
    "Asset Category": "Consumer Staples"
   },
@@ -94,89 +112,80 @@
    "Name": "GE HealthCare Technologies Inc.",
    "Ticker": "GEHC",
    "Identifier": "36266G107",
-   "Weight": "2.07",
-   "Market Value": "2641717.04",
+   "Weight": "2.03",
+   "Market Value": "2626314.44",
    "Shares Held": "34228",
    "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Intuitive Surgical, Inc.",
-   "Ticker": "ISRG",
-   "Identifier": "46120E602",
-   "Weight": "2.07",
-   "Market Value": "2633982.73",
-   "Shares Held": "6469",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Cintas Corporation",
-   "Ticker": "CTAS",
-   "Identifier": "172908105",
-   "Weight": "2.06",
-   "Market Value": "2628922.38",
-   "Shares Held": "12082",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Ferrovial NV",
-   "Ticker": "FER",
-   "Identifier": "N3168P101",
-   "Weight": "2.05",
-   "Market Value": "2606742.98",
-   "Shares Held": "42331",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "Automatic Data Processing, Inc.",
    "Ticker": "ADP",
    "Identifier": "053015103",
-   "Weight": "2.04",
-   "Market Value": "2597662.8",
+   "Weight": "2.01",
+   "Market Value": "2611465.2",
    "Shares Held": "8520",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Gilead Sciences, Inc.",
-   "Ticker": "GILD",
-   "Identifier": "375558103",
-   "Weight": "2.03",
-   "Market Value": "2586298.4",
-   "Shares Held": "16660",
-   "Asset Category": "Health Care"
   },
   {
    "Name": "Honeywell Aerospace Inc.",
    "Ticker": "HONA",
    "Identifier": "43849R105",
    "Weight": "2.01",
-   "Market Value": "2567121.6",
+   "Market Value": "2605825.85",
    "Shares Held": "15420",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Fastenal Company",
-   "Ticker": "FAST",
-   "Identifier": "311900104",
-   "Weight": "1.99",
-   "Market Value": "2533459.32",
-   "Shares Held": "49443",
-   "Asset Category": "Basic Materials"
   },
   {
    "Name": "Space Exploration Technologies Corp. (Class A)",
    "Ticker": "SPCX",
    "Identifier": "84615Q103",
-   "Weight": "1.96",
-   "Market Value": "2504336.52",
+   "Weight": "2",
+   "Market Value": "2592798.92",
    "Shares Held": "17012",
    "Asset Category": "Telecommunications"
+  },
+  {
+   "Name": "Gilead Sciences, Inc.",
+   "Ticker": "GILD",
+   "Identifier": "375558103",
+   "Weight": "1.99",
+   "Market Value": "2574969.6",
+   "Shares Held": "16660",
+   "Asset Category": "Health Care"
+  },
+  {
+   "Name": "Fastenal Company",
+   "Ticker": "FAST",
+   "Identifier": "311900104",
+   "Weight": "1.98",
+   "Market Value": "2563125.12",
+   "Shares Held": "49443",
+   "Asset Category": "Basic Materials"
+  },
+  {
+   "Name": "Ferrovial NV",
+   "Ticker": "FER",
+   "Identifier": "N3168P101",
+   "Weight": "1.96",
+   "Market Value": "2541976.55",
+   "Shares Held": "42331",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Honeywell International Inc.",
+   "Ticker": "HON",
+   "Identifier": "438516205",
+   "Weight": "1.95",
+   "Market Value": "2524634.03",
+   "Shares Held": "11418",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "PayPal Holdings, Inc.",
    "Ticker": "PYPL",
    "Identifier": "70450Y103",
-   "Weight": "1.95",
-   "Market Value": "2484598.98",
+   "Weight": "1.94",
+   "Market Value": "2510986.56",
    "Shares Held": "46294",
    "Asset Category": "Industrials"
   },
@@ -184,143 +193,125 @@
    "Name": "Keurig Dr Pepper Inc.",
    "Ticker": "KDP",
    "Identifier": "49271V100",
-   "Weight": "1.94",
-   "Market Value": "2474020.92",
+   "Weight": "1.93",
+   "Market Value": "2508456.72",
    "Shares Held": "76524",
    "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "Tesla, Inc.",
+   "Ticker": "TSLA",
+   "Identifier": "88160R101",
+   "Weight": "1.93",
+   "Market Value": "2497967.29",
+   "Shares Held": "6643",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Xcel Energy Inc.",
    "Ticker": "XEL",
    "Identifier": "98389B100",
-   "Weight": "1.94",
-   "Market Value": "2470583.7",
+   "Weight": "1.93",
+   "Market Value": "2498285.16",
    "Shares Held": "32211",
    "Asset Category": "Utilities"
-  },
-  {
-   "Name": "Honeywell International Inc.",
-   "Ticker": "HON",
-   "Identifier": "438516205",
-   "Weight": "1.93",
-   "Market Value": "2465602.92",
-   "Shares Held": "11418",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Mondelez International, Inc.",
-   "Ticker": "MDLZ",
-   "Identifier": "609207105",
-   "Weight": "1.93",
-   "Market Value": "2458472.61",
-   "Shares Held": "39279",
-   "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Copart, Inc.",
-   "Ticker": "CPRT",
-   "Identifier": "217204106",
-   "Weight": "1.91",
-   "Market Value": "2433246.96",
-   "Shares Held": "74094",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Linde Plc",
-   "Ticker": "LIN",
-   "Identifier": "G54950103",
-   "Weight": "1.91",
-   "Market Value": "2429791.8",
-   "Shares Held": "4980",
-   "Asset Category": "Basic Materials"
-  },
-  {
-   "Name": "Airbnb, Inc. (Class A)",
-   "Ticker": "ABNB",
-   "Identifier": "009066101",
-   "Weight": "1.9",
-   "Market Value": "2424668.47",
-   "Shares Held": "13307",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "American Electric Power Company, Inc.",
    "Ticker": "AEP",
    "Identifier": "025537101",
    "Weight": "1.9",
-   "Market Value": "2420148.42",
+   "Market Value": "2460175.56",
    "Shares Held": "19914",
    "Asset Category": "Utilities"
   },
   {
-   "Name": "Tesla, Inc.",
-   "Ticker": "TSLA",
-   "Identifier": "88160R101",
+   "Name": "Mondelez International, Inc.",
+   "Ticker": "MDLZ",
+   "Identifier": "609207105",
+   "Weight": "1.9",
+   "Market Value": "2459650.98",
+   "Shares Held": "39279",
+   "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "Linde Plc",
+   "Ticker": "LIN",
+   "Identifier": "G54950103",
    "Weight": "1.89",
-   "Market Value": "2415129.08",
-   "Shares Held": "6643",
+   "Market Value": "2451355.2",
+   "Shares Held": "4980",
+   "Asset Category": "Basic Materials"
+  },
+  {
+   "Name": "Amazon.com, Inc.",
+   "Ticker": "AMZN",
+   "Identifier": "023135106",
+   "Weight": "1.88",
+   "Market Value": "2434750.55",
+   "Shares Held": "9385",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Airbnb, Inc. (Class A)",
+   "Ticker": "ABNB",
+   "Identifier": "009066101",
+   "Weight": "1.87",
+   "Market Value": "2427862.15",
+   "Shares Held": "13307",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Copart, Inc.",
+   "Ticker": "CPRT",
+   "Identifier": "217204106",
+   "Weight": "1.86",
+   "Market Value": "2413241.58",
+   "Shares Held": "74094",
    "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Exelon Corporation",
    "Ticker": "EXC",
    "Identifier": "30161N101",
-   "Weight": "1.87",
-   "Market Value": "2386184.35",
+   "Weight": "1.86",
+   "Market Value": "2413509.2",
    "Shares Held": "55765",
    "Asset Category": "Utilities"
   },
   {
-   "Name": "PepsiCo, Inc.",
-   "Ticker": "PEP",
-   "Identifier": "713448108",
-   "Weight": "1.86",
-   "Market Value": "2370453.7",
-   "Shares Held": "17417",
-   "Asset Category": "Consumer Staples"
+   "Name": "Constellation Energy Corporation",
+   "Ticker": "CEG",
+   "Identifier": "21037T109",
+   "Weight": "1.84",
+   "Market Value": "2384662.91",
+   "Shares Held": "8897",
+   "Asset Category": "Utilities"
   },
   {
    "Name": "O'Reilly Automotive, Inc.",
    "Ticker": "ORLY",
    "Identifier": "67103H107",
-   "Weight": "1.85",
-   "Market Value": "2359208.15",
+   "Weight": "1.84",
+   "Market Value": "2391330.5",
    "Shares Held": "27455",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Amazon.com, Inc.",
-   "Ticker": "AMZN",
-   "Identifier": "023135106",
-   "Weight": "1.84",
-   "Market Value": "2348971.65",
-   "Shares Held": "9385",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Comcast Corporation (Class A)",
-   "Ticker": "CMCSA",
-   "Identifier": "20030N101",
-   "Weight": "1.84",
-   "Market Value": "2343711.33",
-   "Shares Held": "91587",
-   "Asset Category": "Telecommunications"
-  },
-  {
-   "Name": "Monster Beverage Corporation",
-   "Ticker": "MNST",
-   "Identifier": "61174X109",
-   "Weight": "1.84",
-   "Market Value": "2339058.02",
-   "Shares Held": "53233",
+   "Name": "PepsiCo, Inc.",
+   "Ticker": "PEP",
+   "Identifier": "713448108",
+   "Weight": "1.83",
+   "Market Value": "2376897.99",
+   "Shares Held": "17417",
    "Asset Category": "Consumer Staples"
   },
   {
    "Name": "Vertex Pharmaceuticals Incorporated",
    "Ticker": "VRTX",
    "Identifier": "92532F100",
-   "Weight": "1.82",
-   "Market Value": "2320026.72",
+   "Weight": "1.83",
+   "Market Value": "2371234.8",
    "Shares Held": "4488",
    "Asset Category": "Health Care"
   },
@@ -328,62 +319,80 @@
    "Name": "Starbucks Corporation",
    "Ticker": "SBUX",
    "Identifier": "855244109",
-   "Weight": "1.81",
-   "Market Value": "2308597.06",
+   "Weight": "1.82",
+   "Market Value": "2358389.88",
    "Shares Held": "22946",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Comcast Corporation (Class A)",
+   "Ticker": "CMCSA",
+   "Identifier": "20030N101",
+   "Weight": "1.8",
+   "Market Value": "2339131.98",
+   "Shares Held": "91587",
+   "Asset Category": "Telecommunications"
+  },
+  {
+   "Name": "Monster Beverage Corporation",
+   "Ticker": "MNST",
+   "Identifier": "61174X109",
+   "Weight": "1.8",
+   "Market Value": "2332137.73",
+   "Shares Held": "53233",
+   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "CSX Corporation",
    "Ticker": "CSX",
    "Identifier": "126408103",
-   "Weight": "1.78",
-   "Market Value": "2265853.9",
+   "Weight": "1.76",
+   "Market Value": "2284244",
    "Shares Held": "48395",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Constellation Energy Corporation",
-   "Ticker": "CEG",
-   "Identifier": "21037T109",
-   "Weight": "1.76",
-   "Market Value": "2242044",
-   "Shares Held": "8897",
-   "Asset Category": "Utilities"
   },
   {
    "Name": "Take-Two Interactive Software, Inc.",
    "Ticker": "TTWO",
    "Identifier": "874054109",
    "Weight": "1.76",
-   "Market Value": "2236933.26",
+   "Market Value": "2280322.53",
    "Shares Held": "11097",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Ross Stores, Inc.",
-   "Ticker": "ROST",
-   "Identifier": "778296103",
-   "Weight": "1.66",
-   "Market Value": "2117899.03",
-   "Shares Held": "10697",
-   "Asset Category": "Consumer Discretionary"
+   "Name": "Rocket Lab Corporation",
+   "Ticker": "RKLB",
+   "Identifier": "773121108",
+   "Weight": "1.67",
+   "Market Value": "2170176.75",
+   "Shares Held": "38241",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "DexCom, Inc.",
    "Ticker": "DXCM",
    "Identifier": "252131107",
-   "Weight": "1.64",
-   "Market Value": "2090420.15",
+   "Weight": "1.65",
+   "Market Value": "2134177.5",
    "Shares Held": "26845",
    "Asset Category": "Health Care"
+  },
+  {
+   "Name": "Ross Stores, Inc.",
+   "Ticker": "ROST",
+   "Identifier": "778296103",
+   "Weight": "1.64",
+   "Market Value": "2120252.37",
+   "Shares Held": "10697",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "T-Mobile US, Inc.",
    "Ticker": "TMUS",
    "Identifier": "872590104",
    "Weight": "1.64",
-   "Market Value": "2087186.29",
+   "Market Value": "2119834.56",
    "Shares Held": "13547",
    "Asset Category": "Telecommunications"
   },
@@ -391,54 +400,54 @@
    "Name": "Paychex, Inc.",
    "Ticker": "PAYX",
    "Identifier": "704326107",
-   "Weight": "1.61",
-   "Market Value": "2056574.61",
+   "Weight": "1.6",
+   "Market Value": "2070204.48",
    "Shares Held": "19197",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Rocket Lab Corporation",
-   "Ticker": "RKLB",
-   "Identifier": "773121108",
-   "Weight": "1.61",
-   "Market Value": "2056983.39",
-   "Shares Held": "38241",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "PACCAR Inc",
-   "Ticker": "PCAR",
-   "Identifier": "693718108",
-   "Weight": "1.59",
-   "Market Value": "2029757.51",
-   "Shares Held": "19693",
+   "Name": "Old Dominion Freight Line, Inc.",
+   "Ticker": "ODFL",
+   "Identifier": "679580100",
+   "Weight": "1.58",
+   "Market Value": "2049888",
+   "Shares Held": "12225",
    "Asset Category": "Industrials"
   },
   {
    "Name": "Diamondback Energy, Inc.",
    "Ticker": "FANG",
    "Identifier": "25278X109",
-   "Weight": "1.56",
-   "Market Value": "1982459.87",
+   "Weight": "1.57",
+   "Market Value": "2030012.57",
    "Shares Held": "12193",
    "Asset Category": "Energy"
   },
   {
-   "Name": "Old Dominion Freight Line, Inc.",
-   "Ticker": "ODFL",
-   "Identifier": "679580100",
-   "Weight": "1.56",
-   "Market Value": "1985584.5",
-   "Shares Held": "12225",
+   "Name": "PACCAR Inc",
+   "Ticker": "PCAR",
+   "Identifier": "693718108",
+   "Weight": "1.57",
+   "Market Value": "2033499.18",
+   "Shares Held": "19693",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Booking Holdings Inc.",
-   "Ticker": "BKNG",
-   "Identifier": "09857L108",
+   "Name": "Lumentum Holdings Inc.",
+   "Ticker": "LITE",
+   "Identifier": "55024U109",
+   "Weight": "1.44",
+   "Market Value": "1868150.82",
+   "Shares Held": "2671",
+   "Asset Category": "Telecommunications"
+  },
+  {
+   "Name": "MercadoLibre, Inc.",
+   "Ticker": "MELI",
+   "Identifier": "58733R102",
    "Weight": "1.41",
-   "Market Value": "1793693.02",
-   "Shares Held": "12278",
+   "Market Value": "1822548.52",
+   "Shares Held": "1261",
    "Asset Category": "Consumer Discretionary"
   },
   {
@@ -446,62 +455,53 @@
    "Ticker": "NFLX",
    "Identifier": "64110L106",
    "Weight": "1.41",
-   "Market Value": "1797476.4",
+   "Market Value": "1824016.32",
    "Shares Held": "30159",
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "MercadoLibre, Inc.",
-   "Ticker": "MELI",
-   "Identifier": "58733R102",
+   "Name": "Booking Holdings Inc.",
+   "Ticker": "BKNG",
+   "Identifier": "09857L108",
    "Weight": "1.4",
-   "Market Value": "1788577.18",
-   "Shares Held": "1261",
+   "Market Value": "1819722.38",
+   "Shares Held": "12278",
    "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Alnylam Pharmaceuticals, Inc.",
-   "Ticker": "ALNY",
-   "Identifier": "02043Q107",
-   "Weight": "1.36",
-   "Market Value": "1727568.6",
-   "Shares Held": "10155",
-   "Asset Category": "Health Care"
-  },
-  {
-   "Name": "Baker Hughes Company (Class A)",
-   "Ticker": "BKR",
-   "Identifier": "05722G100",
-   "Weight": "1.34",
-   "Market Value": "1707461.35",
-   "Shares Held": "38465",
-   "Asset Category": "Energy"
   },
   {
    "Name": "Axon Enterprise Inc.",
    "Ticker": "AXON",
    "Identifier": "05464C101",
-   "Weight": "1.32",
-   "Market Value": "1687981.92",
+   "Weight": "1.38",
+   "Market Value": "1788627.54",
    "Shares Held": "4314",
    "Asset Category": "Industrials"
   },
   {
-   "Name": "Lumentum Holdings Inc.",
-   "Ticker": "LITE",
-   "Identifier": "55024U109",
-   "Weight": "1.32",
-   "Market Value": "1683905.24",
-   "Shares Held": "2671",
-   "Asset Category": "Telecommunications"
+   "Name": "Baker Hughes Company (Class A)",
+   "Ticker": "BKR",
+   "Identifier": "05722G100",
+   "Weight": "1.36",
+   "Market Value": "1759389.1",
+   "Shares Held": "38465",
+   "Asset Category": "Energy"
+  },
+  {
+   "Name": "Alnylam Pharmaceuticals, Inc.",
+   "Ticker": "ALNY",
+   "Identifier": "02043Q107",
+   "Weight": "1.34",
+   "Market Value": "1738739.1",
+   "Shares Held": "10155",
+   "Asset Category": "Health Care"
   },
   {
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
    "Weight": "0.06",
-   "Market Value": "73767.63",
-   "Shares Held": "73768",
+   "Market Value": "73726.16",
+   "Shares Held": "73726",
    "Asset Category": "Other"
   },
   {
@@ -509,10 +509,10 @@
    "Ticker": "-",
    "Identifier": "$EUR",
    "Weight": "0.03",
-   "Market Value": "34045.16",
-   "Shares Held": "31910",
+   "Market Value": "40263.37",
+   "Shares Held": "37542",
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-12-16"
+ "asOfDate": "2026-12-17"
 }

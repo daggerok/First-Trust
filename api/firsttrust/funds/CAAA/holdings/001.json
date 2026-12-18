@@ -13,7 +13,7 @@
    "Name": "U.S. Treasury Bill, 0%, due 01/12/2027",
    "Ticker": "-",
    "Identifier": "912797WP8",
-   "Weight": "2.88",
+   "Weight": "2.89",
    "Market Value": "",
    "Shares Held": "1000000",
    "Asset Category": "-"
@@ -31,7 +31,7 @@
    "Name": "BX Trust Series 2025-DELC, Class A, Variable rate, due 12/15/2030",
    "Ticker": "-",
    "Identifier": "05594MAA0",
-   "Weight": "1.73",
+   "Weight": "1.74",
    "Market Value": "",
    "Shares Held": "600000",
    "Asset Category": "-"
@@ -76,7 +76,7 @@
    "Name": "HOUSTON GALLERIA MALL TRUST Series 2025-HGLR, Class A, Variable rate, due 02/05/2045",
    "Ticker": "-",
    "Identifier": "44216XAA3",
-   "Weight": "1.52",
+   "Weight": "1.51",
    "Market Value": "",
    "Shares Held": "530000",
    "Asset Category": "-"
@@ -94,9 +94,18 @@
    "Name": "Barclays Commercial Mortgage Securities LLC Series 2018-TALL, Class A, Variable rate, due 03/15/2037",
    "Ticker": "-",
    "Identifier": "05548WAA5",
-   "Weight": "1.45",
+   "Weight": "1.46",
    "Market Value": "",
    "Shares Held": "543000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "U.S. Treasury Bill, 0%, due 12/24/2026",
+   "Ticker": "-",
+   "Identifier": "912797TC1",
+   "Weight": "1.45",
+   "Market Value": "",
+   "Shares Held": "500000",
    "Asset Category": "-"
   },
   {
@@ -121,24 +130,6 @@
    "Name": "TEXAS Commercial Mortgage Trust Series 2025-TWR, Class A, Variable rate, due 04/15/2042",
    "Ticker": "-",
    "Identifier": "88231WAA3",
-   "Weight": "1.44",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "U.S. Treasury Bill, 0%, due 12/17/2026",
-   "Ticker": "-",
-   "Identifier": "912797VH7",
-   "Weight": "1.44",
-   "Market Value": "",
-   "Shares Held": "500000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "U.S. Treasury Bill, 0%, due 12/24/2026",
-   "Ticker": "-",
-   "Identifier": "912797TC1",
    "Weight": "1.44",
    "Market Value": "",
    "Shares Held": "500000",
@@ -208,6 +199,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "1.36",
+   "Market Value": "",
+   "Shares Held": "468572",
+   "Asset Category": "-"
+  },
+  {
    "Name": "BENCHMARK Mortgage Trust Series 2021-B25, Class A4, 2.268%, due 04/15/2054",
    "Ticker": "-",
    "Identifier": "08163DAD9",
@@ -235,19 +235,10 @@
    "Asset Category": "-"
   },
   {
-   "Name": "BENCHMARK Mortgage Trust Series 2023-B40, Class ASB, 6.2533%, due 12/15/2056",
-   "Ticker": "-",
-   "Identifier": "08163WAD7",
-   "Weight": "1.27",
-   "Market Value": "",
-   "Shares Held": "425000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "SKY1 2025-LINE A Series 2025-LINE, Class A, Variable rate, due 04/15/2030",
    "Ticker": "-",
    "Identifier": "830941AA8",
-   "Weight": "1.27",
+   "Weight": "1.28",
    "Market Value": "",
    "Shares Held": "442379",
    "Asset Category": "-"
@@ -259,6 +250,15 @@
    "Weight": "1.26",
    "Market Value": "",
    "Shares Held": "500170",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "BENCHMARK Mortgage Trust Series 2023-B40, Class ASB, 6.2533%, due 12/15/2056",
+   "Ticker": "-",
+   "Identifier": "08163WAD7",
+   "Weight": "1.26",
+   "Market Value": "",
+   "Shares Held": "425000",
    "Asset Category": "-"
   },
   {
@@ -274,7 +274,7 @@
    "Name": "FS Trust Series 2026-ORL, Class A, Variable rate, due 02/15/2041",
    "Ticker": "-",
    "Identifier": "30343YAA6",
-   "Weight": "1.15",
+   "Weight": "1.16",
    "Market Value": "",
    "Shares Held": "400000",
    "Asset Category": "-"
@@ -460,19 +460,10 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae FN BZ0874, 4.76%, due 06/01/2029",
-   "Ticker": "-",
-   "Identifier": "3140NU6L8",
-   "Weight": "0.86",
-   "Market Value": "",
-   "Shares Held": "300000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "KRE Commercial Mortgage Trust Series 2026-ICNA, Class A, Variable rate, due 05/15/2043",
    "Ticker": "-",
    "Identifier": "48275LAA8",
-   "Weight": "0.86",
+   "Weight": "0.87",
    "Market Value": "",
    "Shares Held": "300000",
    "Asset Category": "-"
@@ -481,9 +472,18 @@
    "Name": "Morgan Stanley Capital I Trust Series 2019-L2, Class A3, 3.806%, due 03/15/2052",
    "Ticker": "-",
    "Identifier": "61768HAV8",
-   "Weight": "0.86",
+   "Weight": "0.87",
    "Market Value": "",
    "Shares Held": "310015",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae FN BZ0874, 4.76%, due 06/01/2029",
+   "Ticker": "-",
+   "Identifier": "3140NU6L8",
+   "Weight": "0.86",
+   "Market Value": "",
+   "Shares Held": "300000",
    "Asset Category": "-"
   },
   {
@@ -514,21 +514,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "One New York Plaza Trust 2020-1NYP Series 2020-1NYP, Class A, Variable rate, due 01/15/2036",
+   "Ticker": "-",
+   "Identifier": "68249DAA7",
+   "Weight": "0.84",
+   "Market Value": "",
+   "Shares Held": "311490",
+   "Asset Category": "-"
+  },
+  {
    "Name": "SHOPS Trust Series 2026-CSTL, Class A, Variable rate, due 05/15/2039",
    "Ticker": "-",
    "Identifier": "82510YAA4",
    "Weight": "0.84",
    "Market Value": "",
    "Shares Held": "300000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "One New York Plaza Trust 2020-1NYP Series 2020-1NYP, Class A, Variable rate, due 01/15/2036",
-   "Ticker": "-",
-   "Identifier": "68249DAA7",
-   "Weight": "0.83",
-   "Market Value": "",
-   "Shares Held": "311490",
    "Asset Category": "-"
   },
   {
@@ -658,6 +658,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Hawaii Hotel Trust Series 2025-MAUI, Class A, Variable rate, due 03/15/2030",
+   "Ticker": "-",
+   "Identifier": "419909AA4",
+   "Weight": "0.75",
+   "Market Value": "",
+   "Shares Held": "257500",
+   "Asset Category": "-"
+  },
+  {
    "Name": "JW Commercial Mortgage Trust Series 2024-BERY, Class A, Variable rate, due 11/15/2039",
    "Ticker": "-",
    "Identifier": "46676AAA1",
@@ -673,24 +682,6 @@
    "Weight": "0.74",
    "Market Value": "",
    "Shares Held": "3667441",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GNMA GN DO5687, 5.72%, due 06/15/2053",
-   "Ticker": "-",
-   "Identifier": "3618V2J81",
-   "Weight": "0.74",
-   "Market Value": "",
-   "Shares Held": "257935",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Hawaii Hotel Trust Series 2025-MAUI, Class A, Variable rate, due 03/15/2030",
-   "Ticker": "-",
-   "Identifier": "419909AA4",
-   "Weight": "0.74",
-   "Market Value": "",
-   "Shares Held": "257500",
    "Asset Category": "-"
   },
   {
@@ -718,6 +709,15 @@
    "Weight": "0.73",
    "Market Value": "",
    "Shares Held": "255000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GNMA GN DO5687, 5.72%, due 06/15/2053",
+   "Ticker": "-",
+   "Identifier": "3618V2J81",
+   "Weight": "0.73",
+   "Market Value": "",
+   "Shares Held": "257935",
    "Asset Category": "-"
   },
   {
@@ -870,7 +870,7 @@
    "Identifier": "36260JAF4",
    "Weight": "0.5",
    "Market Value": "",
-   "Shares Held": "8356546",
+   "Shares Held": "8348838",
    "Asset Category": "-"
   },
   {
@@ -1000,15 +1000,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "US Dollar",
-   "Ticker": "-",
-   "Identifier": "$USD",
-   "Weight": "0.01",
-   "Market Value": "",
-   "Shares Held": "3685",
-   "Asset Category": "-"
-  },
-  {
    "Name": "CFCRE Commercial Mortgage Trust Series 2017-C8, Class XA, Variable rate, due 06/15/2050",
    "Ticker": "-",
    "Identifier": "12532CBE4",
@@ -1023,7 +1014,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "22",
+   "Shares Held": "24",
    "Asset Category": "-"
   },
   {
@@ -1050,9 +1041,9 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "29",
+   "Shares Held": "32",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-16"
+ "asOfDate": "2026-12-17"
 }

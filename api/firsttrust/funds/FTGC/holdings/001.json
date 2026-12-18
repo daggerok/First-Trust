@@ -13,7 +13,7 @@
    "Name": "SOYBEAN FUTURE Mar27",
    "Ticker": "-",
    "Identifier": "S H7",
-   "Weight": "6.27",
+   "Weight": "6.23",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Agricultural"
@@ -31,7 +31,7 @@
    "Name": "GOLD 100 OZ FUTR Feb27",
    "Ticker": "GCG7",
    "Identifier": "-",
-   "Weight": "6.02",
+   "Weight": "6.04",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Precious Metals"
@@ -49,7 +49,7 @@
    "Name": "BRENT CRUDE FUTR Apr27",
    "Ticker": "COJ7",
    "Identifier": "-",
-   "Weight": "5.38",
+   "Weight": "5.43",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Energy"
@@ -58,10 +58,19 @@
    "Name": "WTI CRUDE FUTURE Mar27",
    "Ticker": "CLH7",
    "Identifier": "-",
-   "Weight": "5.22",
+   "Weight": "5.27",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Energy"
+  },
+  {
+   "Name": "COPPER FUTURE Mar27",
+   "Ticker": "HGH7",
+   "Identifier": "-",
+   "Weight": "5.06",
+   "Market Value": "",
+   "Shares Held": "-",
+   "Asset Category": "Industrial Metals"
   },
   {
    "Name": "LME PRI ALUM FUTR Mar27",
@@ -73,19 +82,10 @@
    "Asset Category": "Industrial Metals"
   },
   {
-   "Name": "COPPER FUTURE Mar27",
-   "Ticker": "HGH7",
-   "Identifier": "-",
-   "Weight": "5.01",
-   "Market Value": "",
-   "Shares Held": "-",
-   "Asset Category": "Industrial Metals"
-  },
-  {
    "Name": "SILVER FUTURE Mar27",
    "Ticker": "SIH7",
    "Identifier": "-",
-   "Weight": "4.95",
+   "Weight": "5.06",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Precious Metals"
@@ -94,7 +94,16 @@
    "Name": "SOYBEAN MEAL FUTR Mar27",
    "Ticker": "SMH7",
    "Identifier": "-",
-   "Weight": "4.27",
+   "Weight": "4.19",
+   "Market Value": "",
+   "Shares Held": "-",
+   "Asset Category": "Agricultural"
+  },
+  {
+   "Name": "SUGAR #11 (WORLD) Mar27",
+   "Ticker": "SBH7",
+   "Identifier": "-",
+   "Weight": "4.03",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Agricultural"
@@ -103,25 +112,16 @@
    "Name": "NATURAL GAS FUTR Feb27",
    "Ticker": "NGG27",
    "Identifier": "-",
-   "Weight": "4.19",
+   "Weight": "3.89",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Energy"
   },
   {
-   "Name": "SUGAR #11 (WORLD) Mar27",
-   "Ticker": "SBH7",
-   "Identifier": "-",
-   "Weight": "4.08",
-   "Market Value": "",
-   "Shares Held": "-",
-   "Asset Category": "Agricultural"
-  },
-  {
    "Name": "NY Harb ULSD Fut Mar27",
    "Ticker": "HOH7",
    "Identifier": "-",
-   "Weight": "3.5",
+   "Weight": "3.54",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Energy"
@@ -130,7 +130,7 @@
    "Name": "Low Su Gasoil G Mar27",
    "Ticker": "QSH7",
    "Identifier": "-",
-   "Weight": "3.47",
+   "Weight": "3.53",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Energy"
@@ -139,7 +139,7 @@
    "Name": "LME ZINC FUTURE Mar27",
    "Ticker": "LXH7",
    "Identifier": "-",
-   "Weight": "3.11",
+   "Weight": "3.14",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Industrial Metals"
@@ -148,16 +148,7 @@
    "Name": "COCOA FUTURE Mar27",
    "Ticker": "CCH7",
    "Identifier": "-",
-   "Weight": "2.76",
-   "Market Value": "",
-   "Shares Held": "-",
-   "Asset Category": "Agricultural"
-  },
-  {
-   "Name": "COTTON NO.2 FUTR Mar27",
-   "Ticker": "CTH7",
-   "Identifier": "-",
-   "Weight": "2.5",
+   "Weight": "2.8",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Agricultural"
@@ -166,34 +157,43 @@
    "Name": "SOYBEAN OIL FUTR Mar27",
    "Ticker": "BOH7",
    "Identifier": "-",
-   "Weight": "2.44",
+   "Weight": "2.47",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Agricultural"
   },
   {
-   "Name": "NATURAL GAS FUTR Mar27",
-   "Ticker": "NGH27",
+   "Name": "COTTON NO.2 FUTR Mar27",
+   "Ticker": "CTH7",
    "Identifier": "-",
-   "Weight": "1.92",
+   "Weight": "2.45",
    "Market Value": "",
    "Shares Held": "-",
-   "Asset Category": "Energy"
+   "Asset Category": "Agricultural"
   },
   {
    "Name": "LME NICKEL FUTURE Mar27",
    "Ticker": "LNH7",
    "Identifier": "-",
-   "Weight": "1.9",
+   "Weight": "1.87",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Industrial Metals"
   },
   {
+   "Name": "NATURAL GAS FUTR Mar27",
+   "Ticker": "NGH27",
+   "Identifier": "-",
+   "Weight": "1.87",
+   "Market Value": "",
+   "Shares Held": "-",
+   "Asset Category": "Energy"
+  },
+  {
    "Name": "CORN FUTURE Mar27",
    "Ticker": "-",
    "Identifier": "C H7",
-   "Weight": "1.67",
+   "Weight": "1.65",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Agricultural"
@@ -202,7 +202,7 @@
    "Name": "LIVE CATTLE FUTR Feb27",
    "Ticker": "LCG7",
    "Identifier": "-",
-   "Weight": "1.47",
+   "Weight": "1.44",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Livestock"
@@ -211,7 +211,7 @@
    "Name": "LEAN HOGS FUTURE Feb27",
    "Ticker": "LHG7",
    "Identifier": "-",
-   "Weight": "0.94",
+   "Weight": "0.91",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Livestock"
@@ -220,7 +220,7 @@
    "Name": "LME LEAD FUTURE Mar27",
    "Ticker": "LLH7",
    "Identifier": "-",
-   "Weight": "0.91",
+   "Weight": "0.89",
    "Market Value": "",
    "Shares Held": "-",
    "Asset Category": "Industrial Metals"
@@ -247,25 +247,16 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "27.62",
+   "Weight": "44.53",
    "Market Value": "",
-   "Shares Held": "532218106",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "U.S. Treasury Bill, 0%, due 12/17/2026",
-   "Ticker": "-",
-   "Identifier": "912797VH7",
-   "Weight": "15.57",
-   "Market Value": "",
-   "Shares Held": "300000000",
+   "Shares Held": "879018304",
    "Asset Category": "-"
   },
   {
    "Name": "U.S. Treasury Bill, 0%, due 01/19/2027",
    "Ticker": "-",
    "Identifier": "912797WQ6",
-   "Weight": "15.51",
+   "Weight": "15.14",
    "Market Value": "",
    "Shares Held": "300000000",
    "Asset Category": "-"
@@ -274,7 +265,7 @@
    "Name": "U.S. Treasury Bill, 0%, due 02/02/2027",
    "Ticker": "-",
    "Identifier": "912797WS2",
-   "Weight": "15.48",
+   "Weight": "15.12",
    "Market Value": "",
    "Shares Held": "300000000",
    "Asset Category": "-"
@@ -283,7 +274,7 @@
    "Name": "U.S. Treasury Bill, 0%, due 01/07/2027",
    "Ticker": "-",
    "Identifier": "912797VS3",
-   "Weight": "12.94",
+   "Weight": "12.64",
    "Market Value": "",
    "Shares Held": "250000000",
    "Asset Category": "-"
@@ -292,11 +283,11 @@
    "Name": "U.S. Treasury Bill, 0%, due 02/16/2027",
    "Ticker": "-",
    "Identifier": "912797WZ6",
-   "Weight": "12.88",
+   "Weight": "12.58",
    "Market Value": "",
    "Shares Held": "250000000",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-16"
+ "asOfDate": "2026-12-17"
 }
