@@ -10,29 +10,29 @@
  ],
  "rows": [
   {
-   "Name": "Amazon.com, Inc.",
-   "Ticker": "AMZN",
-   "Identifier": "023135106",
-   "Weight": "10.29",
-   "Market Value": "25417154.56",
-   "Shares Held": "100352",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
    "Name": "Broadcom Inc.",
    "Ticker": "AVGO",
    "Identifier": "11135F101",
-   "Weight": "10.01",
-   "Market Value": "24740888.4",
+   "Weight": "10.36",
+   "Market Value": "28413075.3",
    "Shares Held": "71070",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Amazon.com, Inc.",
+   "Ticker": "AMZN",
+   "Identifier": "023135106",
+   "Weight": "9.86",
+   "Market Value": "27056906.24",
+   "Shares Held": "100352",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Microsoft Corporation",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "8.45",
-   "Market Value": "20881541.73",
+   "Weight": "8.16",
+   "Market Value": "22372348.92",
    "Shares Held": "48767",
    "Asset Category": "Information Technology"
   },
@@ -40,8 +40,8 @@
    "Name": "Alphabet Inc. (Class A)",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "7.93",
-   "Market Value": "19588500.02",
+   "Weight": "7.77",
+   "Market Value": "21320376.48",
    "Shares Held": "73478",
    "Asset Category": "Communication Services"
   },
@@ -49,8 +49,8 @@
    "Name": "NVIDIA Corporation",
    "Ticker": "NVDA",
    "Identifier": "67066G104",
-   "Weight": "5.4",
-   "Market Value": "13336990.94",
+   "Weight": "5.56",
+   "Market Value": "15259537.28",
    "Shares Held": "107887",
    "Asset Category": "Information Technology"
   },
@@ -58,8 +58,8 @@
    "Name": "Palantir Technologies Inc. (Class A)",
    "Ticker": "PLTR",
    "Identifier": "69608A108",
-   "Weight": "4.76",
-   "Market Value": "11759653.62",
+   "Weight": "5.05",
+   "Market Value": "13842280.32",
    "Shares Held": "66858",
    "Asset Category": "Information Technology"
   },
@@ -67,8 +67,8 @@
    "Name": "Meta Platforms, Inc. (Class A)",
    "Ticker": "META",
    "Identifier": "30303M102",
-   "Weight": "4.62",
-   "Market Value": "11424873.62",
+   "Weight": "4.57",
+   "Market Value": "12522919.17",
    "Shares Held": "17333",
    "Asset Category": "Communication Services"
   },
@@ -76,17 +76,26 @@
    "Name": "Taiwan Semiconductor Manufacturing Company Ltd.",
    "Ticker": "2330.TT",
    "Identifier": "Y84629107",
-   "Weight": "3.99",
-   "Market Value": "9870118.87",
+   "Weight": "3.89",
+   "Market Value": "10677730.65",
    "Shares Held": "160847",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Advanced Micro Devices, Inc.",
+   "Ticker": "AMD",
+   "Identifier": "007903107",
+   "Weight": "3.67",
+   "Market Value": "10053355.4",
+   "Shares Held": "19910",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "ASML Holding N.V.",
    "Ticker": "ASML.NA",
    "Identifier": "N07059202",
-   "Weight": "3.53",
-   "Market Value": "8721855.07",
+   "Weight": "3.42",
+   "Market Value": "9381538.12",
    "Shares Held": "6770",
    "Asset Category": "Information Technology"
   },
@@ -94,44 +103,35 @@
    "Name": "Micron Technology, Inc.",
    "Ticker": "MU",
    "Identifier": "595112103",
-   "Weight": "3.52",
-   "Market Value": "8684970.3",
+   "Weight": "3.42",
+   "Market Value": "9393600",
    "Shares Held": "11742",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "SK Hynix Inc.",
-   "Ticker": "000660.KS",
-   "Identifier": "Y8085F100",
-   "Weight": "3.31",
-   "Market Value": "8172388.07",
-   "Shares Held": "9222",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Advanced Micro Devices, Inc.",
-   "Ticker": "AMD",
-   "Identifier": "007903107",
-   "Weight": "3.29",
-   "Market Value": "8133235",
-   "Shares Held": "19910",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Oracle Corporation",
    "Ticker": "ORCL",
    "Identifier": "68389X105",
-   "Weight": "3.1",
-   "Market Value": "7652050.2",
+   "Weight": "3.42",
+   "Market Value": "9388894.86",
    "Shares Held": "77607",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "SK Hynix Inc.",
+   "Ticker": "000660.KS",
+   "Identifier": "Y8085F100",
+   "Weight": "3.15",
+   "Market Value": "8627032.19",
+   "Shares Held": "9222",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Marvell Technology, Inc.",
    "Ticker": "MRVL",
    "Identifier": "573874104",
-   "Weight": "2.36",
-   "Market Value": "5822367.21",
+   "Weight": "2.52",
+   "Market Value": "6903477.9",
    "Shares Held": "39471",
    "Asset Category": "Information Technology"
   },
@@ -139,80 +139,80 @@
    "Name": "CrowdStrike Holdings, Inc. (Class A)",
    "Ticker": "CRWD",
    "Identifier": "22788C105",
-   "Weight": "2.06",
-   "Market Value": "5095371.42",
+   "Weight": "2.09",
+   "Market Value": "5740417.56",
    "Shares Held": "22413",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Shopify Inc. (Class A)",
-   "Ticker": "SHOP.CT",
-   "Identifier": "82509L107",
-   "Weight": "1.82",
-   "Market Value": "4495393.05",
-   "Shares Held": "27386",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Arista Networks, Inc.",
    "Ticker": "ANET",
    "Identifier": "040413205",
-   "Weight": "1.81",
-   "Market Value": "4478506.41",
+   "Weight": "1.99",
+   "Market Value": "5459266.89",
    "Shares Held": "23667",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Shopify Inc. (Class A)",
+   "Ticker": "SHOP.CT",
+   "Identifier": "82509L107",
+   "Weight": "1.73",
+   "Market Value": "4753447.66",
+   "Shares Held": "27386",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Snowflake Inc. (Class A)",
+   "Ticker": "SNOW",
+   "Identifier": "833445109",
+   "Weight": "1.61",
+   "Market Value": "4419060.36",
+   "Shares Held": "14883",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Space Exploration Technologies Corp. (Class A)",
    "Ticker": "SPCX",
    "Identifier": "84615Q103",
-   "Weight": "1.72",
-   "Market Value": "4248324.5",
+   "Weight": "1.6",
+   "Market Value": "4387670.7",
    "Shares Held": "28910",
    "Asset Category": "Communication Services"
-  },
-  {
-   "Name": "Snowflake Inc. (Class A)",
-   "Ticker": "SNOW",
-   "Identifier": "833445109",
-   "Weight": "1.68",
-   "Market Value": "4138962.3",
-   "Shares Held": "14883",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Adobe Incorporated",
-   "Ticker": "ADBE",
-   "Identifier": "00724F101",
-   "Weight": "1.49",
-   "Market Value": "3679518.15",
-   "Shares Held": "17955",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "ServiceNow, Inc.",
-   "Ticker": "NOW",
-   "Identifier": "81762P102",
-   "Weight": "1.47",
-   "Market Value": "3643536.82",
-   "Shares Held": "46718",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "QUALCOMM Incorporated",
    "Ticker": "QCOM",
    "Identifier": "747525103",
    "Weight": "1.46",
-   "Market Value": "3601492.95",
+   "Market Value": "4009346.55",
    "Shares Held": "24277",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "ServiceNow, Inc.",
+   "Ticker": "NOW",
+   "Identifier": "81762P102",
+   "Weight": "1.34",
+   "Market Value": "3671567.62",
+   "Shares Held": "46718",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Adobe Incorporated",
+   "Ticker": "ADBE",
+   "Identifier": "00724F101",
+   "Weight": "1.33",
+   "Market Value": "3637862.55",
+   "Shares Held": "17955",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "MediaTek Inc.",
    "Ticker": "2454.TT",
    "Identifier": "Y5945U103",
-   "Weight": "1.29",
-   "Market Value": "3195322.13",
+   "Weight": "1.32",
+   "Market Value": "3621617.4",
    "Shares Held": "31266",
    "Asset Category": "Information Technology"
   },
@@ -220,8 +220,8 @@
    "Name": "Datadog, Inc. (Class A)",
    "Ticker": "DDOG",
    "Identifier": "23804L103",
-   "Weight": "1.05",
-   "Market Value": "2585088",
+   "Weight": "1.09",
+   "Market Value": "2998408.32",
    "Shares Held": "14688",
    "Asset Category": "Information Technology"
   },
@@ -229,8 +229,8 @@
    "Name": "Synopsys, Inc.",
    "Ticker": "SNPS",
    "Identifier": "871607107",
-   "Weight": "0.79",
-   "Market Value": "1957521.8",
+   "Weight": "0.74",
+   "Market Value": "2039612.12",
    "Shares Held": "4316",
    "Asset Category": "Information Technology"
   },
@@ -238,8 +238,8 @@
    "Name": "Cadence Design Systems, Inc.",
    "Ticker": "CDNS",
    "Identifier": "127387108",
-   "Weight": "0.77",
-   "Market Value": "1898645.4",
+   "Weight": "0.73",
+   "Market Value": "2002166.1",
    "Shares Held": "6210",
    "Asset Category": "Information Technology"
   },
@@ -247,8 +247,8 @@
    "Name": "Intuit Inc.",
    "Ticker": "INTU",
    "Identifier": "461202103",
-   "Weight": "0.68",
-   "Market Value": "1672371.48",
+   "Weight": "0.61",
+   "Market Value": "1674855.26",
    "Shares Held": "6058",
    "Asset Category": "Information Technology"
   },
@@ -256,8 +256,8 @@
    "Name": "Okta, Inc.",
    "Ticker": "OKTA",
    "Identifier": "679295105",
-   "Weight": "0.59",
-   "Market Value": "1463051.16",
+   "Weight": "0.61",
+   "Market Value": "1670961.96",
    "Shares Held": "7452",
    "Asset Category": "Information Technology"
   },
@@ -265,8 +265,8 @@
    "Name": "Monolithic Power Systems, Inc.",
    "Ticker": "MPWR",
    "Identifier": "609839105",
-   "Weight": "0.56",
-   "Market Value": "1382345.9",
+   "Weight": "0.6",
+   "Market Value": "1644415.42",
    "Shares Held": "1073",
    "Asset Category": "Information Technology"
   },
@@ -274,26 +274,17 @@
    "Name": "Astera Labs, Inc.",
    "Ticker": "ALAB",
    "Identifier": "04626A103",
-   "Weight": "0.51",
-   "Market Value": "1271577.32",
+   "Weight": "0.56",
+   "Market Value": "1548532.02",
    "Shares Held": "6898",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Zoom Communications, Inc. (Class A)",
-   "Ticker": "ZM",
-   "Identifier": "98980L101",
-   "Weight": "0.42",
-   "Market Value": "1037651.16",
-   "Shares Held": "11949",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Zscaler, Inc.",
    "Ticker": "ZS",
    "Identifier": "98980G102",
-   "Weight": "0.41",
-   "Market Value": "1018138.23",
+   "Weight": "0.42",
+   "Market Value": "1148480.47",
    "Shares Held": "4013",
    "Asset Category": "Information Technology"
   },
@@ -302,80 +293,98 @@
    "Ticker": "S",
    "Identifier": "81730H109",
    "Weight": "0.39",
-   "Market Value": "954667.08",
+   "Market Value": "1071757.8",
    "Shares Held": "31476",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Zoom Communications, Inc. (Class A)",
+   "Ticker": "ZM",
+   "Identifier": "98980L101",
+   "Weight": "0.38",
+   "Market Value": "1048524.75",
+   "Shares Held": "11949",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Qualys, Inc.",
    "Ticker": "QLYS",
    "Identifier": "74758T303",
-   "Weight": "0.38",
-   "Market Value": "949284.96",
-   "Shares Held": "4084",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Trend Micro Incorporated",
-   "Ticker": "4704.JP",
-   "Identifier": "J9298Q104",
    "Weight": "0.35",
-   "Market Value": "862895.12",
-   "Shares Held": "18462",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Nebius Group N.V.",
-   "Ticker": "NBIS",
-   "Identifier": "N97284108",
-   "Weight": "0.32",
-   "Market Value": "793697.6",
-   "Shares Held": "9404",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "GitLab Inc. (Class A)",
-   "Ticker": "GTLB",
-   "Identifier": "37637K108",
-   "Weight": "0.3",
-   "Market Value": "751069.22",
-   "Shares Held": "15842",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "NetApp, Inc.",
-   "Ticker": "NTAP",
-   "Identifier": "64110D104",
-   "Weight": "0.3",
-   "Market Value": "729396.93",
-   "Shares Held": "4423",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "ASM International N.V.",
-   "Ticker": "ASM.NA",
-   "Identifier": "N07045201",
-   "Weight": "0.28",
-   "Market Value": "699007.4",
-   "Shares Held": "1068",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Minimax Group Inc",
-   "Ticker": "100.HK",
-   "Identifier": "G6181S109",
-   "Weight": "0.28",
-   "Market Value": "685012.41",
-   "Shares Held": "25498",
+   "Market Value": "955492.64",
+   "Shares Held": "4084",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "CoreWeave, Inc. (Class A)",
    "Ticker": "CRWV",
    "Identifier": "21873S108",
-   "Weight": "0.27",
-   "Market Value": "674287.95",
+   "Weight": "0.34",
+   "Market Value": "935308.14",
    "Shares Held": "17049",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Nebius Group N.V.",
+   "Ticker": "NBIS",
+   "Identifier": "N97284108",
+   "Weight": "0.34",
+   "Market Value": "934475.48",
+   "Shares Held": "9404",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Trend Micro Incorporated",
+   "Ticker": "4704.JP",
+   "Identifier": "J9298Q104",
+   "Weight": "0.34",
+   "Market Value": "921187.64",
+   "Shares Held": "18462",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "NetApp, Inc.",
+   "Ticker": "NTAP",
+   "Identifier": "64110D104",
+   "Weight": "0.32",
+   "Market Value": "877523.2",
+   "Shares Held": "4423",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "GitLab Inc. (Class A)",
+   "Ticker": "GTLB",
+   "Identifier": "37637K108",
+   "Weight": "0.31",
+   "Market Value": "849923.3",
+   "Shares Held": "15842",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Minimax Group Inc",
+   "Ticker": "100.HK",
+   "Identifier": "G6181S109",
+   "Weight": "0.29",
+   "Market Value": "806307.18",
+   "Shares Held": "25498",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "ASM International N.V.",
+   "Ticker": "ASM.NA",
+   "Identifier": "N07045201",
+   "Weight": "0.27",
+   "Market Value": "733479.05",
+   "Shares Held": "1068",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Z AI Co., Ltd. (Class H)",
+   "Ticker": "2513.HK",
+   "Identifier": "Y615F6108",
+   "Weight": "0.26",
+   "Market Value": "709542.29",
+   "Shares Held": "9833",
    "Asset Category": "Information Technology"
   },
   {
@@ -383,7 +392,7 @@
    "Ticker": "DT",
    "Identifier": "268150109",
    "Weight": "0.25",
-   "Market Value": "617512.68",
+   "Market Value": "685726.29",
    "Shares Held": "13297",
    "Asset Category": "Information Technology"
   },
@@ -391,53 +400,44 @@
    "Name": "MongoDB, Inc.",
    "Ticker": "MDB",
    "Identifier": "60937P106",
-   "Weight": "0.23",
-   "Market Value": "566728.74",
+   "Weight": "0.22",
+   "Market Value": "610790.76",
    "Shares Held": "2202",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "UiPath, Inc. (Class A)",
-   "Ticker": "PATH",
-   "Identifier": "90364P105",
-   "Weight": "0.22",
-   "Market Value": "553113.2",
-   "Shares Held": "60121",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Z AI Co., Ltd. (Class H)",
-   "Ticker": "2513.HK",
-   "Identifier": "Y615F6108",
-   "Weight": "0.22",
-   "Market Value": "543395.51",
-   "Shares Held": "9833",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Atlassian Corporation (Class A)",
-   "Ticker": "TEAM",
-   "Identifier": "049468101",
-   "Weight": "0.21",
-   "Market Value": "521428.12",
-   "Shares Held": "4201",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Viavi Solutions Inc.",
    "Ticker": "VIAV",
    "Identifier": "925550105",
-   "Weight": "0.21",
-   "Market Value": "520360.36",
+   "Weight": "0.22",
+   "Market Value": "612641.84",
    "Shares Held": "16748",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Atlassian Corporation (Class A)",
+   "Ticker": "TEAM",
+   "Identifier": "049468101",
+   "Weight": "0.2",
+   "Market Value": "544239.55",
+   "Shares Held": "4201",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "UiPath, Inc. (Class A)",
+   "Ticker": "PATH",
+   "Identifier": "90364P105",
+   "Weight": "0.2",
+   "Market Value": "547702.31",
+   "Shares Held": "60121",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "BE Semiconductor Industries N.V.",
    "Ticker": "BESI.NA",
    "Identifier": "N13107144",
-   "Weight": "0.2",
-   "Market Value": "496973.98",
+   "Weight": "0.19",
+   "Market Value": "519726.9",
    "Shares Held": "3413",
    "Asset Category": "Information Technology"
   },
@@ -445,8 +445,8 @@
    "Name": "Super Micro Computer, Inc.",
    "Ticker": "SMCI",
    "Identifier": "86800U302",
-   "Weight": "0.15",
-   "Market Value": "382766",
+   "Weight": "0.17",
+   "Market Value": "477554.75",
    "Shares Held": "18055",
    "Asset Category": "Information Technology"
   },
@@ -454,8 +454,8 @@
    "Name": "Ambarella, Inc.",
    "Ticker": "AMBA",
    "Identifier": "G037AX101",
-   "Weight": "0.14",
-   "Market Value": "342312.6",
+   "Weight": "0.15",
+   "Market Value": "401126.04",
    "Shares Held": "11487",
    "Asset Category": "Information Technology"
   },
@@ -463,9 +463,9 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "0.09",
-   "Market Value": "221728.12",
-   "Shares Held": "221728",
+   "Weight": "0.1",
+   "Market Value": "278327.16",
+   "Shares Held": "278327",
    "Asset Category": "Other"
   },
   {
@@ -473,7 +473,7 @@
    "Ticker": "-",
    "Identifier": "$KRW",
    "Weight": "0.04",
-   "Market Value": "105676.89",
+   "Market Value": "104895.98",
    "Shares Held": "139962700",
    "Asset Category": "Other"
   },
@@ -482,7 +482,7 @@
    "Ticker": "-",
    "Identifier": "$TWD",
    "Weight": "0.01",
-   "Market Value": "26152.59",
+   "Market Value": "26171.58",
    "Shares Held": "864997",
    "Asset Category": "Other"
   },
@@ -491,10 +491,10 @@
    "Ticker": "-",
    "Identifier": "$EUR",
    "Weight": "0",
-   "Market Value": "11.53",
+   "Market Value": "11.48",
    "Shares Held": "11",
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-12-14"
+ "asOfDate": "2026-12-21"
 }

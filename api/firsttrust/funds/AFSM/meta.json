@@ -35,28 +35,28 @@
   "asOfDate": "2026-01-02"
  },
  "nav": {
-  "display": "$36.49",
-  "value": 36.49,
-  "asOfDate": "Dec 15 2026"
+  "display": "$38.10",
+  "value": 38.1,
+  "asOfDate": "Dec 21 2026"
  },
  "marketPrice": {
-  "display": "$36.55",
-  "value": 36.55,
-  "asOfDate": "Dec 15 2026"
+  "display": "$38.08",
+  "value": 38.08,
+  "asOfDate": "Dec 21 2026"
  },
  "premiumDiscount": {
-  "display": "0.03%",
-  "value": 0.03,
+  "display": "0.00%",
+  "value": 0,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$155.07M",
-  "value": 155067271,
-  "asOfDate": "Dec 15 2026",
+  "display": "$165.75M",
+  "value": 165751948,
+  "asOfDate": "Dec 21 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
-  "outstanding": 4250002
+  "outstanding": 4350002
  },
  "yields": {
   "dividendYield": 0.52,
@@ -289,8 +289,8 @@
    "holdings/002.json"
   ],
   "pageSize": 250,
-  "totalRows": 323,
-  "asOfDate": "2026-12-14",
+  "totalRows": 307,
+  "asOfDate": "2026-12-21",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -299,14 +299,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1767,
-  "asOfDate": "2026-12-15",
+  "totalRows": 1771,
+  "asOfDate": "2026-12-21",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
- "holdingsCount": 323,
- "historyCount": 1767,
+ "holdingsCount": 307,
+ "historyCount": 1771,
  "distributionCount": 25,
- "netAssets": 155067271,
+ "netAssets": 165751948,
  "dividendYield": 0.52,
  "secYield": 0.6
 }
