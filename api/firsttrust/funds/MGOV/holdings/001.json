@@ -22,7 +22,7 @@
    "Name": "GNMA G2 MA7366, 2%, due 05/20/2051",
    "Ticker": "-",
    "Identifier": "36179WFF0",
-   "Weight": "4.49",
+   "Weight": "4.5",
    "Market Value": "",
    "Shares Held": "4903507",
    "Asset Category": "-"
@@ -67,7 +67,7 @@
    "Name": "Freddie Mac Series 5642, Class FN, Variable rate, due 03/25/2056",
    "Ticker": "-",
    "Identifier": "3137HQEA5",
-   "Weight": "2.2",
+   "Weight": "2.21",
    "Market Value": "",
    "Shares Held": "1935494",
    "Asset Category": "-"
@@ -175,7 +175,7 @@
    "Name": "Freddie Mac Series 5066, Class MA, 1.50%, due 01/25/2051",
    "Ticker": "-",
    "Identifier": "3137F8N66",
-   "Weight": "1.56",
+   "Weight": "1.57",
    "Market Value": "",
    "Shares Held": "1658792",
    "Asset Category": "-"
@@ -238,7 +238,7 @@
    "Name": "Fannie Mae Series 2024-6, Class AL, 2%, due 04/01/2040",
    "Ticker": "-",
    "Identifier": "3136BQ2K4",
-   "Weight": "1.32",
+   "Weight": "1.33",
    "Market Value": "",
    "Shares Held": "1500000",
    "Asset Category": "-"
@@ -676,15 +676,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "FHLMC Multifamily Structured Pass Through Certs. Series KG04, Class X1, Variable rate, due 11/25/2030",
-   "Ticker": "-",
-   "Identifier": "3137F84T7",
-   "Weight": "0.4",
-   "Market Value": "",
-   "Shares Held": "12967321",
-   "Asset Category": "-"
-  },
-  {
    "Name": "Fannie Mae FN BM7129, 3%, due 01/01/2047",
    "Ticker": "-",
    "Identifier": "3140JB4P8",
@@ -700,6 +691,15 @@
    "Weight": "0.39",
    "Market Value": "",
    "Shares Held": "360953",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "FHLMC Multifamily Structured Pass Through Certs. Series KG04, Class X1, Variable rate, due 11/25/2030",
+   "Ticker": "-",
+   "Identifier": "3137F84T7",
+   "Weight": "0.39",
+   "Market Value": "",
+   "Shares Held": "12967321",
    "Asset Category": "-"
   },
   {
@@ -874,10 +874,19 @@
    "Asset Category": "-"
   },
   {
+   "Name": "KRE Commercial Mortgage Trust Series 2026-ICNA, Class A, Variable rate, due 05/15/2043",
+   "Ticker": "-",
+   "Identifier": "48275LAA8",
+   "Weight": "0.31",
+   "Market Value": "",
+   "Shares Held": "260000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "FHLMC Multifamily Structured Pass Through Certs. Series K-1512, Class X1, Variable rate, due 04/25/2034",
    "Ticker": "-",
    "Identifier": "3137FMTU6",
-   "Weight": "0.31",
+   "Weight": "0.3",
    "Market Value": "",
    "Shares Held": "6172112",
    "Asset Category": "-"
@@ -889,15 +898,6 @@
    "Weight": "0.3",
    "Market Value": "",
    "Shares Held": "272000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "KRE Commercial Mortgage Trust Series 2026-ICNA, Class A, Variable rate, due 05/15/2043",
-   "Ticker": "-",
-   "Identifier": "48275LAA8",
-   "Weight": "0.3",
-   "Market Value": "",
-   "Shares Held": "260000",
    "Asset Category": "-"
   },
   {
@@ -1615,9 +1615,18 @@
    "Name": "Fannie Mae or Freddie Mac TBA, 5%, due 03/01/2056",
    "Ticker": "-",
    "Identifier": "01F050627",
-   "Weight": "-0.76",
+   "Weight": "-0.38",
    "Market Value": "",
-   "Shares Held": "-686000",
+   "Shares Held": "-342000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae or Freddie Mac TBA, 5%, due 03/01/2056",
+   "Ticker": "-",
+   "Identifier": "01F050635",
+   "Weight": "-0.38",
+   "Market Value": "",
+   "Shares Held": "-344000",
    "Asset Category": "-"
   },
   {
@@ -1653,9 +1662,9 @@
    "Identifier": "$USD",
    "Weight": "-6.41",
    "Market Value": "",
-   "Shares Held": "-5464421",
+   "Shares Held": "-5468122",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-21"
+ "asOfDate": "2026-12-22"
 }

@@ -19,6 +19,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "0.82",
+   "Market Value": "",
+   "Shares Held": "14832460",
+   "Asset Category": "-"
+  },
+  {
    "Name": "MAIN STREET NATURAL GAS INC GA Variable rate, due 09/01/2052",
    "Ticker": "-",
    "Identifier": "56035DDX7",
@@ -85,7 +94,7 @@
    "Name": "COLORADO ST HLTH FACS AUTH REV 5%, due 08/01/2044",
    "Ticker": "-",
    "Identifier": "19648FKS2",
-   "Weight": "0.41",
+   "Weight": "0.4",
    "Market Value": "",
    "Shares Held": "7880000",
    "Asset Category": "-"
@@ -100,12 +109,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "SAN ANTONIO TX WTR REVENUE Variable rate, due 05/01/2054",
+   "Name": "KENTUCKY ST PUBLIC ENERGY AUTH Variable rate, due 02/01/2050",
    "Ticker": "-",
-   "Identifier": "79642GQR6",
-   "Weight": "0.36",
+   "Identifier": "74440DCM4",
+   "Weight": "0.35",
    "Market Value": "",
-   "Shares Held": "6500000",
+   "Shares Held": "6300000",
    "Asset Category": "-"
   },
   {
@@ -115,15 +124,6 @@
    "Weight": "0.35",
    "Market Value": "",
    "Shares Held": "6500000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "KENTUCKY ST PUBLIC ENERGY AUTH Variable rate, due 02/01/2050",
-   "Ticker": "-",
-   "Identifier": "74440DCM4",
-   "Weight": "0.34",
-   "Market Value": "",
-   "Shares Held": "6300000",
    "Asset Category": "-"
   },
   {
@@ -172,6 +172,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "SAN ANTONIO TX WTR REVENUE Variable rate, due 05/01/2054",
+   "Ticker": "-",
+   "Identifier": "79642GQR6",
+   "Weight": "0.33",
+   "Market Value": "",
+   "Shares Held": "6000000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "WALKER CNTY AL ECON & INDL DEV AUTH Variable rate, due 08/01/2063",
    "Ticker": "-",
    "Identifier": "931542AB0",
@@ -181,21 +190,21 @@
    "Asset Category": "-"
   },
   {
-   "Name": "BLACK BELT ENERGY GAS DIST AL 5.25%, due 06/01/2036",
-   "Ticker": "-",
-   "Identifier": "09182TJX6",
-   "Weight": "0.31",
-   "Market Value": "",
-   "Shares Held": "5455000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "N TX TOLLWAY AUTH REVENUE 4%, due 01/02/2038",
    "Ticker": "-",
    "Identifier": "66285WZW9",
    "Weight": "0.31",
    "Market Value": "",
    "Shares Held": "5950000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "BLACK BELT ENERGY GAS DIST AL 5.25%, due 06/01/2036",
+   "Ticker": "-",
+   "Identifier": "09182TJX6",
+   "Weight": "0.3",
+   "Market Value": "",
+   "Shares Held": "5455000",
    "Asset Category": "-"
   },
   {
@@ -262,18 +271,18 @@
    "Asset Category": "-"
   },
   {
-   "Name": "DENVER CITY & CNTY CO ARPT REV 5%, due 12/01/2032",
+   "Name": "DENVER CITY & CNTY CO ARPT REV 5%, due 12/01/2034",
    "Ticker": "-",
-   "Identifier": "249182LF1",
+   "Identifier": "249182LR5",
    "Weight": "0.28",
    "Market Value": "",
    "Shares Held": "5000000",
    "Asset Category": "-"
   },
   {
-   "Name": "DENVER CITY & CNTY CO ARPT REV 5%, due 12/01/2034",
+   "Name": "OREGON ST HSG & CMNTY SVCS DEPT MTGE REV Variable rate, due 01/01/2047",
    "Ticker": "-",
-   "Identifier": "249182LR5",
+   "Identifier": "68609NDL2",
    "Weight": "0.28",
    "Market Value": "",
    "Shares Held": "5000000",
@@ -319,15 +328,6 @@
    "Name": "LOS ANGELES CA DEPT ARPTS 5.25%, due 05/15/2046",
    "Ticker": "-",
    "Identifier": "544446AV9",
-   "Weight": "0.27",
-   "Market Value": "",
-   "Shares Held": "5000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "OREGON ST HSG & CMNTY SVCS DEPT MTGE REV Variable rate, due 01/01/2047",
-   "Ticker": "-",
-   "Identifier": "68609NDL2",
    "Weight": "0.27",
    "Market Value": "",
    "Shares Held": "5000000",
@@ -433,15 +433,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "SAN FRANCISCO CALIF CITY & CNTY ARPTS COMMN 5.25%, due 05/01/2040",
-   "Ticker": "-",
-   "Identifier": "79766DWS4",
-   "Weight": "0.25",
-   "Market Value": "",
-   "Shares Held": "4285000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "SOUTHEAST ENERGY AUTH AL COMMODITY SPLY Variable rate, due 01/01/2054",
    "Ticker": "-",
    "Identifier": "84136GAK1",
@@ -514,12 +505,30 @@
    "Asset Category": "-"
   },
   {
+   "Name": "SAN FRANCISCO CALIF CITY & CNTY ARPTS COMMN 5.25%, due 05/01/2040",
+   "Ticker": "-",
+   "Identifier": "79766DWS4",
+   "Weight": "0.24",
+   "Market Value": "",
+   "Shares Held": "4285000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "SOUTH CAROLINA ST JOBS-ECON DEV AUTH 5%, due 11/01/2039",
    "Ticker": "-",
    "Identifier": "837032BS9",
    "Weight": "0.24",
    "Market Value": "",
    "Shares Held": "4275000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "BEXAR CNTY TX 5%, due 06/15/2042",
+   "Ticker": "-",
+   "Identifier": "0882815L0",
+   "Weight": "0.23",
+   "Market Value": "",
+   "Shares Held": "4000000",
    "Asset Category": "-"
   },
   {
@@ -559,21 +568,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "TEXAS ST MUNI GAS ACQUISITION & SPLY CORP IV Variable rate, due 01/01/2054",
+   "Ticker": "-",
+   "Identifier": "88256PAG5",
+   "Weight": "0.23",
+   "Market Value": "",
+   "Shares Held": "4000000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "VIRGINIA ST SMALL BUSINESS FING AUTH 5%, due 01/01/2035",
    "Ticker": "-",
    "Identifier": "928104PG7",
    "Weight": "0.23",
    "Market Value": "",
    "Shares Held": "4105000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "BEXAR CNTY TX 5%, due 06/15/2042",
-   "Ticker": "-",
-   "Identifier": "0882815L0",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "4000000",
    "Asset Category": "-"
   },
   {
@@ -685,24 +694,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "TEXAS ST MUNI GAS ACQUISITION & SPLY CORP IV Variable rate, due 01/01/2054",
-   "Ticker": "-",
-   "Identifier": "88256PAG5",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "4000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "UNIV OF CONNECTICUT CT 5%, due 02/15/2039",
-   "Ticker": "-",
-   "Identifier": "914233Z20",
-   "Weight": "0.22",
-   "Market Value": "",
-   "Shares Held": "4000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "CALIFORNIA CMNTY CHOICE FING AUTH 5%, due 06/01/2036",
    "Ticker": "-",
    "Identifier": "13013JJE7",
@@ -748,15 +739,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "SAN ANTONIO TX ARPT SYS REVENUE 5.25%, due 07/01/2038",
-   "Ticker": "-",
-   "Identifier": "796242VR3",
-   "Weight": "0.21",
-   "Market Value": "",
-   "Shares Held": "3565000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "TEXAS ST MUNI GAS ACQUISITION & SPLY CORP V 5%, due 04/01/2036",
    "Ticker": "-",
    "Identifier": "88256RAV8",
@@ -772,15 +754,6 @@
    "Weight": "0.21",
    "Market Value": "",
    "Shares Held": "3810000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "COLORADO ST EDUCTNL & CULTURAL FACS AUTH 5%, due 12/15/2045",
-   "Ticker": "-",
-   "Identifier": "19645RB42",
-   "Weight": "0.2",
-   "Market Value": "",
-   "Shares Held": "4000000",
    "Asset Category": "-"
   },
   {
@@ -838,6 +811,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "SAN ANTONIO TX ARPT SYS REVENUE 5.25%, due 07/01/2038",
+   "Ticker": "-",
+   "Identifier": "796242VR3",
+   "Weight": "0.2",
+   "Market Value": "",
+   "Shares Held": "3565000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "BARTOW CNTY GA DEV AUTH Variable rate, due 12/01/2032",
    "Ticker": "-",
    "Identifier": "069643BN3",
@@ -853,6 +835,15 @@
    "Weight": "0.19",
    "Market Value": "",
    "Shares Held": "3475000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "COLORADO ST EDUCTNL & CULTURAL FACS AUTH 5%, due 12/15/2045",
+   "Ticker": "-",
+   "Identifier": "19645RB42",
+   "Weight": "0.19",
+   "Market Value": "",
+   "Shares Held": "4000000",
    "Asset Category": "-"
   },
   {
@@ -889,6 +880,15 @@
    "Weight": "0.19",
    "Market Value": "",
    "Shares Held": "3500000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "MINNEAPOLIS-SAINT PAUL MN MET APRTS COMMN 5.25%, due 01/01/2042",
+   "Ticker": "-",
+   "Identifier": "603827Q58",
+   "Weight": "0.19",
+   "Market Value": "",
+   "Shares Held": "3330000",
    "Asset Category": "-"
   },
   {
@@ -955,39 +955,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "ILLINOIS ST HSG DEV AUTH REVENUE 5%, due 10/01/2046",
-   "Ticker": "-",
-   "Identifier": "45203M2G5",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "3310000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "IOWA ST FIN AUTH MIDWSTRN DISASTER AREA REV Variable rate, due 12/01/2050",
    "Ticker": "-",
    "Identifier": "46246SAV7",
    "Weight": "0.18",
    "Market Value": "",
    "Shares Held": "3000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "MET WASHINGTON DC ARPTS AUTH 5%, due 10/01/2033",
-   "Ticker": "-",
-   "Identifier": "592647HN4",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "3175000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "MINNEAPOLIS-SAINT PAUL MN MET APRTS COMMN 5.25%, due 01/01/2042",
-   "Ticker": "-",
-   "Identifier": "603827Q58",
-   "Weight": "0.18",
-   "Market Value": "",
-   "Shares Held": "3330000",
    "Asset Category": "-"
   },
   {
@@ -1114,6 +1087,24 @@
    "Weight": "0.17",
    "Market Value": "",
    "Shares Held": "3000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "GLOUCESTER CNTY VA INDL DEV AUTH Variable rate, due 09/01/2038",
+   "Ticker": "-",
+   "Identifier": "37970RAB4",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "3000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "ILLINOIS ST HSG DEV AUTH REVENUE 5%, due 10/01/2046",
+   "Ticker": "-",
+   "Identifier": "45203M2G5",
+   "Weight": "0.17",
+   "Market Value": "",
+   "Shares Held": "3310000",
    "Asset Category": "-"
   },
   {
@@ -1288,15 +1279,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GLOUCESTER CNTY VA INDL DEV AUTH Variable rate, due 09/01/2038",
-   "Ticker": "-",
-   "Identifier": "37970RAB4",
-   "Weight": "0.16",
-   "Market Value": "",
-   "Shares Held": "3000000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "ILLINOIS ST SALES TAX REVENUE 3%, due 06/15/2034",
    "Ticker": "-",
    "Identifier": "452227TW1",
@@ -1339,15 +1321,6 @@
    "Weight": "0.16",
    "Market Value": "",
    "Shares Held": "3000000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "PENNSYLVANIA ST TURNPIKE COMMN TPK REV 5%, due 12/01/2044",
-   "Ticker": "-",
-   "Identifier": "709224Q28",
-   "Weight": "0.16",
-   "Market Value": "",
-   "Shares Held": "2875000",
    "Asset Category": "-"
   },
   {
@@ -1456,6 +1429,15 @@
    "Weight": "0.15",
    "Market Value": "",
    "Shares Held": "2630000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "PENNSYLVANIA ST TURNPIKE COMMN TPK REV 5%, due 12/01/2044",
+   "Ticker": "-",
+   "Identifier": "709224Q28",
+   "Weight": "0.15",
+   "Market Value": "",
+   "Shares Held": "2875000",
    "Asset Category": "-"
   },
   {
@@ -1765,6 +1747,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "MAIN STREET NATURAL GAS INC GA Variable rate, due 12/01/2054",
+   "Ticker": "-",
+   "Identifier": "56035DFT4",
+   "Weight": "0.13",
+   "Market Value": "",
+   "Shares Held": "2265000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "NEW YORK ST THRUWAY AUTH 5%, due 03/15/2040",
    "Ticker": "-",
    "Identifier": "650028YS6",
@@ -1909,6 +1900,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "HARRIS CNTY-HOUSTON TX SPORTS AUTH 5%, due 11/15/2038",
+   "Ticker": "-",
+   "Identifier": "413890GW8",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "2000000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "JACKSONVILLE PUBLIC EDUCTNL BLDG AUTH 5.125%, due 08/01/2044",
    "Ticker": "-",
    "Identifier": "469480BT3",
@@ -1936,30 +1936,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "MAIN STREET NATURAL GAS INC GA Variable rate, due 12/01/2054",
-   "Ticker": "-",
-   "Identifier": "56035DFT4",
-   "Weight": "0.12",
-   "Market Value": "",
-   "Shares Held": "2265000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "MARYLAND ST HLTH & HGR EDUCTNL FACS AUTH 5.75%, due 07/01/2043",
    "Ticker": "-",
    "Identifier": "57421CTP9",
    "Weight": "0.12",
    "Market Value": "",
    "Shares Held": "2110000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "MICHIGAN ST FIN AUTH REVENUE 3%, due 03/01/2046",
-   "Ticker": "-",
-   "Identifier": "59447T2K8",
-   "Weight": "0.12",
-   "Market Value": "",
-   "Shares Held": "3000000",
    "Asset Category": "-"
   },
   {
@@ -2041,6 +2023,15 @@
    "Weight": "0.12",
    "Market Value": "",
    "Shares Held": "2000000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "SOUTH CAROLINA ST PUBLIC SVC AUTH 5.50%, due 12/01/2042",
+   "Ticker": "-",
+   "Identifier": "837151R43",
+   "Weight": "0.12",
+   "Market Value": "",
+   "Shares Held": "1995000",
    "Asset Category": "-"
   },
   {
@@ -2242,15 +2233,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "CLACKAMAS & WASHINGTON CNTYS OR JSD 3 5%, due 06/15/2042",
-   "Ticker": "-",
-   "Identifier": "178882RH1",
-   "Weight": "0.11",
-   "Market Value": "",
-   "Shares Held": "1885000",
-   "Asset Category": "-"
-  },
-  {
    "Name": "CLARK CNTY NV ARPT REVENUE 5.25%, due 07/01/2044",
    "Ticker": "-",
    "Identifier": "18085PTW4",
@@ -2258,7 +2240,25 @@
    "Market Value": "",
    "Shares Held": "2000000",
    "Asset Category": "-"
+  },
+  {
+   "Name": "COLORADO ST EDUCTNL & CULTURAL FACS AUTH 5%, due 07/01/2036",
+   "Ticker": "-",
+   "Identifier": "19645RY54",
+   "Weight": "0.11",
+   "Market Value": "",
+   "Shares Held": "1920000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "CONNECTICUT ST HLTH & EDUCTNL FACS AUTH 5%, due 12/01/2040",
+   "Ticker": "-",
+   "Identifier": "20774Y7F8",
+   "Weight": "0.11",
+   "Market Value": "",
+   "Shares Held": "2000000",
+   "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-21"
+ "asOfDate": "2026-12-22"
 }
