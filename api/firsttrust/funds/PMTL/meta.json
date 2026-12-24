@@ -35,34 +35,34 @@
   "asOfDate": "2026-07-23"
  },
  "nav": {
-  "display": "$20.30",
-  "value": 20.3,
-  "asOfDate": "Dec 22 2026"
+  "display": "$20.57",
+  "value": 20.57,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$20.35",
-  "value": 20.35,
-  "asOfDate": "Dec 22 2026"
+  "display": "$20.63",
+  "value": 20.63,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
-  "display": "0.25%",
-  "value": 0.25,
+  "display": "0.29%",
+  "value": 0.29,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$2.03M",
-  "value": 2030272,
-  "asOfDate": "Dec 22 2026",
+  "display": "$2.06M",
+  "value": 2057410,
+  "asOfDate": "Dec 23 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
   "outstanding": 100002
  },
  "yields": {
-  "dividendYield": 0.8,
-  "dividendYieldText": "0.80%",
+  "dividendYield": 0.82,
+  "dividendYieldText": "0.82%",
   "dividendYieldBasis": "indicated",
-  "dividendYieldKind": "First Trust ETF list 12-month trailing distribution rate as of Nov 30 2026",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": null,
   "distributionPerShare": null,
   "secYield": 0.89,
@@ -129,14 +129,14 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 107,
-  "asOfDate": "2026-12-22",
+  "totalRows": 108,
+  "asOfDate": "2026-12-23",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 79,
- "historyCount": 107,
+ "historyCount": 108,
  "distributionCount": 1,
- "netAssets": 2030272,
- "dividendYield": 0.8,
+ "netAssets": 2057410,
+ "dividendYield": 0.82,
  "secYield": 0.89
 }
