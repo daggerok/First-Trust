@@ -94,7 +94,7 @@ The updater uses issuer-published NAV performance values for month-end and quart
 | `dividendYieldBasis` | When First Trust data uses it |
 | --- | --- |
 | `official-trailing-12m` | the 12-month (trailing) distribution rate published on the fund summary page or in the ETF list (the normal case) |
-| `indicated` | updater estimate used only when First Trust publishes no rate: latest ordinary distribution x inferred payments per year / market price |
+| `indicated` | updater estimate used only when First Trust publishes no rate: regular distributions of a year / last close |
 | `official-other` | a retained First Trust yield whose source text is unknown (legacy row without a code) |
 | `null` | no yield available |
 
