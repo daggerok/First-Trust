@@ -10,20 +10,11 @@
  ],
  "rows": [
   {
-   "Name": "New Taiwan Dollar",
-   "Ticker": "-",
-   "Identifier": "$TWD",
-   "Weight": "2.42",
-   "Market Value": "3651177.63",
-   "Shares Held": "120901445",
-   "Asset Category": "Other"
-  },
-  {
    "Name": "Cupid Limited",
    "Ticker": "CUPD.IS",
    "Identifier": "Y1R3ED110",
-   "Weight": "1.36",
-   "Market Value": "2054492.66",
+   "Weight": "1.35",
+   "Market Value": "2035098.2",
    "Shares Held": "466589",
    "Asset Category": "Consumer Staples"
   },
@@ -31,17 +22,26 @@
    "Name": "Systex Corporation",
    "Ticker": "6214.TT",
    "Identifier": "Y8345P104",
-   "Weight": "1.22",
-   "Market Value": "1839401.31",
+   "Weight": "1.21",
+   "Market Value": "1832876.83",
    "Shares Held": "257311",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Katilimevim Tasarruf Finansman AS",
+   "Ticker": "KTLEV.TI",
+   "Identifier": "M6250U103",
+   "Weight": "1.15",
+   "Market Value": "1734387.88",
+   "Shares Held": "7751062",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Ahlatci Dogal Gaz Dagitim Enerji ve Yatirim A.S.",
    "Ticker": "AHGAZ.TI",
    "Identifier": "M1548W110",
-   "Weight": "1.08",
-   "Market Value": "1631542.78",
+   "Weight": "1.09",
+   "Market Value": "1644671.39",
    "Shares Held": "1721286",
    "Asset Category": "Utilities"
   },
@@ -50,25 +50,16 @@
    "Ticker": "TKG.SJ",
    "Identifier": "S84197102",
    "Weight": "1.08",
-   "Market Value": "1621236.52",
+   "Market Value": "1634537.83",
    "Shares Held": "382084",
    "Asset Category": "Communication Services"
-  },
-  {
-   "Name": "Katilimevim Tasarruf Finansman AS",
-   "Ticker": "KTLEV.TI",
-   "Identifier": "M6250U103",
-   "Weight": "1.05",
-   "Market Value": "1580797.06",
-   "Shares Held": "7751062",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Life Healthcare Group Holdings Limited",
    "Ticker": "LHC.SJ",
    "Identifier": "S4682C100",
    "Weight": "1.03",
-   "Market Value": "1550515.39",
+   "Market Value": "1563248.43",
    "Shares Held": "2112800",
    "Asset Category": "Health Care"
   },
@@ -76,8 +67,8 @@
    "Name": "Syrma SGS Technology Limited",
    "Ticker": "SYRMA.IS",
    "Identifier": "Y83492101",
-   "Weight": "0.99",
-   "Market Value": "1495021.36",
+   "Weight": "0.98",
+   "Market Value": "1476932.78",
    "Shares Held": "81556",
    "Asset Category": "Information Technology"
   },
@@ -85,26 +76,17 @@
    "Name": "Enerya Enerji A.S.",
    "Ticker": "ENERY.TI",
    "Identifier": "M4049V110",
-   "Weight": "0.96",
-   "Market Value": "1446578.57",
+   "Weight": "0.97",
+   "Market Value": "1459219.75",
    "Shares Held": "4510256",
-   "Asset Category": "Utilities"
-  },
-  {
-   "Name": "Aboitiz Equity Ventures, Inc.",
-   "Ticker": "AEV.PM",
-   "Identifier": "Y0001Z104",
-   "Weight": "0.91",
-   "Market Value": "1365672.92",
-   "Shares Held": "2506400",
    "Asset Category": "Utilities"
   },
   {
    "Name": "Central Reinsurance Co., Ltd.",
    "Ticker": "2851.TT",
    "Identifier": "Y12516103",
-   "Weight": "0.91",
-   "Market Value": "1372629.07",
+   "Weight": "0.95",
+   "Market Value": "1429063.73",
    "Shares Held": "1024865",
    "Asset Category": "Financials"
   },
@@ -113,7 +95,7 @@
    "Ticker": "MEGACPO.MM",
    "Identifier": "P652AE117",
    "Weight": "0.91",
-   "Market Value": "1378507.2",
+   "Market Value": "1381175.44",
    "Shares Held": "425127",
    "Asset Category": "Communication Services"
   },
@@ -122,52 +104,61 @@
    "Ticker": "VITRO.MK",
    "Identifier": "Y937A3108",
    "Weight": "0.91",
-   "Market Value": "1372509.75",
+   "Market Value": "1370114.21",
    "Shares Held": "625500",
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "Regional Container Lines Pcl",
-   "Ticker": "RCL.TB",
-   "Identifier": "Y72509139",
+   "Name": "Aboitiz Equity Ventures, Inc.",
+   "Ticker": "AEV.PM",
+   "Identifier": "Y0001Z104",
    "Weight": "0.9",
-   "Market Value": "1352121.31",
-   "Shares Held": "1126700",
-   "Asset Category": "Industrials"
+   "Market Value": "1365672.92",
+   "Shares Held": "2506400",
+   "Asset Category": "Utilities"
   },
   {
    "Name": "TAURON Polska Energia S.A.",
    "Ticker": "TPE.PW",
    "Identifier": "X893AL104",
-   "Weight": "0.89",
-   "Market Value": "1348718.96",
+   "Weight": "0.9",
+   "Market Value": "1353682.53",
    "Shares Held": "633318",
    "Asset Category": "Utilities"
+  },
+  {
+   "Name": "Regional Container Lines Pcl",
+   "Ticker": "RCL.TB",
+   "Identifier": "Y72509139",
+   "Weight": "0.89",
+   "Market Value": "1351508.69",
+   "Shares Held": "1126700",
+   "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Sincere Navigation Corporation",
+   "Ticker": "2605.TT",
+   "Identifier": "Y7991E108",
+   "Weight": "0.89",
+   "Market Value": "1341747.23",
+   "Shares Held": "1360721",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "PT Perusahaan Gas Negara Persero Tbk",
    "Ticker": "PGAS.IJ",
    "Identifier": "Y7136Y118",
    "Weight": "0.88",
-   "Market Value": "1326143.37",
+   "Market Value": "1324024.41",
    "Shares Held": "15587955",
    "Asset Category": "Utilities"
-  },
-  {
-   "Name": "Sincere Navigation Corporation",
-   "Ticker": "2605.TT",
-   "Identifier": "Y7991E108",
-   "Weight": "0.88",
-   "Market Value": "1322239.17",
-   "Shares Held": "1360721",
-   "Asset Category": "Industrials"
   },
   {
    "Name": "La Comer, S.A.B. de C.V.",
    "Ticker": "LACOMUBC.MM",
    "Identifier": "P6125F114",
    "Weight": "0.87",
-   "Market Value": "1316887.29",
+   "Market Value": "1321394.58",
    "Shares Held": "870130",
    "Asset Category": "Consumer Staples"
   },
@@ -176,9 +167,18 @@
    "Ticker": "SPRC.TB",
    "Identifier": "Y8162W109",
    "Weight": "0.87",
-   "Market Value": "1317287.93",
+   "Market Value": "1317432.36",
    "Shares Held": "3590400",
    "Asset Category": "Energy"
+  },
+  {
+   "Name": "Anadolu Anonim Tuerk Sigorta Sirketi",
+   "Ticker": "ANSGR.TI",
+   "Identifier": "M10028104",
+   "Weight": "0.86",
+   "Market Value": "1306123.09",
+   "Shares Held": "3147470",
+   "Asset Category": "Financials"
   },
   {
    "Name": "Grendene SA",
@@ -199,20 +199,20 @@
    "Asset Category": "Energy"
   },
   {
-   "Name": "Anadolu Anonim Tuerk Sigorta Sirketi",
-   "Ticker": "ANSGR.TI",
-   "Identifier": "M10028104",
-   "Weight": "0.85",
-   "Market Value": "1284683.17",
-   "Shares Held": "3147470",
-   "Asset Category": "Financials"
+   "Name": "Ruentex Development Co., Ltd.",
+   "Ticker": "9945.TT",
+   "Identifier": "Y73659123",
+   "Weight": "0.86",
+   "Market Value": "1304176.63",
+   "Shares Held": "1642567",
+   "Asset Category": "Real Estate"
   },
   {
    "Name": "AP (Thailand) Pcl",
    "Ticker": "AP.TB",
    "Identifier": "Y0209X109",
    "Weight": "0.85",
-   "Market Value": "1284629.57",
+   "Market Value": "1290617.66",
    "Shares Held": "5263300",
    "Asset Category": "Real Estate"
   },
@@ -221,43 +221,43 @@
    "Ticker": "MI.MK",
    "Identifier": "Y604NV108",
    "Weight": "0.85",
-   "Market Value": "1281670.71",
+   "Market Value": "1276854.53",
    "Shares Held": "953400",
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "Ruentex Development Co., Ltd.",
-   "Ticker": "9945.TT",
-   "Identifier": "Y73659123",
-   "Weight": "0.85",
-   "Market Value": "1285456.18",
-   "Shares Held": "1642567",
+   "Name": "President Securities Corp.",
+   "Ticker": "2855.TT",
+   "Identifier": "Y7083F104",
+   "Weight": "0.83",
+   "Market Value": "1255067.63",
+   "Shares Held": "854661",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "Reysas Gayrimenkul Yatirim Otakligi AS",
+   "Ticker": "RYGYO.TI",
+   "Identifier": "M8215U103",
+   "Weight": "0.82",
+   "Market Value": "1231395.59",
+   "Shares Held": "1548771",
    "Asset Category": "Real Estate"
   },
   {
    "Name": "Alarko Holding A.S.",
    "Ticker": "ALARK.TI",
    "Identifier": "M04125106",
-   "Weight": "0.82",
-   "Market Value": "1234761.35",
+   "Weight": "0.81",
+   "Market Value": "1228314.12",
    "Shares Held": "604409",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "President Securities Corp.",
-   "Ticker": "2855.TT",
-   "Identifier": "Y7083F104",
-   "Weight": "0.82",
-   "Market Value": "1234103.44",
-   "Shares Held": "854661",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Ruentex Industries Limited",
    "Ticker": "2915.TT",
    "Identifier": "Y7367H107",
    "Weight": "0.81",
-   "Market Value": "1217460.92",
+   "Market Value": "1221794.14",
    "Shares Held": "822683",
    "Asset Category": "Consumer Discretionary"
   },
@@ -266,63 +266,63 @@
    "Ticker": "ASB.PW",
    "Identifier": "M1505C107",
    "Weight": "0.8",
-   "Market Value": "1204954.79",
+   "Market Value": "1203236.91",
    "Shares Held": "31580",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Transcend Information, Inc.",
-   "Ticker": "2451.TT",
-   "Identifier": "Y8968F102",
-   "Weight": "0.8",
-   "Market Value": "1207639.14",
-   "Shares Held": "133906",
    "Asset Category": "Information Technology"
   },
   {
    "Name": "Aygaz A.S.",
    "Ticker": "AYGAZ.TI",
    "Identifier": "M1548S101",
-   "Weight": "0.79",
-   "Market Value": "1185796.35",
+   "Weight": "0.8",
+   "Market Value": "1204312.47",
    "Shares Held": "259015",
    "Asset Category": "Utilities"
   },
   {
-   "Name": "Reysas Gayrimenkul Yatirim Otakligi AS",
-   "Ticker": "RYGYO.TI",
-   "Identifier": "M8215U103",
+   "Name": "Transcend Information, Inc.",
+   "Ticker": "2451.TT",
+   "Identifier": "Y8968F102",
+   "Weight": "0.8",
+   "Market Value": "1204955.53",
+   "Shares Held": "133906",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Thai Oil Pcl",
+   "Ticker": "TOP.TB",
+   "Identifier": "Y8620B101",
    "Weight": "0.79",
-   "Market Value": "1195328.52",
-   "Shares Held": "1548771",
-   "Asset Category": "Real Estate"
+   "Market Value": "1187091.07",
+   "Shares Held": "767200",
+   "Asset Category": "Energy"
   },
   {
    "Name": "Bangchak Corporation Pcl",
    "Ticker": "BCP.TB",
    "Identifier": "Y0559Y111",
    "Weight": "0.78",
-   "Market Value": "1173468.74",
+   "Market Value": "1181316.53",
    "Shares Held": "1019900",
    "Asset Category": "Energy"
-  },
-  {
-   "Name": "PT Gudang Garam Tbk",
-   "Ticker": "GGRM.IJ",
-   "Identifier": "Y7121F165",
-   "Weight": "0.78",
-   "Market Value": "1169234.59",
-   "Shares Held": "1292433",
-   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "Truworths International Limited",
    "Ticker": "TRU.SJ",
    "Identifier": "S8793H130",
    "Weight": "0.78",
-   "Market Value": "1169074.83",
+   "Market Value": "1183226.62",
    "Shares Held": "463834",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Grupo Argos SA (Preference)",
+   "Ticker": "PFGRUPOA.CB",
+   "Identifier": "P0275K130",
+   "Weight": "0.77",
+   "Market Value": "1170401.43",
+   "Shares Held": "245840",
+   "Asset Category": "Materials"
   },
   {
    "Name": "JHSF Participacoes SA",
@@ -334,6 +334,15 @@
    "Asset Category": "Real Estate"
   },
   {
+   "Name": "PT Gudang Garam Tbk",
+   "Ticker": "GGRM.IJ",
+   "Identifier": "Y7121F165",
+   "Weight": "0.77",
+   "Market Value": "1167924.53",
+   "Shares Held": "1292433",
+   "Asset Category": "Consumer Staples"
+  },
+  {
    "Name": "PT Indo Tambangraya Megah Tbk",
    "Ticker": "ITMG.IJ",
    "Identifier": "Y71244100",
@@ -343,38 +352,11 @@
    "Asset Category": "Energy"
   },
   {
-   "Name": "Thai Oil Pcl",
-   "Ticker": "TOP.TB",
-   "Identifier": "Y8620B101",
-   "Weight": "0.77",
-   "Market Value": "1155462.16",
-   "Shares Held": "767200",
-   "Asset Category": "Energy"
-  },
-  {
-   "Name": "Grupo Argos SA (Preference)",
-   "Ticker": "PFGRUPOA.CB",
-   "Identifier": "P0275K130",
-   "Weight": "0.76",
-   "Market Value": "1151071.06",
-   "Shares Held": "245840",
-   "Asset Category": "Materials"
-  },
-  {
-   "Name": "Kardemir Karabuk Demir Celik Sanayi ve Ticaret A.S. (Class D)",
-   "Ticker": "KRDMD.TI",
-   "Identifier": "M8765T100",
-   "Weight": "0.76",
-   "Market Value": "1138623.89",
-   "Shares Held": "1694676",
-   "Asset Category": "Materials"
-  },
-  {
    "Name": "PT Alamtri Resources Indonesia Tbk",
    "Ticker": "ADRO.IJ",
    "Identifier": "Y7087B109",
    "Weight": "0.76",
-   "Market Value": "1152356.59",
+   "Market Value": "1151059.79",
    "Shares Held": "8948640",
    "Asset Category": "Energy"
   },
@@ -392,16 +374,34 @@
    "Ticker": "9904.TT",
    "Identifier": "Y70786101",
    "Weight": "0.75",
-   "Market Value": "1127757.08",
+   "Market Value": "1128308.02",
    "Shares Held": "1551060",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Guan Chong Berhad",
+   "Ticker": "GUAN.MK",
+   "Identifier": "Y2924C105",
+   "Weight": "0.74",
+   "Market Value": "1114718.92",
+   "Shares Held": "2861800",
+   "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "IRPC Pcl",
+   "Ticker": "IRPC.TB",
+   "Identifier": "Y4177E101",
+   "Weight": "0.74",
+   "Market Value": "1111198.93",
+   "Shares Held": "17953800",
+   "Asset Category": "Energy"
   },
   {
    "Name": "Ratch Group Pcl",
    "Ticker": "RATCH.TB",
    "Identifier": "Y719E9111",
    "Weight": "0.74",
-   "Market Value": "1111642.04",
+   "Market Value": "1114421.46",
    "Shares Held": "1102400",
    "Asset Category": "Utilities"
   },
@@ -410,54 +410,27 @@
    "Ticker": "8112.TT",
    "Identifier": "Y83133101",
    "Weight": "0.74",
-   "Market Value": "1119843.87",
+   "Market Value": "1119637.58",
    "Shares Held": "467378",
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "Guan Chong Berhad",
-   "Ticker": "GUAN.MK",
-   "Identifier": "Y2924C105",
+   "Name": "Kardemir Karabuk Demir Celik Sanayi ve Ticaret A.S. (Class D)",
+   "Ticker": "KRDMD.TI",
+   "Identifier": "M8765T100",
    "Weight": "0.73",
-   "Market Value": "1099668.27",
-   "Shares Held": "2861800",
-   "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "IRPC Pcl",
-   "Ticker": "IRPC.TB",
-   "Identifier": "Y4177E101",
-   "Weight": "0.73",
-   "Market Value": "1097812.42",
-   "Shares Held": "17953800",
-   "Asset Category": "Energy"
+   "Market Value": "1098539.42",
+   "Shares Held": "1694676",
+   "Asset Category": "Materials"
   },
   {
    "Name": "Resilient REIT Ltd.",
    "Ticker": "RES.SJ",
    "Identifier": "S6990F105",
    "Weight": "0.73",
-   "Market Value": "1098535.37",
+   "Market Value": "1109781.64",
    "Shares Held": "258057",
    "Asset Category": "Real Estate"
-  },
-  {
-   "Name": "Apacer Technology Inc.",
-   "Ticker": "8271.TT",
-   "Identifier": "Y0161B103",
-   "Weight": "0.72",
-   "Market Value": "1086168.7",
-   "Shares Held": "239472",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Aksa Akrilik Kimya Sanayii A.S.",
-   "Ticker": "AKSA.TI",
-   "Identifier": "M0375X100",
-   "Weight": "0.71",
-   "Market Value": "1064135.07",
-   "Shares Held": "5817130",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "Fleury S.A.",
@@ -469,6 +442,24 @@
    "Asset Category": "Health Care"
   },
   {
+   "Name": "Aksa Akrilik Kimya Sanayii A.S.",
+   "Ticker": "AKSA.TI",
+   "Identifier": "M0375X100",
+   "Weight": "0.7",
+   "Market Value": "1063858.33",
+   "Shares Held": "5817130",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Apacer Technology Inc.",
+   "Ticker": "8271.TT",
+   "Identifier": "Y0161B103",
+   "Weight": "0.7",
+   "Market Value": "1061149.03",
+   "Shares Held": "239472",
+   "Asset Category": "Information Technology"
+  },
+  {
    "Name": "Marcopolo SA (Preference)",
    "Ticker": "POMO4.BZ",
    "Identifier": "P64331112",
@@ -478,47 +469,38 @@
    "Asset Category": "Industrials"
   },
   {
-   "Name": "PT Indah Kiat Pulp & Paper Tbk",
-   "Ticker": "INKP.IJ",
-   "Identifier": "Y71278116",
-   "Weight": "0.69",
-   "Market Value": "1034627.04",
-   "Shares Held": "3304740",
-   "Asset Category": "Materials"
-  },
-  {
    "Name": "Turkiye Sinai Kalkinma Bankasi A.S.",
    "Ticker": "TSKB.TI",
    "Identifier": "M8973M103",
-   "Weight": "0.68",
-   "Market Value": "1020917.07",
+   "Weight": "0.69",
+   "Market Value": "1036512.59",
    "Shares Held": "6185224",
    "Asset Category": "Financials"
+  },
+  {
+   "Name": "PT Indah Kiat Pulp & Paper Tbk",
+   "Ticker": "INKP.IJ",
+   "Identifier": "Y71278116",
+   "Weight": "0.68",
+   "Market Value": "1031329.99",
+   "Shares Held": "3304740",
+   "Asset Category": "Materials"
   },
   {
    "Name": "TD Power Systems Ltd",
    "Ticker": "TDPS.IS",
    "Identifier": "Y854B8111",
-   "Weight": "0.67",
-   "Market Value": "1017283.15",
+   "Weight": "0.66",
+   "Market Value": "990037.26",
    "Shares Held": "147996",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Elite Semiconductor Microelectronics Technology Inc.",
-   "Ticker": "3006.TT",
-   "Identifier": "Y2287H105",
-   "Weight": "0.65",
-   "Market Value": "985397.33",
-   "Shares Held": "169138",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "PT AKR Corporindo Tbk",
    "Ticker": "AKRA.IJ",
    "Identifier": "Y71161163",
    "Weight": "0.65",
-   "Market Value": "977454.42",
+   "Market Value": "976717.87",
    "Shares Held": "14996689",
    "Asset Category": "Energy"
   },
@@ -527,7 +509,7 @@
    "Ticker": "TCELL.TI",
    "Identifier": "M8903B102",
    "Weight": "0.65",
-   "Market Value": "976182.21",
+   "Market Value": "978440.06",
    "Shares Held": "620450",
    "Asset Category": "Communication Services"
   },
@@ -541,55 +523,91 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "HFCL Limited",
-   "Ticker": "HMFC.IS",
-   "Identifier": "Y3196Q145",
-   "Weight": "0.64",
-   "Market Value": "966965.09",
-   "Shares Held": "512426",
-   "Asset Category": "Communication Services"
-  },
-  {
    "Name": "PT Pabrik Kertas Tjiwi Kimia Tbk",
    "Ticker": "TKIM.IJ",
    "Identifier": "Y7148G121",
    "Weight": "0.64",
-   "Market Value": "966660.14",
+   "Market Value": "962253.96",
    "Shares Held": "3788361",
    "Asset Category": "Materials"
+  },
+  {
+   "Name": "Elite Semiconductor Microelectronics Technology Inc.",
+   "Ticker": "3006.TT",
+   "Identifier": "Y2287H105",
+   "Weight": "0.63",
+   "Market Value": "951564.32",
+   "Shares Held": "169138",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "HFCL Limited",
+   "Ticker": "HMFC.IS",
+   "Identifier": "Y3196Q145",
+   "Weight": "0.63",
+   "Market Value": "958465.72",
+   "Shares Held": "512426",
+   "Asset Category": "Communication Services"
+  },
+  {
+   "Name": "Sok Marketler Ticaret AS",
+   "Ticker": "SOKM.TI",
+   "Identifier": "M8T8CL101",
+   "Weight": "0.63",
+   "Market Value": "947494.95",
+   "Shares Held": "1377671",
+   "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "Com7 Pcl",
+   "Ticker": "COM7.TB",
+   "Identifier": "Y12352103",
+   "Weight": "0.62",
+   "Market Value": "933622.17",
+   "Shares Held": "1028500",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "PT Japfa Comfeed Indonesia Tbk",
    "Ticker": "JPFA.IJ",
    "Identifier": "Y71281144",
    "Weight": "0.62",
-   "Market Value": "931357.24",
+   "Market Value": "930207.49",
    "Shares Held": "13389901",
    "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "SPR Auto Technologies Limited",
+   "Ticker": "SHRIPIST.IS",
+   "Identifier": "Y77618117",
+   "Weight": "0.61",
+   "Market Value": "914014.15",
+   "Shares Held": "18751",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "China BlueChemical Ltd. (Class H)",
    "Ticker": "3983.HK",
    "Identifier": "Y14251105",
-   "Weight": "0.61",
-   "Market Value": "918491.75",
+   "Weight": "0.6",
+   "Market Value": "903733.63",
    "Shares Held": "3798516",
    "Asset Category": "Materials"
   },
   {
-   "Name": "Com7 Pcl",
-   "Ticker": "COM7.TB",
-   "Identifier": "Y12352103",
-   "Weight": "0.61",
-   "Market Value": "917464.6",
-   "Shares Held": "1028500",
-   "Asset Category": "Consumer Discretionary"
+   "Name": "Grindrod Limited",
+   "Ticker": "GND.SJ",
+   "Identifier": "S3302L128",
+   "Weight": "0.6",
+   "Market Value": "908579.22",
+   "Shares Held": "515990",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Light S.A.",
    "Ticker": "LIGT3.BZ",
    "Identifier": "P63529104",
-   "Weight": "0.61",
+   "Weight": "0.6",
    "Market Value": "912909.67",
    "Shares Held": "2113442",
    "Asset Category": "Utilities"
@@ -598,80 +616,71 @@
    "Name": "PT Timah Tbk",
    "Ticker": "TINS.IJ",
    "Identifier": "Y7148A124",
-   "Weight": "0.61",
-   "Market Value": "915572.65",
+   "Weight": "0.6",
+   "Market Value": "910531.76",
    "Shares Held": "5845487",
    "Asset Category": "Materials"
   },
   {
-   "Name": "Sok Marketler Ticaret AS",
-   "Ticker": "SOKM.TI",
-   "Identifier": "M8T8CL101",
-   "Weight": "0.61",
-   "Market Value": "919211.62",
-   "Shares Held": "1377671",
-   "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Grindrod Limited",
-   "Ticker": "GND.SJ",
-   "Identifier": "S3302L128",
+   "Name": "Tekfen Holding A.S.",
+   "Ticker": "TKFEN.TI",
+   "Identifier": "M8788F103",
    "Weight": "0.6",
-   "Market Value": "899686.4",
-   "Shares Held": "515990",
+   "Market Value": "901043.55",
+   "Shares Held": "257671",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "SPR Auto Technologies Limited",
-   "Ticker": "SHRIPIST.IS",
-   "Identifier": "Y77618117",
-   "Weight": "0.6",
-   "Market Value": "910626.83",
-   "Shares Held": "18751",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "ADLINK Technology Inc.",
    "Ticker": "6166.TT",
    "Identifier": "Y0014R107",
-   "Weight": "0.58",
-   "Market Value": "875777.44",
+   "Weight": "0.57",
+   "Market Value": "861380.54",
    "Shares Held": "218223",
    "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Genius Electronic Optical Co., Ltd.",
-   "Ticker": "3406.TT",
-   "Identifier": "Y2692U113",
-   "Weight": "0.58",
-   "Market Value": "881222.29",
-   "Shares Held": "43485",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Ta Chen Stainless Pipe Co., Ltd.",
-   "Ticker": "2027.TT",
-   "Identifier": "Y8358R104",
-   "Weight": "0.58",
-   "Market Value": "873238.81",
-   "Shares Held": "611677",
-   "Asset Category": "Materials"
   },
   {
    "Name": "Depo Auto Parts Industrial Co., Ltd.",
    "Ticker": "6605.TT",
    "Identifier": "Y2032B106",
    "Weight": "0.57",
-   "Market Value": "863290.77",
+   "Market Value": "858731.71",
    "Shares Held": "211082",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Dogan Sirketler Grubu Holding A.S.",
+   "Ticker": "DOHOL.TI",
+   "Identifier": "M2810S100",
+   "Weight": "0.57",
+   "Market Value": "865413.62",
+   "Shares Held": "2434359",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Fortress Real Estate Investments Limited (Class B)",
+   "Ticker": "FFB.SJ",
+   "Identifier": "S30253108",
+   "Weight": "0.57",
+   "Market Value": "853577.61",
+   "Shares Held": "592182",
+   "Asset Category": "Real Estate"
+  },
+  {
+   "Name": "Genius Electronic Optical Co., Ltd.",
+   "Ticker": "3406.TT",
+   "Identifier": "Y2692U113",
+   "Weight": "0.57",
+   "Market Value": "854942.38",
+   "Shares Held": "43485",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Ho Tung Chemical Corp.",
    "Ticker": "1714.TT",
    "Identifier": "Y37243105",
    "Weight": "0.57",
-   "Market Value": "858756.8",
+   "Market Value": "858386.68",
    "Shares Held": "2345382",
    "Asset Category": "Materials"
   },
@@ -680,35 +689,35 @@
    "Ticker": "MTH.SJ",
    "Identifier": "S5252J102",
    "Weight": "0.57",
-   "Market Value": "864473.48",
+   "Market Value": "864516.97",
    "Shares Held": "139332",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Ta Chen Stainless Pipe Co., Ltd.",
+   "Ticker": "2027.TT",
+   "Identifier": "Y8358R104",
+   "Weight": "0.57",
+   "Market Value": "866793.71",
+   "Shares Held": "611677",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "TR Anadolu Metal Madencilik Isletmeleri A.S.",
+   "Ticker": "TRMET.TI",
+   "Identifier": "M6411H108",
+   "Weight": "0.57",
+   "Market Value": "857966.92",
+   "Shares Held": "443971",
+   "Asset Category": "Materials"
   },
   {
    "Name": "Vukile Property Fund Limited",
    "Ticker": "VKE.SJ",
    "Identifier": "S9468N170",
    "Weight": "0.57",
-   "Market Value": "855269.24",
+   "Market Value": "858346.41",
    "Shares Held": "610551",
-   "Asset Category": "Real Estate"
-  },
-  {
-   "Name": "Dogan Sirketler Grubu Holding A.S.",
-   "Ticker": "DOHOL.TI",
-   "Identifier": "M2810S100",
-   "Weight": "0.56",
-   "Market Value": "851451.05",
-   "Shares Held": "2434359",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
-   "Name": "Fortress Real Estate Investments Limited (Class B)",
-   "Ticker": "FFB.SJ",
-   "Identifier": "S30253108",
-   "Weight": "0.56",
-   "Market Value": "850850.57",
-   "Shares Held": "592182",
    "Asset Category": "Real Estate"
   },
   {
@@ -716,26 +725,17 @@
    "Ticker": "CPIN.IJ",
    "Identifier": "Y71207164",
    "Weight": "0.56",
-   "Market Value": "846085.66",
+   "Market Value": "845278.92",
    "Shares Held": "7346351",
    "Asset Category": "Consumer Staples"
   },
   {
-   "Name": "Tekfen Holding A.S.",
-   "Ticker": "TKFEN.TI",
-   "Identifier": "M8788F103",
+   "Name": "TSRC Corporation",
+   "Ticker": "2103.TT",
+   "Identifier": "Y84690109",
    "Weight": "0.56",
-   "Market Value": "843736.71",
-   "Shares Held": "257671",
-   "Asset Category": "Industrials"
-  },
-  {
-   "Name": "TR Anadolu Metal Madencilik Isletmeleri A.S.",
-   "Ticker": "TRMET.TI",
-   "Identifier": "M6411H108",
-   "Weight": "0.56",
-   "Market Value": "840181.07",
-   "Shares Held": "443971",
+   "Market Value": "848268.17",
+   "Shares Held": "1374735",
    "Asset Category": "Materials"
   },
   {
@@ -743,7 +743,7 @@
    "Ticker": "1608.TT",
    "Identifier": "Y37398107",
    "Weight": "0.55",
-   "Market Value": "826535.18",
+   "Market Value": "825024.41",
    "Shares Held": "1067559",
    "Asset Category": "Industrials"
   },
@@ -757,29 +757,29 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "TSRC Corporation",
-   "Ticker": "2103.TT",
-   "Identifier": "Y84690109",
-   "Weight": "0.55",
-   "Market Value": "835225.04",
-   "Shares Held": "1374735",
-   "Asset Category": "Materials"
-  },
-  {
    "Name": "ENEA S.A.",
    "Ticker": "ENA.PW",
    "Identifier": "X2232G104",
    "Weight": "0.54",
-   "Market Value": "810419.78",
+   "Market Value": "814078.46",
    "Shares Held": "163413",
    "Asset Category": "Utilities"
+  },
+  {
+   "Name": "Grand Pacific Petrochemical Corporation",
+   "Ticker": "1312.TT",
+   "Identifier": "Y2846G101",
+   "Weight": "0.54",
+   "Market Value": "811565.53",
+   "Shares Held": "2579920",
+   "Asset Category": "Materials"
   },
   {
    "Name": "PT Bukit Asam Persero Tbk",
    "Ticker": "PTBA.IJ",
    "Identifier": "Y8520P101",
    "Weight": "0.54",
-   "Market Value": "820709.96",
+   "Market Value": "819899.98",
    "Shares Held": "5227217",
    "Asset Category": "Energy"
   },
@@ -788,34 +788,16 @@
    "Ticker": "TRENJ.TI",
    "Identifier": "M5698Y107",
    "Weight": "0.54",
-   "Market Value": "811677.73",
+   "Market Value": "817097.87",
    "Shares Held": "622073",
    "Asset Category": "Energy"
-  },
-  {
-   "Name": "Grand Pacific Petrochemical Corporation",
-   "Ticker": "1312.TT",
-   "Identifier": "Y2846G101",
-   "Weight": "0.53",
-   "Market Value": "796871.51",
-   "Shares Held": "2579920",
-   "Asset Category": "Materials"
-  },
-  {
-   "Name": "Nationgate Holdings Berhad",
-   "Ticker": "NATGATE.MK",
-   "Identifier": "-",
-   "Weight": "0.53",
-   "Market Value": "799114.24",
-   "Shares Held": "2113800",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "PT Sarana Menara Nusantara Tbk",
    "Ticker": "TOWR.IJ",
    "Identifier": "Y71369113",
    "Weight": "0.53",
-   "Market Value": "802486.43",
+   "Market Value": "801061.34",
    "Shares Held": "40772252",
    "Asset Category": "Communication Services"
   },
@@ -824,7 +806,7 @@
    "Ticker": "2637.TT",
    "Identifier": "G9721M103",
    "Weight": "0.53",
-   "Market Value": "803210.6",
+   "Market Value": "803219.98",
    "Shares Held": "301080",
    "Asset Category": "Industrials"
   },
@@ -833,7 +815,7 @@
    "Ticker": "BFT.PW",
    "Identifier": "X071AA119",
    "Weight": "0.52",
-   "Market Value": "779661.16",
+   "Market Value": "781147.87",
    "Shares Held": "461",
    "Asset Category": "Industrials"
   },
@@ -856,22 +838,31 @@
    "Asset Category": "Consumer Staples"
   },
   {
-   "Name": "ChipMOS TECHNOLOGIES INC.",
-   "Ticker": "8150.TT",
-   "Identifier": "Y1566L100",
+   "Name": "Nationgate Holdings Berhad",
+   "Ticker": "NATGATE.MK",
+   "Identifier": "-",
    "Weight": "0.51",
-   "Market Value": "767282.26",
-   "Shares Held": "422474",
+   "Market Value": "772535.7",
+   "Shares Held": "2113800",
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "Vamos Locacao de Caminhoes, Maquinas e Equipamentos S.A.",
-   "Ticker": "VAMO3.BZ",
-   "Identifier": "P9680U112",
+   "Name": "Shinkong Insurance Co., Ltd.",
+   "Ticker": "2850.TT",
+   "Identifier": "Y7753R107",
    "Weight": "0.51",
-   "Market Value": "761287.07",
-   "Shares Held": "1462694",
-   "Asset Category": "Industrials"
+   "Market Value": "767502.65",
+   "Shares Held": "178066",
+   "Asset Category": "Financials"
+  },
+  {
+   "Name": "ChipMOS TECHNOLOGIES INC.",
+   "Ticker": "8150.TT",
+   "Identifier": "Y1566L100",
+   "Weight": "0.5",
+   "Market Value": "760327.97",
+   "Shares Held": "422474",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Sendas Distribuidora SA",
@@ -883,65 +874,56 @@
    "Asset Category": "Consumer Staples"
   },
   {
-   "Name": "Shinkong Insurance Co., Ltd.",
-   "Ticker": "2850.TT",
-   "Identifier": "Y7753R107",
+   "Name": "Vamos Locacao de Caminhoes, Maquinas e Equipamentos S.A.",
+   "Ticker": "VAMO3.BZ",
+   "Identifier": "P9680U112",
    "Weight": "0.5",
-   "Market Value": "756386.94",
-   "Shares Held": "178066",
-   "Asset Category": "Financials"
+   "Market Value": "761287.07",
+   "Shares Held": "1462694",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Marketech International Corp.",
    "Ticker": "6196.TT",
    "Identifier": "Y5845V102",
    "Weight": "0.49",
-   "Market Value": "731986.32",
+   "Market Value": "736619.67",
    "Shares Held": "82694",
    "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Walton Advanced Engineering, Inc.",
-   "Ticker": "8110.TT",
-   "Identifier": "Y9494V108",
-   "Weight": "0.49",
-   "Market Value": "734668.32",
-   "Shares Held": "786564",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Vulcabras SA",
-   "Ticker": "VULC3.BZ",
-   "Identifier": "P98074118",
-   "Weight": "0.48",
-   "Market Value": "716244.02",
-   "Shares Held": "455105",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "PT Medco Energi Internasional Tbk",
    "Ticker": "MEDC.IJ",
    "Identifier": "Y7129J136",
    "Weight": "0.47",
-   "Market Value": "707255.65",
+   "Market Value": "706846.67",
    "Shares Held": "11733018",
    "Asset Category": "Energy"
   },
   {
-   "Name": "Yankey Engineering Co., Ltd.",
-   "Ticker": "6691.TT",
-   "Identifier": "Y973A5108",
+   "Name": "Vulcabras SA",
+   "Ticker": "VULC3.BZ",
+   "Identifier": "P98074118",
    "Weight": "0.47",
-   "Market Value": "709369.78",
-   "Shares Held": "40367",
-   "Asset Category": "Industrials"
+   "Market Value": "716244.02",
+   "Shares Held": "455105",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Walton Advanced Engineering, Inc.",
+   "Ticker": "8110.TT",
+   "Identifier": "Y9494V108",
+   "Weight": "0.47",
+   "Market Value": "714928.4",
+   "Shares Held": "786564",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Amata Corp Public Company Ltd.",
    "Ticker": "AMATA.TB",
    "Identifier": "Y0099Y159",
    "Weight": "0.46",
-   "Market Value": "697170.76",
+   "Market Value": "689618.63",
    "Shares Held": "941600",
    "Asset Category": "Real Estate"
   },
@@ -949,17 +931,26 @@
    "Name": "Corporacion Inmobiliaria Vesta S.A.B. de C.V.",
    "Ticker": "-",
    "Identifier": "P9781N108",
-   "Weight": "0.45",
-   "Market Value": "682186.36",
+   "Weight": "0.46",
+   "Market Value": "689305.64",
    "Shares Held": "188309",
    "Asset Category": "Real Estate"
+  },
+  {
+   "Name": "Yankey Engineering Co., Ltd.",
+   "Ticker": "6691.TT",
+   "Identifier": "Y973A5108",
+   "Weight": "0.46",
+   "Market Value": "702066.63",
+   "Shares Held": "40367",
+   "Asset Category": "Industrials"
   },
   {
    "Name": "Shandong Weigao Group Medical Polymer Co. Ltd. (Class H)",
    "Ticker": "1066.HK",
    "Identifier": "Y76810103",
-   "Weight": "0.44",
-   "Market Value": "669641.12",
+   "Weight": "0.43",
+   "Market Value": "651716.21",
    "Shares Held": "1433017",
    "Asset Category": "Health Care"
   },
@@ -967,18 +958,9 @@
    "Name": "Taiwan Surface Mounting Technology Corp.",
    "Ticker": "6278.TT",
    "Identifier": "Y84660102",
-   "Weight": "0.44",
-   "Market Value": "664610.49",
-   "Shares Held": "133136",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Ta Liang Technology Co., Ltd.",
-   "Ticker": "3167.TT",
-   "Identifier": "Y84619124",
    "Weight": "0.43",
-   "Market Value": "644219.88",
-   "Shares Held": "43628",
+   "Market Value": "642303.38",
+   "Shares Held": "133136",
    "Asset Category": "Information Technology"
   },
   {
@@ -995,7 +977,7 @@
    "Ticker": "BCPG.TB",
    "Identifier": "Y0760S101",
    "Weight": "0.42",
-   "Market Value": "627023.39",
+   "Market Value": "632326.08",
    "Shares Held": "3211800",
    "Asset Category": "Utilities"
   },
@@ -1013,34 +995,34 @@
    "Ticker": "5522.TT",
    "Identifier": "Y2642L106",
    "Weight": "0.42",
-   "Market Value": "633194.62",
+   "Market Value": "628436.25",
    "Shares Held": "317202",
    "Asset Category": "Real Estate"
-  },
-  {
-   "Name": "Indian Rupee",
-   "Ticker": "-",
-   "Identifier": "$INR",
-   "Weight": "0.42",
-   "Market Value": "640436.67",
-   "Shares Held": "59463776",
-   "Asset Category": "Other"
   },
   {
    "Name": "PT Indofood Sukses Makmur Tbk",
    "Ticker": "INDF.IJ",
    "Identifier": "Y7128X128",
    "Weight": "0.42",
-   "Market Value": "636731.93",
+   "Market Value": "636169.12",
    "Shares Held": "1616747",
    "Asset Category": "Consumer Staples"
+  },
+  {
+   "Name": "Ta Liang Technology Co., Ltd.",
+   "Ticker": "3167.TT",
+   "Identifier": "Y84619124",
+   "Weight": "0.42",
+   "Market Value": "637377.09",
+   "Shares Held": "43628",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Topco Scientific Co., Ltd.",
    "Ticker": "5434.TT",
    "Identifier": "Y8896T109",
    "Weight": "0.42",
-   "Market Value": "640374.1",
+   "Market Value": "629056.66",
    "Shares Held": "52386",
    "Asset Category": "Information Technology"
   },
@@ -1063,38 +1045,38 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "PT Darma Henwa Tbk",
-   "Ticker": "DEWA.IJ",
-   "Identifier": "Y711A6100",
-   "Weight": "0.41",
-   "Market Value": "614036.08",
-   "Shares Held": "47686840",
-   "Asset Category": "Materials"
-  },
-  {
    "Name": "Prima Marine Pcl",
    "Ticker": "PRM.TB",
    "Identifier": "Y707BT107",
    "Weight": "0.4",
-   "Market Value": "601886.41",
+   "Market Value": "605299.74",
    "Shares Held": "2344500",
    "Asset Category": "Energy"
   },
   {
-   "Name": "Visual Photonics Epitaxy Co., Ltd.",
-   "Ticker": "2455.TT",
-   "Identifier": "Y9379U100",
+   "Name": "PT Darma Henwa Tbk",
+   "Ticker": "DEWA.IJ",
+   "Identifier": "Y711A6100",
+   "Weight": "0.4",
+   "Market Value": "610805.66",
+   "Shares Held": "47686840",
+   "Asset Category": "Materials"
+  },
+  {
+   "Name": "Ulker Biskuvi Sanayi A.S.",
+   "Ticker": "ULKER.TI",
+   "Identifier": "M90358108",
    "Weight": "0.39",
-   "Market Value": "584171.41",
-   "Shares Held": "70110",
-   "Asset Category": "Information Technology"
+   "Market Value": "585531.82",
+   "Shares Held": "535881",
+   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "Ayala Land, Inc.",
    "Ticker": "ALI.PM",
    "Identifier": "Y0488F100",
    "Weight": "0.38",
-   "Market Value": "568452.31",
+   "Market Value": "566997.74",
    "Shares Held": "2511800",
    "Asset Category": "Real Estate"
   },
@@ -1121,26 +1103,17 @@
    "Ticker": "SPALI.TB",
    "Identifier": "Y8309K182",
    "Weight": "0.38",
-   "Market Value": "574697.52",
+   "Market Value": "576560.57",
    "Shares Held": "1282800",
    "Asset Category": "Real Estate"
   },
   {
-   "Name": "Ulker Biskuvi Sanayi A.S.",
-   "Ticker": "ULKER.TI",
-   "Identifier": "M90358108",
+   "Name": "Visual Photonics Epitaxy Co., Ltd.",
+   "Ticker": "2455.TT",
+   "Identifier": "Y9379U100",
    "Weight": "0.38",
-   "Market Value": "578786.76",
-   "Shares Held": "535881",
-   "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Ennoconn Corporation",
-   "Ticker": "6414.TT",
-   "Identifier": "Y229BK101",
-   "Weight": "0.37",
-   "Market Value": "562846.38",
-   "Shares Held": "49361",
+   "Market Value": "567267.33",
+   "Shares Held": "70110",
    "Asset Category": "Information Technology"
   },
   {
@@ -1148,7 +1121,7 @@
    "Ticker": "6456.TT",
    "Identifier": "G3808R101",
    "Weight": "0.37",
-   "Market Value": "559287.03",
+   "Market Value": "557280.94",
    "Shares Held": "315484",
    "Asset Category": "Information Technology"
   },
@@ -1157,52 +1130,43 @@
    "Ticker": "2072.TT",
    "Identifier": "Y1248U106",
    "Weight": "0.36",
-   "Market Value": "548380.02",
+   "Market Value": "542095.52",
    "Shares Held": "220717",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Ennoconn Corporation",
+   "Ticker": "6414.TT",
+   "Identifier": "Y229BK101",
+   "Weight": "0.36",
+   "Market Value": "545701.73",
+   "Shares Held": "49361",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Guoquan Food (Shanghai) Co., Ltd. (Class H)",
    "Ticker": "2517.HK",
    "Identifier": "Y295AD109",
    "Weight": "0.36",
-   "Market Value": "544814.95",
+   "Market Value": "544199.02",
    "Shares Held": "4903327",
    "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Hana Microelectronics Pcl",
-   "Ticker": "HANA.TB",
-   "Identifier": "Y29876102",
-   "Weight": "0.36",
-   "Market Value": "535717.03",
-   "Shares Held": "399700",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "IJM Corporation Bhd",
    "Ticker": "IJM.MK",
    "Identifier": "Y3882M101",
    "Weight": "0.36",
-   "Market Value": "548948.24",
+   "Market Value": "551259.19",
    "Shares Held": "852300",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Malaysian Ringgit",
-   "Ticker": "-",
-   "Identifier": "$MYR",
-   "Weight": "0.36",
-   "Market Value": "549080.57",
-   "Shares Held": "2288733",
-   "Asset Category": "Other"
   },
   {
    "Name": "Pegavision Corporation",
    "Ticker": "6491.TT",
    "Identifier": "Y67850100",
    "Weight": "0.36",
-   "Market Value": "542577.29",
+   "Market Value": "542752.28",
    "Shares Held": "46851",
    "Asset Category": "Health Care"
   },
@@ -1211,36 +1175,45 @@
    "Ticker": "TFG.SJ",
    "Identifier": "S29260155",
    "Weight": "0.36",
-   "Market Value": "545977.96",
+   "Market Value": "550872.5",
    "Shares Held": "207676",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "African Rainbow Minerals Ltd.",
+   "Ticker": "ARI.SJ",
+   "Identifier": "S01680107",
+   "Weight": "0.35",
+   "Market Value": "531026.8",
+   "Shares Held": "62308",
+   "Asset Category": "Materials"
   },
   {
    "Name": "China Motor Corporation",
    "Ticker": "2204.TT",
    "Identifier": "Y1499J107",
    "Weight": "0.35",
-   "Market Value": "525957.92",
+   "Market Value": "527078.1",
    "Shares Held": "369973",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Hana Microelectronics Pcl",
+   "Ticker": "HANA.TB",
+   "Identifier": "Y29876102",
+   "Weight": "0.35",
+   "Market Value": "526572.06",
+   "Shares Held": "399700",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Kinik Company",
    "Ticker": "1560.TT",
    "Identifier": "Y4789C113",
    "Weight": "0.35",
-   "Market Value": "533652.01",
+   "Market Value": "522374.4",
    "Shares Held": "30140",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "African Rainbow Minerals Ltd.",
-   "Ticker": "ARI.SJ",
-   "Identifier": "S01680107",
-   "Weight": "0.34",
-   "Market Value": "518528.9",
-   "Shares Held": "62308",
-   "Asset Category": "Materials"
   },
   {
    "Name": "Auren Energia SA",
@@ -1256,7 +1229,7 @@
    "Ticker": "EPG.TB",
    "Identifier": "Y2218H109",
    "Weight": "0.34",
-   "Market Value": "507898.09",
+   "Market Value": "510488.78",
    "Shares Held": "3343800",
    "Asset Category": "Materials"
   },
@@ -1265,70 +1238,70 @@
    "Ticker": "HYP.SJ",
    "Identifier": "S3723H102",
    "Weight": "0.34",
-   "Market Value": "509041.59",
+   "Market Value": "512356.48",
    "Shares Held": "160792",
    "Asset Category": "Real Estate"
-  },
-  {
-   "Name": "Micro-Star International Co., Ltd.",
-   "Ticker": "2377.TT",
-   "Identifier": "Y6037M108",
-   "Weight": "0.34",
-   "Market Value": "504980.91",
-   "Shares Held": "128143",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "Sri Trang Agro-Industry Pcl",
    "Ticker": "STA.TB",
    "Identifier": "Y81375225",
-   "Weight": "0.33",
-   "Market Value": "502307.41",
+   "Weight": "0.34",
+   "Market Value": "511505.45",
    "Shares Held": "935600",
    "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "Micro-Star International Co., Ltd.",
+   "Ticker": "2377.TT",
+   "Identifier": "Y6037M108",
+   "Weight": "0.33",
+   "Market Value": "496122.44",
+   "Shares Held": "128143",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Nankang Rubber Tire Corp., Ltd.",
+   "Ticker": "2101.TT",
+   "Identifier": "Y62036101",
+   "Weight": "0.33",
+   "Market Value": "493267.84",
+   "Shares Held": "647140",
+   "Asset Category": "Consumer Discretionary"
+  },
+  {
+   "Name": "StoneCo Ltd. (Class A)",
+   "Ticker": "STNE",
+   "Identifier": "G85158106",
+   "Weight": "0.33",
+   "Market Value": "495532.76",
+   "Shares Held": "65116",
+   "Asset Category": "Financials"
   },
   {
    "Name": "ZhongAn Online P & C Insurance Co., Ltd. (Class H)",
    "Ticker": "6060.HK",
    "Identifier": "Y989DF109",
    "Weight": "0.33",
-   "Market Value": "503976.91",
+   "Market Value": "500838.79",
    "Shares Held": "488005",
    "Asset Category": "Financials"
-  },
-  {
-   "Name": "Nankang Rubber Tire Corp., Ltd.",
-   "Ticker": "2101.TT",
-   "Identifier": "Y62036101",
-   "Weight": "0.32",
-   "Market Value": "489792.63",
-   "Shares Held": "647140",
-   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "PT Surya Esa Perkasa Tbk",
    "Ticker": "ESSA.IJ",
    "Identifier": "Y83134109",
    "Weight": "0.32",
-   "Market Value": "479476.28",
+   "Market Value": "478291.89",
    "Shares Held": "19074736",
    "Asset Category": "Materials"
-  },
-  {
-   "Name": "StoneCo Ltd. (Class A)",
-   "Ticker": "STNE",
-   "Identifier": "G85158106",
-   "Weight": "0.32",
-   "Market Value": "489672.32",
-   "Shares Held": "65116",
-   "Asset Category": "Financials"
   },
   {
    "Name": "Turkiye Sise ve Cam Fabrikalari A.S. (Sisecam)",
    "Ticker": "SISE.TI",
    "Identifier": "M9013U105",
    "Weight": "0.32",
-   "Market Value": "486766.26",
+   "Market Value": "486292.09",
    "Shares Held": "812336",
    "Asset Category": "Industrials"
   },
@@ -1337,7 +1310,7 @@
    "Ticker": "3033.TT",
    "Identifier": "Y9533L103",
    "Weight": "0.32",
-   "Market Value": "480685.24",
+   "Market Value": "482225.05",
    "Shares Held": "454212",
    "Asset Category": "Information Technology"
   },
@@ -1351,29 +1324,29 @@
    "Asset Category": "Consumer Staples"
   },
   {
-   "Name": "Azzas 2154 SA",
-   "Ticker": "AZZA3.BZ",
-   "Identifier": "P0R0NH101",
-   "Weight": "0.3",
-   "Market Value": "444922.62",
-   "Shares Held": "180940",
-   "Asset Category": "Consumer Discretionary"
-  },
-  {
    "Name": "Mega Union Technology Inc.",
    "Ticker": "6944.TT",
    "Identifier": "Y593AH108",
-   "Weight": "0.29",
-   "Market Value": "437757.98",
+   "Weight": "0.3",
+   "Market Value": "447120.18",
    "Shares Held": "24970",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "Azzas 2154 SA",
+   "Ticker": "AZZA3.BZ",
+   "Identifier": "P0R0NH101",
+   "Weight": "0.29",
+   "Market Value": "444922.62",
+   "Shares Held": "180940",
+   "Asset Category": "Consumer Discretionary"
   },
   {
    "Name": "AG Andaolu Grubu Holding A.S. (Class A)",
    "Ticker": "AGHOL.TI",
    "Identifier": "M9879B100",
    "Weight": "0.28",
-   "Market Value": "415166.16",
+   "Market Value": "417951.61",
    "Shares Held": "947042",
    "Asset Category": "Industrials"
   },
@@ -1382,7 +1355,7 @@
    "Ticker": "6533.TT",
    "Identifier": "Y0R7YV103",
    "Weight": "0.28",
-   "Market Value": "423720.73",
+   "Market Value": "424702.27",
    "Shares Held": "58021",
    "Asset Category": "Information Technology"
   },
@@ -1391,7 +1364,7 @@
    "Ticker": "2354.TT",
    "Identifier": "Y3002R105",
    "Weight": "0.28",
-   "Market Value": "424242.13",
+   "Market Value": "421363.57",
    "Shares Held": "294518",
    "Asset Category": "Information Technology"
   },
@@ -1400,45 +1373,27 @@
    "Ticker": "3673.TT",
    "Identifier": "G89843109",
    "Weight": "0.28",
-   "Market Value": "425844.75",
+   "Market Value": "424803.19",
    "Shares Held": "256285",
    "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Turkiye Sigorta AS",
+   "Ticker": "TURSG.TI",
+   "Identifier": "M5246Z101",
+   "Weight": "0.28",
+   "Market Value": "417134.7",
+   "Shares Held": "8281327",
+   "Asset Category": "Financials"
   },
   {
    "Name": "UWC Berhad",
    "Ticker": "UWC.MK",
    "Identifier": "Y9332A100",
    "Weight": "0.28",
-   "Market Value": "427714.73",
+   "Market Value": "428528.97",
    "Shares Held": "350837",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "Turkiye Sigorta AS",
-   "Ticker": "TURSG.TI",
-   "Identifier": "M5246Z101",
-   "Weight": "0.27",
-   "Market Value": "401431.21",
-   "Shares Held": "8281327",
-   "Asset Category": "Financials"
-  },
-  {
-   "Name": "Cheng Uei Precision Industry Co., Ltd. (Foxlink)",
-   "Ticker": "2392.TT",
-   "Identifier": "Y13077105",
-   "Weight": "0.26",
-   "Market Value": "386631.1",
-   "Shares Held": "465132",
-   "Asset Category": "Information Technology"
-  },
-  {
-   "Name": "Episil-Precision Inc.",
-   "Ticker": "3016.TT",
-   "Identifier": "Y7082Y104",
-   "Weight": "0.26",
-   "Market Value": "389964.59",
-   "Shares Held": "171742",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "Alpargatas SA (Preference)",
@@ -1450,12 +1405,21 @@
    "Asset Category": "Consumer Discretionary"
   },
   {
-   "Name": "Wistron NeWeb Corporation",
-   "Ticker": "6285.TT",
-   "Identifier": "Y96739100",
-   "Weight": "0.24",
-   "Market Value": "358144.65",
-   "Shares Held": "40994",
+   "Name": "Cheng Uei Precision Industry Co., Ltd. (Foxlink)",
+   "Ticker": "2392.TT",
+   "Identifier": "Y13077105",
+   "Weight": "0.25",
+   "Market Value": "379156.96",
+   "Shares Held": "465132",
+   "Asset Category": "Information Technology"
+  },
+  {
+   "Name": "Episil-Precision Inc.",
+   "Ticker": "3016.TT",
+   "Identifier": "Y7082Y104",
+   "Weight": "0.25",
+   "Market Value": "377135.27",
+   "Shares Held": "171742",
    "Asset Category": "Information Technology"
   },
   {
@@ -1463,34 +1427,25 @@
    "Ticker": "8039.TT",
    "Identifier": "Y83737109",
    "Weight": "0.23",
-   "Market Value": "349761.4",
+   "Market Value": "352034.52",
    "Shares Held": "96586",
    "Asset Category": "Information Technology"
   },
   {
-   "Name": "Betagro Public Company Limited",
-   "Ticker": "BTG.TB",
-   "Identifier": "Y0880B103",
-   "Weight": "0.22",
-   "Market Value": "325151.84",
-   "Shares Held": "509900",
-   "Asset Category": "Consumer Staples"
-  },
-  {
-   "Name": "Exxaro Resources Limited",
-   "Ticker": "EXX.SJ",
-   "Identifier": "S26949107",
-   "Weight": "0.22",
-   "Market Value": "325020.84",
-   "Shares Held": "29165",
-   "Asset Category": "Energy"
+   "Name": "Wistron NeWeb Corporation",
+   "Ticker": "6285.TT",
+   "Identifier": "Y96739100",
+   "Weight": "0.23",
+   "Market Value": "345326.18",
+   "Shares Held": "40994",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Zhejiang Expressway Company, Ltd.",
    "Ticker": "576.HK",
    "Identifier": "Y9891F102",
    "Weight": "0.22",
-   "Market Value": "330580.37",
+   "Market Value": "333107.6",
    "Shares Held": "401103",
    "Asset Category": "Industrials"
   },
@@ -1499,18 +1454,36 @@
    "Ticker": "BGRIM.TB",
    "Identifier": "Y0882K101",
    "Weight": "0.21",
-   "Market Value": "317272.53",
+   "Market Value": "315125.26",
    "Shares Held": "554000",
    "Asset Category": "Utilities"
+  },
+  {
+   "Name": "Betagro Public Company Limited",
+   "Ticker": "BTG.TB",
+   "Identifier": "Y0880B103",
+   "Weight": "0.21",
+   "Market Value": "321599.17",
+   "Shares Held": "509900",
+   "Asset Category": "Consumer Staples"
   },
   {
    "Name": "Engie Energia Chile S.A.",
    "Ticker": "ECL.CI",
    "Identifier": "P3762T101",
    "Weight": "0.21",
-   "Market Value": "314022.57",
+   "Market Value": "311912.08",
    "Shares Held": "160027",
    "Asset Category": "Utilities"
+  },
+  {
+   "Name": "Exxaro Resources Limited",
+   "Ticker": "EXX.SJ",
+   "Identifier": "S26949107",
+   "Weight": "0.21",
+   "Market Value": "324722.19",
+   "Shares Held": "29165",
+   "Asset Category": "Energy"
   },
   {
    "Name": "Intelbras SA Industria de Telecomunicacao Electronica Brasileira",
@@ -1526,7 +1499,7 @@
    "Ticker": "PLANB.TB",
    "Identifier": "Y6987F103",
    "Weight": "0.21",
-   "Market Value": "312159.58",
+   "Market Value": "318174.12",
    "Shares Held": "1466800",
    "Asset Category": "Communication Services"
   },
@@ -1535,7 +1508,7 @@
    "Ticker": "696.HK",
    "Identifier": "Y8972V101",
    "Weight": "0.21",
-   "Market Value": "309276.72",
+   "Market Value": "310161.77",
    "Shares Held": "264273",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1544,7 +1517,7 @@
    "Ticker": "CENTEL.TB",
    "Identifier": "Y12431170",
    "Weight": "0.2",
-   "Market Value": "299596.1",
+   "Market Value": "300648.99",
    "Shares Held": "232900",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1553,7 +1526,7 @@
    "Ticker": "6257.TT",
    "Identifier": "Y79355106",
    "Weight": "0.2",
-   "Market Value": "307389.32",
+   "Market Value": "300689.6",
    "Shares Held": "76177",
    "Asset Category": "Information Technology"
   },
@@ -1562,7 +1535,7 @@
    "Ticker": "2006.TT",
    "Identifier": "Y90030100",
    "Weight": "0.2",
-   "Market Value": "307593.79",
+   "Market Value": "304617.16",
    "Shares Held": "113284",
    "Asset Category": "Materials"
   },
@@ -1571,7 +1544,7 @@
    "Ticker": "AWC.TB",
    "Identifier": "Y04022110",
    "Weight": "0.19",
-   "Market Value": "285548.52",
+   "Market Value": "289031.71",
    "Shares Held": "3247300",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1580,7 +1553,7 @@
    "Ticker": "552.HK",
    "Identifier": "Y1436A102",
    "Weight": "0.19",
-   "Market Value": "281059.92",
+   "Market Value": "281405.1",
    "Shares Held": "580498",
    "Asset Category": "Industrials"
   },
@@ -1589,7 +1562,7 @@
    "Ticker": "CCOLA.TI",
    "Identifier": "M2R39A121",
    "Weight": "0.19",
-   "Market Value": "285795.15",
+   "Market Value": "284870.94",
    "Shares Held": "192465",
    "Asset Category": "Consumer Staples"
   },
@@ -1598,7 +1571,7 @@
    "Ticker": "ENJSA.TI",
    "Identifier": "M4049T107",
    "Weight": "0.19",
-   "Market Value": "285325.12",
+   "Market Value": "287691.96",
    "Shares Held": "141428",
    "Asset Category": "Utilities"
   },
@@ -1607,7 +1580,7 @@
    "Ticker": "LABB.MM",
    "Identifier": "P48318102",
    "Weight": "0.19",
-   "Market Value": "291297.49",
+   "Market Value": "291248.66",
    "Shares Held": "435272",
    "Asset Category": "Health Care"
   },
@@ -1621,11 +1594,20 @@
    "Asset Category": "Industrials"
   },
   {
+   "Name": "Mitac Holdings Corp.",
+   "Ticker": "3706.TT",
+   "Identifier": "Y60778100",
+   "Weight": "0.19",
+   "Market Value": "279640.21",
+   "Shares Held": "123105",
+   "Asset Category": "Information Technology"
+  },
+  {
    "Name": "Poly Property Services Co., Ltd. (Class H)",
    "Ticker": "6049.HK",
    "Identifier": "Y6S9JU104",
    "Weight": "0.19",
-   "Market Value": "288313.35",
+   "Market Value": "287976.23",
    "Shares Held": "85185",
    "Asset Category": "Real Estate"
   },
@@ -1634,7 +1616,7 @@
    "Ticker": "SMGR.IJ",
    "Identifier": "Y7142G168",
    "Weight": "0.19",
-   "Market Value": "284421.47",
+   "Market Value": "283858.38",
    "Shares Held": "3749169",
    "Asset Category": "Materials"
   },
@@ -1643,7 +1625,7 @@
    "Ticker": "SAWAD.TB",
    "Identifier": "Y81387113",
    "Weight": "0.19",
-   "Market Value": "285723.08",
+   "Market Value": "284645",
    "Shares Held": "467700",
    "Asset Category": "Financials"
   },
@@ -1652,7 +1634,7 @@
    "Ticker": "GPW.PW",
    "Identifier": "X980AG100",
    "Weight": "0.19",
-   "Market Value": "284256.72",
+   "Market Value": "285173.44",
    "Shares Held": "11840",
    "Asset Category": "Financials"
   },
@@ -1661,7 +1643,7 @@
    "Ticker": "1798.HK",
    "Identifier": "Y1456S108",
    "Weight": "0.18",
-   "Market Value": "265913.82",
+   "Market Value": "267151.57",
    "Shares Held": "2435071",
    "Asset Category": "Utilities"
   },
@@ -1670,25 +1652,16 @@
    "Ticker": "CMPC.CI",
    "Identifier": "P3712V107",
    "Weight": "0.18",
-   "Market Value": "270695.01",
+   "Market Value": "270767.1",
    "Shares Held": "303316",
    "Asset Category": "Materials"
-  },
-  {
-   "Name": "Mitac Holdings Corp.",
-   "Ticker": "3706.TT",
-   "Identifier": "Y60778100",
-   "Weight": "0.18",
-   "Market Value": "275467.35",
-   "Shares Held": "123105",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "PagSeguro Digital Ltd. (Class A)",
    "Ticker": "PAGS",
    "Identifier": "G68707101",
    "Weight": "0.18",
-   "Market Value": "269577.63",
+   "Market Value": "271627.65",
    "Shares Held": "34167",
    "Asset Category": "Financials"
   },
@@ -1697,7 +1670,7 @@
    "Ticker": "RDF.SJ",
    "Identifier": "S6815L196",
    "Weight": "0.18",
-   "Market Value": "275116.71",
+   "Market Value": "277235.41",
    "Shares Held": "821449",
    "Asset Category": "Real Estate"
   },
@@ -1706,16 +1679,25 @@
    "Ticker": "2606.TT",
    "Identifier": "Y9046H102",
    "Weight": "0.18",
-   "Market Value": "265795.53",
+   "Market Value": "269178.22",
    "Shares Held": "131452",
    "Asset Category": "Industrials"
+  },
+  {
+   "Name": "US Dollar",
+   "Ticker": "-",
+   "Identifier": "$USD",
+   "Weight": "0.18",
+   "Market Value": "271600",
+   "Shares Held": "271600",
+   "Asset Category": "Other"
   },
   {
    "Name": "China National Building Material Company Ltd. (Class H)",
    "Ticker": "3323.HK",
    "Identifier": "Y15045100",
    "Weight": "0.17",
-   "Market Value": "256539.32",
+   "Market Value": "254112.57",
    "Shares Held": "740502",
    "Asset Category": "Materials"
   },
@@ -1724,7 +1706,7 @@
    "Ticker": "6177.TT",
    "Identifier": "Y1975L105",
    "Weight": "0.17",
-   "Market Value": "260865.14",
+   "Market Value": "258618.34",
    "Shares Held": "208287",
    "Asset Category": "Real Estate"
   },
@@ -1733,7 +1715,7 @@
    "Ticker": "BBTN.IJ",
    "Identifier": "Y71197100",
    "Weight": "0.17",
-   "Market Value": "249800.73",
+   "Market Value": "249551.55",
    "Shares Held": "5080649",
    "Asset Category": "Financials"
   },
@@ -1741,35 +1723,35 @@
    "Name": "Syntec Technology Co., Ltd.",
    "Ticker": "7750.TT",
    "Identifier": "Y834AM105",
-   "Weight": "0.17",
-   "Market Value": "251601.52",
+   "Weight": "0.16",
+   "Market Value": "242917.34",
    "Shares Held": "5051",
    "Asset Category": "Industrials"
-  },
-  {
-   "Name": "KCE Electronics Public Company Limited",
-   "Ticker": "KCE.TB",
-   "Identifier": "Y45958157",
-   "Weight": "0.16",
-   "Market Value": "234975.27",
-   "Shares Held": "133700",
-   "Asset Category": "Information Technology"
   },
   {
    "Name": "Cheng Loong Corp.",
    "Ticker": "1904.TT",
    "Identifier": "Y1306D103",
    "Weight": "0.15",
-   "Market Value": "224826.38",
+   "Market Value": "225422.53",
    "Shares Held": "393282",
    "Asset Category": "Materials"
+  },
+  {
+   "Name": "KCE Electronics Public Company Limited",
+   "Ticker": "KCE.TB",
+   "Identifier": "Y45958157",
+   "Weight": "0.15",
+   "Market Value": "232487.47",
+   "Shares Held": "133700",
+   "Asset Category": "Information Technology"
   },
   {
    "Name": "Sunonwealth Electric Machine Industry Co., Ltd.",
    "Ticker": "2421.TT",
    "Identifier": "Y8300T109",
    "Weight": "0.15",
-   "Market Value": "221759.4",
+   "Market Value": "222445.84",
    "Shares Held": "60281",
    "Asset Category": "Industrials"
   },
@@ -1778,7 +1760,7 @@
    "Ticker": "CCET.TB",
    "Identifier": "Y1062G142",
    "Weight": "0.14",
-   "Market Value": "205871.4",
+   "Market Value": "206822.04",
    "Shares Held": "1139200",
    "Asset Category": "Information Technology"
   },
@@ -1787,7 +1769,7 @@
    "Ticker": "6005.TT",
    "Identifier": "Y11003103",
    "Weight": "0.14",
-   "Market Value": "217593.25",
+   "Market Value": "217304.14",
    "Shares Held": "301861",
    "Asset Category": "Financials"
   },
@@ -1796,7 +1778,7 @@
    "Ticker": "2489.TT",
    "Identifier": "Y0124Y109",
    "Weight": "0.13",
-   "Market Value": "199118.12",
+   "Market Value": "196372.04",
    "Shares Held": "231453",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1814,7 +1796,7 @@
    "Ticker": "GENT.MK",
    "Identifier": "Y26926116",
    "Weight": "0.13",
-   "Market Value": "203235.69",
+   "Market Value": "203534.03",
    "Shares Held": "656200",
    "Asset Category": "Consumer Discretionary"
   },
@@ -1823,7 +1805,7 @@
    "Ticker": "VKTR.IJ",
    "Identifier": "Y938JN103",
    "Weight": "0.11",
-   "Market Value": "164127.6",
+   "Market Value": "162837.88",
    "Shares Held": "13762789",
    "Asset Category": "Industrials"
   },
@@ -1832,7 +1814,7 @@
    "Ticker": "3042.TT",
    "Identifier": "Y90156103",
    "Weight": "0.11",
-   "Market Value": "168213.14",
+   "Market Value": "168593.36",
    "Shares Held": "46065",
    "Asset Category": "Information Technology"
   },
@@ -1841,26 +1823,17 @@
    "Ticker": "-",
    "Identifier": "$BRL",
    "Weight": "0.07",
-   "Market Value": "107293.79",
-   "Shares Held": "606135",
+   "Market Value": "107079.87",
+   "Shares Held": "604744",
    "Asset Category": "Other"
   },
   {
-   "Name": "Colombian Peso",
+   "Name": "Indian Rupee",
    "Ticker": "-",
-   "Identifier": "$COP",
-   "Weight": "0.07",
-   "Market Value": "110959.49",
-   "Shares Held": "379731118",
-   "Asset Category": "Other"
-  },
-  {
-   "Name": "Chilean Peso",
-   "Ticker": "-",
-   "Identifier": "$CLP",
-   "Weight": "0.04",
-   "Market Value": "56163.6",
-   "Shares Held": "56912265",
+   "Identifier": "$INR",
+   "Weight": "0.02",
+   "Market Value": "30228.51",
+   "Shares Held": "2809322",
    "Asset Category": "Other"
   },
   {
@@ -1868,8 +1841,8 @@
    "Ticker": "-",
    "Identifier": "$TRY",
    "Weight": "0.02",
-   "Market Value": "30404.03",
-   "Shares Held": "1566902",
+   "Market Value": "32908.27",
+   "Shares Held": "1698820",
    "Asset Category": "Other"
   },
   {
@@ -1889,6 +1862,15 @@
    "Market Value": "0",
    "Shares Held": "3171951",
    "Asset Category": "Materials"
+  },
+  {
+   "Name": "Colombian Peso",
+   "Ticker": "-",
+   "Identifier": "$COP",
+   "Weight": "0",
+   "Market Value": "432.19",
+   "Shares Held": "1469458",
+   "Asset Category": "Other"
   },
   {
    "Name": "Euro",
@@ -1918,6 +1900,15 @@
    "Asset Category": "Other"
   },
   {
+   "Name": "Malaysian Ringgit",
+   "Ticker": "-",
+   "Identifier": "$MYR",
+   "Weight": "0",
+   "Market Value": "4490.66",
+   "Shares Held": "18678",
+   "Asset Category": "Other"
+  },
+  {
    "Name": "Mechel PJSC",
    "Ticker": "MTLR.RM",
    "Identifier": "X8487H101",
@@ -1931,7 +1922,7 @@
    "Ticker": "2693777D.TT",
    "Identifier": "-",
    "Weight": "0",
-   "Market Value": "6049.21",
+   "Market Value": "6056.53",
    "Shares Held": "9535",
    "Asset Category": "Information Technology"
   },
@@ -1967,19 +1958,10 @@
    "Ticker": "-",
    "Identifier": "$PLN",
    "Weight": "0",
-   "Market Value": "5.52",
+   "Market Value": "5.54",
    "Shares Held": "23",
-   "Asset Category": "Other"
-  },
-  {
-   "Name": "US Dollar",
-   "Ticker": "-",
-   "Identifier": "$USD",
-   "Weight": "-3.12",
-   "Market Value": "-4699288.56",
-   "Shares Held": "-4699289",
    "Asset Category": "Other"
   }
  ],
- "asOfDate": "2026-12-23"
+ "asOfDate": "2026-12-24"
 }
