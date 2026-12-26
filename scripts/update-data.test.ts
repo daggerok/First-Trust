@@ -1,4 +1,5 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -127,7 +128,7 @@ const priceXlsx = zip({
     + '<row r="5"><c r="A5" t="s"><v>8</v></c><c r="B5"><v>292.55</v></c><c r="C5"><v>292.52</v></c><c r="E5"><v>178521</v></c><c r="F5"><v>5323945132</v></c></row></sheetData></worksheet>',
 });
 
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const file = JSON.parse(read('scripts/update-data.config.json'));
 const SEC_UA = '';
 
@@ -243,7 +244,7 @@ describe('controls 2', () => {
   test('config keys, CONTROL_NAMES and --help are in sync; USE_SYSTEM_CA modes', () => {
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
     expect(Object.values(file).every((value) => typeof value === 'string')).toBe(true);
-    const usage = Bun.spawnSync(['bun', 'scripts/update-data.ts', '--help'], { cwd: new URL('..', import.meta.url).pathname }).stdout.toString();
+    const usage = Bun.spawnSync(['bun', 'scripts/update-data.ts', '--help'], { cwd: new URL('..', pathToFileURL(__filename).href).pathname }).stdout.toString();
     for (const name of CONTROL_NAMES) {
       const tenor = name.match(/^(PERFORMANCE|TOTAL_RETURN)_(1Y|3Y|5Y|10Y)$/);
       expect(usage).toContain(tenor ? `${tenor[1]}_YTD` : name);
@@ -441,7 +442,7 @@ describe('parsing 3', () => {
 describe('metrics', () => {
   test('TER gross/net mapping, catalog-only row, shared key set, dataFile null and old-row normalization', () => {
     const performance = parsePerformanceNavHtml(performanceNavHtml);
-    expect([...performance.keys()]).toEqual(['FTHI', 'BFEW']);
+    expect(Array.from(performance.keys())).toEqual(['FTHI', 'BFEW']);
     expect(performance.get('FTHI')).toEqual({
       inception: '2014-01-06', grossExpenseRatio: 0.75, netExpenseRatio: null,
       monthEnd: { asOfDate: '2026-08-31', mo3: 2.21, ytd: 6.87, yr1: 12.02, yr3: 13.8, yr5: 10.83, yr10: 8.36, sinceInception: 7.74 },
@@ -1060,7 +1061,7 @@ describe('pipeline 4', () => {
     expect(buildPages([1, 2, 3, 4, 5], 2)).toEqual([[1, 2], [3, 4], [5]]);
     expect(buildPages([], 2)).toEqual([]);
     expect(() => buildPages([1], 0)).toThrow('positive integer');
-    expect([...pageBasenames(['holdings/001.json', 'holdings/002.json'])]).toEqual(['001.json', '002.json']);
+    expect(Array.from(pageBasenames(['holdings/001.json', 'holdings/002.json']))).toEqual(['001.json', '002.json']);
     expect(withoutRunTimestamps({ b: 1, generatedAt: 'x', a: [{ savedAt: 'y', c: 2 }] })).toEqual({ b: 1, a: [{ c: 2 }] });
     expect(samePublishedContent(JSON.stringify({ generatedAt: 'x', funds: [{ t: 1, savedAt: 'a' }] }), { generatedAt: 'z', funds: [{ t: 1, savedAt: 'b' }] })).toBe(true);
     expect(samePublishedContent(JSON.stringify({ generatedAt: 'x', funds: [{ t: 1 }] }), { generatedAt: 'x', funds: [{ t: 2 }] })).toBe(false);
