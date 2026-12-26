@@ -1,10 +1,11 @@
 #!/usr/bin/env bun
 // Bun provides Node-compatible fs/promises and process globals for this script.
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +97,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +284,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -360,7 +361,7 @@ const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json'
 // SEC_UA (or env SEC_UA) overrides this default.
 const SEC_UA_DEFAULT = '';
 
-let API_ROOT = new URL('../api/firsttrust/', import.meta.url);
+let API_ROOT = new URL('../api/firsttrust/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -692,7 +693,7 @@ export const CONTROL_NAMES = [
   'EDGAR_FALLBACK', 'SEC_UA', 'SKIP_YAHOO', 'VERBOSE', 'USE_SYSTEM_CA',
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -1000,7 +1001,7 @@ export type HtmlTable = string[][];
  */
 export function splitRowCells(rowHtml: string): string[] {
   const cells: string[] = [];
-  const openings = [...rowHtml.matchAll(/<(td|th)\b[^>]*>/gi)];
+  const openings = Array.from(rowHtml.matchAll(/<(td|th)\b[^>]*>/gi));
   for (let index = 0; index < openings.length; index += 1) {
     const start = openings[index].index! + openings[index][0].length;
     const end = index + 1 < openings.length ? openings[index + 1].index! : rowHtml.length;
@@ -1015,10 +1016,10 @@ export function splitRowCells(rowHtml: string): string[] {
 export function parseHtmlTables(html: string): HtmlTable[] {
   const tables: HtmlTable[] = [];
   const tablePattern = /<table\b[^>]*>([\s\S]*?)<\/table>/gi;
-  for (const match of html.matchAll(tablePattern)) {
+  for (const match of Array.from(html.matchAll(tablePattern))) {
     const rows: HtmlTable = [];
     const rowPattern = /<tr\b[^>]*>([\s\S]*?)<\/tr>/gi;
-    for (const row of match[1].matchAll(rowPattern)) {
+    for (const row of Array.from(match[1].matchAll(rowPattern))) {
       cellsLoop: {
         // An unclosed final row would otherwise be dropped by the row regex, so
         // each row body is additionally scanned for orphan cells.
@@ -1045,7 +1046,7 @@ export function htmlText(fragment: string): string {
 /** Rows of one `<table>` element as cleaned cell texts (th and td). */
 export function tableRows(tableHtml: string): HtmlTable {
   const rows: HtmlTable = [];
-  for (const row of withoutFootnotes(tableHtml).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+  for (const row of Array.from(withoutFootnotes(tableHtml).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
     const cells = splitRowCells(row[1]).map(cleanText);
     if (cells.length) rows.push(cells);
   }
@@ -1054,7 +1055,7 @@ export function tableRows(tableHtml: string): HtmlTable {
 
 function tablesByClass(html: string, className: string): string[] {
   const pattern = new RegExp(`<table\\b[^>]*class="[^"]*\\b${className}\\b[^"]*"[^>]*>[\\s\\S]*?<\\/table>`, 'gi');
-  return [...withoutFootnotes(html).matchAll(pattern)].map((match) => match[0]);
+  return Array.from(withoutFootnotes(html).matchAll(pattern)).map((match) => match[0]);
 }
 
 function headerIndex(header: string[], ...names: string[]): number {
@@ -1153,7 +1154,7 @@ export function parseEtfListTables(html: string): ListTable[] {
   const tables: ListTable[] = [];
   for (let i = 1; i < parts.length; i += 2) {
     const table: ListTable = { category: categoryLabel(parts[i]), header: [], rows: [] };
-    for (const row of parts[i + 1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+    for (const row of Array.from(parts[i + 1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
       if (/<th\b/i.test(row[1]) && !table.header.length) {
         table.header = splitRowCells(row[1]).map(cleanText);
         continue;
@@ -1199,7 +1200,7 @@ export function parseCatalogHtml(html: string): Fund[] {
       byTicker.set(row.ticker, fund);
     }
   }
-  return [...byTicker.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(byTicker.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 export type CatalogPerformance = { inception: string | null; grossExpenseRatio: number | null; netExpenseRatio: number | null; monthEnd: ReturnRow };
@@ -1267,7 +1268,7 @@ function parseReturnBlock(html: string, title: string): ReturnRow {
 export function parseSummaryHtml(html: string): Summary {
   const body = String(html ?? '').replace(/<!--[\s\S]*?-->/g, ' ');
   const pairs: Record<string, SummaryPair> = {};
-  for (const match of body.matchAll(/<td\b[^>]*class="CEFFieldLabel"[^>]*>([\s\S]*?)<\/td>\s*<td\b[^>]*class="CEFPagesBody"[^>]*>([\s\S]*?)<\/td>/gi)) {
+  for (const match of Array.from(body.matchAll(/<td\b[^>]*class="CEFFieldLabel"[^>]*>([\s\S]*?)<\/td>\s*<td\b[^>]*class="CEFPagesBody"[^>]*>([\s\S]*?)<\/td>/gi))) {
     const rawLabel = match[1];
     const asOf = asOfFrom(htmlText(rawLabel));
     const label = htmlText(rawLabel.replace(/<span[^>]*>\s*\(as of[\s\S]*?<\/span>/gi, ' ')).replace(/\*+$/, '').trim();
@@ -1343,7 +1344,7 @@ export type Distributions = { headers: string[]; rows: string[][]; years: number
 export function parseDistributionHtml(html: string): Distributions {
   const body = String(html ?? '').replace(/<!--[\s\S]*?-->/g, ' ');
   const select = /<select\b[^>]*ddlDistributionHistoryYearSelection[^>]*>([\s\S]*?)<\/select>/i.exec(body)?.[1] ?? '';
-  const years = [...select.matchAll(/<option\b[^>]*value="(\d{4})"/gi)].map((match) => Number(match[1])).sort((a, b) => a - b);
+  const years = Array.from(select.matchAll(/<option\b[^>]*value="(\d{4})"/gi)).map((match) => Number(match[1])).sort((a, b) => a - b);
   const selectedMatch = /<option\b[^>]*selected="selected"[^>]*value="(\d{4})"/i.exec(select);
   const rows: string[][] = [];
   for (const table of tablesByClass(body, 'fundSilverGrid')) {
@@ -1379,7 +1380,7 @@ export function mergeDistributionRows(fresh: string[][], previous: string[][], f
 }
 
 export function inferFrequency(isoDates: string[]): string | null {
-  const dates = [...new Set(isoDates.filter((value) => /^\d{4}-\d{2}-\d{2}$/.test(value)))].sort();
+  const dates = Array.from(new Set(isoDates.filter((value) => /^\d{4}-\d{2}-\d{2}$/.test(value)))).sort();
   if (dates.length < 2) return null;
   const gaps = dates
     .slice(1)
@@ -1409,7 +1410,7 @@ export function summarizeDistributions(rows: string[][], today = new Date()): { 
 
 export function parseHiddenInputs(html: string): Record<string, string> {
   const result: Record<string, string> = {};
-  for (const match of String(html ?? '').matchAll(/<input\b[^>]*>/gi)) {
+  for (const match of Array.from(String(html ?? '').matchAll(/<input\b[^>]*>/gi))) {
     const tag = match[0];
     if (!/type="hidden"/i.test(tag)) continue;
     const name = /name="([^"]+)"/i.exec(tag)?.[1];
@@ -1456,24 +1457,24 @@ export function readXlsxRows(data: Uint8Array): string[][] {
     files.set(name, decoder.decode(bytes));
   }
   const xmlText = (value: string): string => decodeHtmlEntities(value.replace(/<[^>]+>/g, ''));
-  const shared = [...(files.get('xl/sharedStrings.xml') ?? '').matchAll(/<si\b[^>]*>([\s\S]*?)<\/si>/gi)].map((match) =>
-    [...match[1].matchAll(/<t\b[^>]*>([\s\S]*?)<\/t>/gi)].map((part) => xmlText(part[1])).join(''),
+  const shared = Array.from((files.get('xl/sharedStrings.xml') ?? '').matchAll(/<si\b[^>]*>([\s\S]*?)<\/si>/gi)).map((match) =>
+    Array.from(match[1].matchAll(/<t\b[^>]*>([\s\S]*?)<\/t>/gi)).map((part) => xmlText(part[1])).join(''),
   );
-  const sheetName = [...files.keys()].filter((name) => name.startsWith('xl/worksheets/')).sort()[0];
+  const sheetName = Array.from(files.keys()).filter((name) => name.startsWith('xl/worksheets/')).sort()[0];
   if (!sheetName) throw new Error('XLSX: no worksheet found');
   const rows: string[][] = [];
-  for (const row of (files.get(sheetName) ?? '').matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/gi)) {
+  for (const row of Array.from((files.get(sheetName) ?? '').matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/gi))) {
     const cells: string[] = [];
-    for (const cell of row[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/gi)) {
+    for (const cell of Array.from(row[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/gi))) {
       const attrs = cell[1];
       const ref = /r="([A-Z]+)\d+"/.exec(attrs)?.[1] ?? '';
-      const column = ref ? [...ref].reduce((sum, char) => sum * 26 + char.charCodeAt(0) - 64, 0) - 1 : cells.length;
+      const column = ref ? Array.from(ref).reduce((sum, char) => sum * 26 + char.charCodeAt(0) - 64, 0) - 1 : cells.length;
       const type = /t="([^"]+)"/.exec(attrs)?.[1] ?? '';
       const inner = cell[2] ?? '';
       const value = /<v\b[^>]*>([\s\S]*?)<\/v>/i.exec(inner)?.[1] ?? '';
       let text = '';
       if (type === 's') text = shared[Number(value)] ?? '';
-      else if (type === 'inlineStr') text = [...inner.matchAll(/<t\b[^>]*>([\s\S]*?)<\/t>/gi)].map((part) => xmlText(part[1])).join('');
+      else if (type === 'inlineStr') text = Array.from(inner.matchAll(/<t\b[^>]*>([\s\S]*?)<\/t>/gi)).map((part) => xmlText(part[1])).join('');
       else text = xmlText(value);
       while (cells.length < column) cells.push('');
       cells[column] = text.trim();
@@ -1502,7 +1503,7 @@ export function parsePriceHistoryRows(grid: string[][]): PriceDay[] {
     if (nav === null && market === null) continue;
     byDate.set(date, { date, nav, market, netAssets: assetsAt >= 0 ? toNumber(row[assetsAt]) : null });
   }
-  return [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+  return Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
 }
 
 export function historySheetRows(days: PriceDay[]): SheetRow[] {
@@ -2153,7 +2154,7 @@ async function writePages(ticker: string, kind: 'holdings' | 'history', headers:
   const folder = new URL(`${kind}/`, dir);
   await mkdir(folder, { recursive: true });
   const pages: string[] = [];
-  for (const [index, chunk] of buildPages(rows, size).entries()) {
+  for (const [index, chunk] of Array.from(buildPages(rows, size).entries())) {
     const name = `${kind}/${pad3(index + 1)}.json`;
     pages.push(name);
     await writeIfChanged(new URL(name, dir), { headers, rows: chunk, asOfDate });
@@ -2812,7 +2813,7 @@ export async function main(env: Record<string, string | undefined> = process.env
     } else funds.push(catalogOnlyEntry(fund));
   }
   // Every fund that has a funds/<T>/meta.json stays listed, even when the live catalog and the previous index lost it.
-  for (const ticker of [...published].sort()) {
+  for (const ticker of Array.from(published).sort()) {
     if (listed.has(ticker)) continue;
     const meta = await readJson(new URL(`funds/${ticker}/meta.json`, API_ROOT));
     if (!isRecord(meta)) continue;
@@ -2911,11 +2912,11 @@ export function formatFrequencyPlaceholder(value: unknown): string {
 // Entry point (kept at the end: main() relies on the let bindings above)
 // ---------------------------------------------------------------------------
 
-if ((import.meta as { main?: boolean }).main) {
+if (require.main === module) {
   if (process.argv.includes('-h') || process.argv.includes('--help')) {
     console.log(USAGE.trim());
   } else {
-    await main()
+    main()
       .then((summary) => {
         // Every fund failed: the job must not look green.
         if (summary.failures > 0 && summary.updated === 0) process.exitCode = 1;
