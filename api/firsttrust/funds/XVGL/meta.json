@@ -40,13 +40,13 @@
   "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": null,
-  "value": null,
+  "display": "$23.14",
+  "value": 23.14,
   "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "—",
-  "value": null,
+  "display": "0.04%",
+  "value": 0.04,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
@@ -59,8 +59,8 @@
   "outstanding": 400002
  },
  "yields": {
-  "dividendYield": 2.81,
-  "dividendYieldText": "2.81%",
+  "dividendYield": 2.84,
+  "dividendYieldText": "2.84%",
   "dividendYieldBasis": "indicated",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": 14.96,
@@ -151,6 +151,6 @@
  "historyCount": 69,
  "distributionCount": 3,
  "netAssets": 9246897,
- "dividendYield": 2.81,
+ "dividendYield": 2.84,
  "secYield": -0.52
 }
