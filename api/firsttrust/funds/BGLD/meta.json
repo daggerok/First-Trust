@@ -35,24 +35,24 @@
   "asOfDate": "2026-12-01"
  },
  "nav": {
-  "display": "$14.97",
-  "value": 14.97,
-  "asOfDate": "Dec 30 2026"
+  "display": "$15.10",
+  "value": 15.1,
+  "asOfDate": "Dec 31 2026"
  },
  "marketPrice": {
-  "display": "$14.97",
-  "value": 14.97,
-  "asOfDate": "Dec 30 2026"
+  "display": "$15.08",
+  "value": 15.08,
+  "asOfDate": "Dec 31 2026"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
+  "display": "—",
+  "value": null,
   "basis": "First Trust published bid/ask premium"
  },
  "aum": {
-  "display": "$50.16M",
-  "value": 50157573,
-  "asOfDate": "Dec 30 2026",
+  "display": "$50.57M",
+  "value": 50570716,
+  "asOfDate": "Dec 31 2026",
   "source": "First Trust fund summary (Total Net Assets)"
  },
  "shares": {
@@ -62,12 +62,12 @@
   "dividendYield": 51.78,
   "dividendYieldText": "51.78%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "First Trust published 12-month distribution rate as of Nov 30 2026",
+  "dividendYieldKind": "First Trust ETF list 12-month trailing distribution rate as of -------",
   "distributionRate": null,
   "distributionPerShare": null,
   "secYield": 3.03,
   "secYieldText": "3.03%",
-  "secYieldKind": "First Trust published 30-day SEC yield as of Nov 30 2026",
+  "secYieldKind": "First Trust published 30-day SEC yield as of -------",
   "unsubsidizedSecYield": null
  },
  "returns": {
@@ -149,7 +149,7 @@
   ],
   "pageSize": 250,
   "totalRows": 8,
-  "asOfDate": "2026-12-30",
+  "asOfDate": "2026-12-31",
   "source": "First Trust official holdings page (ftportfolios.com EtfHoldings.aspx)"
  },
  "history": {
@@ -158,14 +158,14 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1493,
-  "asOfDate": "2026-12-30",
+  "totalRows": 1494,
+  "asOfDate": "2026-12-31",
   "source": "First Trust official daily NAV / market price history (ftportfolios.com EtfPriceHistory.aspx Excel export)"
  },
  "holdingsCount": 8,
- "historyCount": 1493,
+ "historyCount": 1494,
  "distributionCount": 5,
- "netAssets": 50157573,
+ "netAssets": 50570716,
  "dividendYield": 51.78,
  "secYield": 3.03
 }

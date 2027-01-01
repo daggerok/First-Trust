@@ -10,24 +10,6 @@
  ],
  "rows": [
   {
-   "Name": "FREDDIE MAC Series 4015, Class KB, 1.75%, due 05/15/2041",
-   "Ticker": "-",
-   "Identifier": "3137ANCR4",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "9528",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "FREDDIE MAC Series 4021, Class IP, 3%, due 03/15/2027",
-   "Ticker": "-",
-   "Identifier": "3137AMGA9",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "2028",
-   "Asset Category": "-"
-  },
-  {
    "Name": "FREDDIE MAC Series 4097, Class ES, Variable rate, due 08/15/2042",
    "Ticker": "-",
    "Identifier": "3137ATJQ6",
@@ -1018,15 +1000,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "GNMA Series 2018-131, Class IA, 5%, due 04/20/2044",
-   "Ticker": "-",
-   "Identifier": "38380YZK4",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "2991608",
-   "Asset Category": "-"
-  },
-  {
    "Name": "GNMA Series 2018-79, Class IO, 5%, due 06/20/2048",
    "Ticker": "-",
    "Identifier": "38380XDR5",
@@ -1051,15 +1024,6 @@
    "Weight": "0",
    "Market Value": "",
    "Shares Held": "629313",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "GSAMP Trust Series 2006-SEA1, Class M2, Variable rate, due 05/25/2036",
-   "Ticker": "-",
-   "Identifier": "36244LAC7",
-   "Weight": "0",
-   "Market Value": "",
-   "Shares Held": "146562",
    "Asset Category": "-"
   },
   {
@@ -1122,7 +1086,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "5311",
+   "Shares Held": "5161",
    "Asset Category": "-"
   },
   {
@@ -1149,7 +1113,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "-220",
+   "Shares Held": "-306",
    "Asset Category": "-"
   },
   {
@@ -1189,30 +1153,39 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 103",
+   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 C 104.50",
    "Ticker": "-",
-   "Identifier": "USH7P 103",
+   "Identifier": "FVH7C 104.5",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-1017",
+   "Shares Held": "-1328",
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 104",
+   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 P 102.50",
    "Ticker": "-",
-   "Identifier": "USH7P 104",
+   "Identifier": "FVH7P 102.5",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-856",
+   "Shares Held": "-2782",
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US ULTRA BOND CBT Mar27 P 106",
+   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 P 103.75",
    "Ticker": "-",
-   "Identifier": "WNH7P 106",
+   "Identifier": "FVH7P 103.75",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-473",
+   "Shares Held": "-529",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 108",
+   "Ticker": "-",
+   "Identifier": "USH7C 108",
+   "Weight": "-0.01",
+   "Market Value": "",
+   "Shares Held": "-1513",
    "Asset Category": "-"
   },
   {
@@ -1234,28 +1207,37 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 C 104.50",
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 103",
    "Ticker": "-",
-   "Identifier": "FVH7C 104.5",
+   "Identifier": "USH7P 103",
    "Weight": "-0.02",
    "Market Value": "",
-   "Shares Held": "-2051",
+   "Shares Held": "-1017",
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 108",
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 104",
    "Ticker": "-",
-   "Identifier": "USH7C 108",
+   "Identifier": "USH7P 104",
    "Weight": "-0.02",
    "Market Value": "",
-   "Shares Held": "-1776",
+   "Shares Held": "-856",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US ULTRA BOND CBT Mar27 P 106",
+   "Ticker": "-",
+   "Identifier": "WNH7P 106",
+   "Weight": "-0.02",
+   "Market Value": "",
+   "Shares Held": "-473",
    "Asset Category": "-"
   },
   {
    "Name": "2027-12-10 3 MONTH SOFR FUT Dec27 P 96.38",
    "Ticker": "-",
    "Identifier": "SFRZ7P 96.38",
-   "Weight": "-0.02",
+   "Weight": "-0.03",
    "Market Value": "",
    "Shares Held": "-543",
    "Asset Category": "-"
@@ -1264,7 +1246,7 @@
    "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 107",
    "Ticker": "-",
    "Identifier": "TYH7P 107",
-   "Weight": "-0.03",
+   "Weight": "-0.04",
    "Market Value": "",
    "Shares Held": "-1079",
    "Asset Category": "-"
@@ -1273,7 +1255,7 @@
    "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 105",
    "Ticker": "-",
    "Identifier": "USH7P 105",
-   "Weight": "-0.03",
+   "Weight": "-0.04",
    "Market Value": "",
    "Shares Held": "-1185",
    "Asset Category": "-"
@@ -1282,7 +1264,7 @@
    "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 107",
    "Ticker": "-",
    "Identifier": "USH7P 107",
-   "Weight": "-0.03",
+   "Weight": "-0.04",
    "Market Value": "",
    "Shares Held": "-700",
    "Asset Category": "-"
@@ -1291,7 +1273,7 @@
    "Name": "2027-12-10 3 MONTH SOFR FUT Dec27 P 96",
    "Ticker": "-",
    "Identifier": "SFRZ7P 96",
-   "Weight": "-0.03",
+   "Weight": "-0.04",
    "Market Value": "",
    "Shares Held": "-887",
    "Asset Category": "-"
@@ -1300,7 +1282,7 @@
    "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 P 105",
    "Ticker": "-",
    "Identifier": "FVH7P 105",
-   "Weight": "-0.04",
+   "Weight": "-0.05",
    "Market Value": "",
    "Shares Held": "-2270",
    "Asset Category": "-"
@@ -1309,9 +1291,18 @@
    "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 106",
    "Ticker": "-",
    "Identifier": "USH7P 106",
-   "Weight": "-0.04",
+   "Weight": "-0.06",
    "Market Value": "",
    "Shares Held": "-1297",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae or Freddie Mac TBA, 3%, due 12/01/2051",
+   "Ticker": "-",
+   "Identifier": "01F030629",
+   "Weight": "-0.06",
+   "Market Value": "",
+   "Shares Held": "-4637000",
    "Asset Category": "-"
   },
   {
@@ -1369,6 +1360,15 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Fannie Mae or Freddie Mac TBA, 3.50%, due 01/01/2052",
+   "Ticker": "-",
+   "Identifier": "01F032625",
+   "Weight": "-0.38",
+   "Market Value": "",
+   "Shares Held": "-29974000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "GNMA TBA, 3%, due 01/01/2052",
    "Ticker": "-",
    "Identifier": "21H030625",
@@ -1381,7 +1381,7 @@
    "Name": "Fannie Mae or Freddie Mac TBA, 4.50%, due 03/01/2056",
    "Ticker": "-",
    "Identifier": "01F042632",
-   "Weight": "-1.74",
+   "Weight": "-1.73",
    "Market Value": "",
    "Shares Held": "-129819000",
    "Asset Category": "-"
@@ -1390,11 +1390,11 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "-6.61",
+   "Weight": "-6.84",
    "Market Value": "",
-   "Shares Held": "-449118737",
+   "Shares Held": "-462378071",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-30"
+ "asOfDate": "2026-12-31"
 }

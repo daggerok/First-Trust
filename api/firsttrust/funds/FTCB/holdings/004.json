@@ -10,6 +10,15 @@
  ],
  "rows": [
   {
+   "Name": "FHLMC Multifamily Structured Pass Through Certs. Series K-1517, Class X1, Variable rate, due 07/25/2035",
+   "Ticker": "-",
+   "Identifier": "3137FWHG8",
+   "Weight": "0",
+   "Market Value": "",
+   "Shares Held": "398454",
+   "Asset Category": "-"
+  },
+  {
    "Name": "FHLMC Multifamily Structured Pass Through Certs. Series K743, Class X1, Variable rate, due 05/25/2028",
    "Ticker": "-",
    "Identifier": "3137H14D5",
@@ -42,7 +51,7 @@
    "Identifier": "36260JAF4",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "1734102",
+   "Shares Held": "1732497",
    "Asset Category": "-"
   },
   {
@@ -141,7 +150,7 @@
    "Identifier": "-",
    "Weight": "0",
    "Market Value": "",
-   "Shares Held": "701",
+   "Shares Held": "687",
    "Asset Category": "-"
   },
   {
@@ -168,16 +177,25 @@
    "Identifier": "FVH7C 104.5",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-713",
+   "Shares Held": "-461",
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 112",
+   "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 P 103.75",
    "Ticker": "-",
-   "Identifier": "USH7C 112",
+   "Identifier": "FVH7P 103.75",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-749",
+   "Shares Held": "-198",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 108",
+   "Ticker": "-",
+   "Identifier": "USH7C 108",
+   "Weight": "-0.01",
+   "Market Value": "",
+   "Shares Held": "-620",
    "Asset Category": "-"
   },
   {
@@ -187,24 +205,6 @@
    "Weight": "-0.01",
    "Market Value": "",
    "Shares Held": "-524",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 102",
-   "Ticker": "-",
-   "Identifier": "USH7P 102",
-   "Weight": "-0.01",
-   "Market Value": "",
-   "Shares Held": "-760",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 103",
-   "Ticker": "-",
-   "Identifier": "USH7P 103",
-   "Weight": "-0.01",
-   "Market Value": "",
-   "Shares Held": "-566",
    "Asset Category": "-"
   },
   {
@@ -226,12 +226,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 106",
+   "Name": "2027-02-19 US ULTRA BOND CBT Mar27 P 106",
    "Ticker": "-",
-   "Identifier": "USH7P 106",
+   "Identifier": "WNH7P 106",
    "Weight": "-0.01",
    "Market Value": "",
-   "Shares Held": "-208",
+   "Shares Held": "-60",
    "Asset Category": "-"
   },
   {
@@ -244,15 +244,6 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 107",
-   "Ticker": "-",
-   "Identifier": "TYH7P 107",
-   "Weight": "-0.02",
-   "Market Value": "",
-   "Shares Held": "-370",
-   "Asset Category": "-"
-  },
-  {
    "Name": "2027-02-19 US 5YR NOTE (CBT) Mar27 P 105",
    "Ticker": "-",
    "Identifier": "FVH7P 105",
@@ -262,21 +253,12 @@
    "Asset Category": "-"
   },
   {
-   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 C 108",
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 106",
    "Ticker": "-",
-   "Identifier": "USH7C 108",
+   "Identifier": "USH7P 106",
    "Weight": "-0.02",
    "Market Value": "",
-   "Shares Held": "-728",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "2027-12-10 3 MONTH SOFR FUT Dec27 P 96",
-   "Ticker": "-",
-   "Identifier": "SFRZ7P 96",
-   "Weight": "-0.02",
-   "Market Value": "",
-   "Shares Held": "-275",
+   "Shares Held": "-208",
    "Asset Category": "-"
   },
   {
@@ -289,12 +271,39 @@
    "Asset Category": "-"
   },
   {
-   "Name": "Fannie Mae or Freddie Mac TBA, 3%, due 12/01/2051",
+   "Name": "2027-02-19 US 10YR NOTE (CBT)Mar27 P 107",
    "Ticker": "-",
-   "Identifier": "01F030629",
-   "Weight": "-0.08",
+   "Identifier": "TYH7P 107",
+   "Weight": "-0.03",
    "Market Value": "",
-   "Shares Held": "-2664000",
+   "Shares Held": "-370",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 102",
+   "Ticker": "-",
+   "Identifier": "USH7P 102",
+   "Weight": "-0.03",
+   "Market Value": "",
+   "Shares Held": "-760",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-02-19 US LONG BOND(CBT) Mar27 P 103",
+   "Ticker": "-",
+   "Identifier": "USH7P 103",
+   "Weight": "-0.03",
+   "Market Value": "",
+   "Shares Held": "-566",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "2027-12-10 3 MONTH SOFR FUT Dec27 P 96",
+   "Ticker": "-",
+   "Identifier": "SFRZ7P 96",
+   "Weight": "-0.03",
+   "Market Value": "",
+   "Shares Held": "-275",
    "Asset Category": "-"
   },
   {
@@ -307,21 +316,21 @@
    "Asset Category": "-"
   },
   {
+   "Name": "Fannie Mae or Freddie Mac TBA, 3%, due 12/01/2051",
+   "Ticker": "-",
+   "Identifier": "01F030629",
+   "Weight": "-0.16",
+   "Market Value": "",
+   "Shares Held": "-5363000",
+   "Asset Category": "-"
+  },
+  {
    "Name": "GNMA TBA, 3%, due 01/01/2052",
    "Ticker": "-",
    "Identifier": "21H030625",
    "Weight": "-0.19",
    "Market Value": "",
    "Shares Held": "-6165000",
-   "Asset Category": "-"
-  },
-  {
-   "Name": "Fannie Mae or Freddie Mac TBA, 3.50%, due 01/01/2052",
-   "Ticker": "-",
-   "Identifier": "01F032625",
-   "Weight": "-0.27",
-   "Market Value": "",
-   "Shares Held": "-8750000",
    "Asset Category": "-"
   },
   {
@@ -337,9 +346,18 @@
    "Name": "Fannie Mae or Freddie Mac TBA, 5%, due 03/01/2056",
    "Ticker": "-",
    "Identifier": "01F050627",
-   "Weight": "-0.51",
+   "Weight": "-0.42",
    "Market Value": "",
-   "Shares Held": "-15177000",
+   "Shares Held": "-12478000",
+   "Asset Category": "-"
+  },
+  {
+   "Name": "Fannie Mae or Freddie Mac TBA, 3.50%, due 01/01/2052",
+   "Ticker": "-",
+   "Identifier": "01F032625",
+   "Weight": "-0.43",
+   "Market Value": "",
+   "Shares Held": "-14151000",
    "Asset Category": "-"
   },
   {
@@ -355,11 +373,11 @@
    "Name": "US Dollar",
    "Ticker": "-",
    "Identifier": "$USD",
-   "Weight": "-4.05",
+   "Weight": "-4.64",
    "Market Value": "",
-   "Shares Held": "-113317045",
+   "Shares Held": "-128652207",
    "Asset Category": "-"
   }
  ],
- "asOfDate": "2026-12-30"
+ "asOfDate": "2026-12-31"
 }
